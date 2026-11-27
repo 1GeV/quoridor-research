@@ -13,6 +13,7 @@ toward row 1. The perfect-play outcome of the standard opening is open.
 | [Sixteen-turn opening defense](research/ongoing/research-root-delay-16.md) | From the standard opening either player can survive the opponent's first 16 turns. |
 | [Seventeen-turn defense, eight attacking walls](research/ongoing/research-root-delay-17-local-summary.md) | All 144 traces in this wall-count slice. The all-wall-count conclusion remains open. |
 | [Finite-win horizon](research/ongoing/PhaseHorizon.lean) | Lean proves a uniform upper bound of 215,082 half-turns for any forced win from the standard opening. |
+| [Opening geometry pilot](research/ongoing/root-geometry-pilot/REPORT.md) | One checked B strategy covers over 16 trillion reachable zero-stock layouts. The winning condition from the standard opening remains open. |
 | [Exact opening transpositions](research/ongoing/opening-transposition-census.md) | Reproducible census of the first three half-turns. |
 | [Continuation checkpoint](research/ongoing/CHECKPOINT.md) | Open frontiers, prior certificates and known counterexamples. |
 
