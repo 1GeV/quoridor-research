@@ -1,0 +1,224 @@
+[
+  {
+    "asset": "slice-c7-vb5-h4-family-certificate-proof.tar.zst",
+    "asset_bytes": 34190775,
+    "asset_sha256": "e6e389f54dfad15e66c50ff3caa1b152a85cd8d38da9abfe4b2aff0c0e92e55f",
+    "restore_path": "research/ongoing/slice-c7-vb5-h4-family-certificate.json.proof.jsonl",
+    "source_bytes": 3428556217,
+    "source_sha256": "11bd8fd3ba65945bf78d49b8256576b0119c3260d2494250649927c1e62e33f3"
+  },
+  {
+    "asset": "slice-c4-early-vb5-root-certificate-proof.tar.zst",
+    "asset_bytes": 29569247,
+    "asset_sha256": "7d1797d06c0c8f1a3c1680e95a6aa16b47e47d3e311f16cefe7b85313a80ba1d",
+    "restore_path": "research/ongoing/slice-c4-early-vb5-root-certificate.json.proof.jsonl",
+    "source_bytes": 3077819335,
+    "source_sha256": "4c31beb5d4b52fe7bd75c946e3b4ff325a76de496fcabdd41bd7572652f090f3"
+  },
+  {
+    "asset": "slice-c4-family-certificate-proof.tar.zst",
+    "asset_bytes": 26180932,
+    "asset_sha256": "119e5de1ed2637e6da3719da5a2c1d3559cc9e85c89556ec2c332bf939260070",
+    "restore_path": "research/ongoing/slice-c4-family-certificate.json.proof.jsonl",
+    "source_bytes": 2503818783,
+    "source_sha256": "a2402cffee491a71b3be7c5d539aa999c61608419be37ff7061ffef6923c6a1c"
+  },
+  {
+    "asset": "slice-c4-bottom-up-4-certificate-proof.tar.zst",
+    "asset_bytes": 14989031,
+    "asset_sha256": "3c5aab770e04a205cbe548e935ff350bbe809a6f5a10fd608a550df0b9b3a1df",
+    "restore_path": "research/ongoing/slice-c4-bottom-up-4-certificate.json.proof.jsonl",
+    "source_bytes": 378739288,
+    "source_sha256": "4eb464206776e4b896099deec2d002804f0a4a32937a5d72b2402b4136744831"
+  },
+  {
+    "asset": "slice-c7-va6-va8-prep-Vc5-proof.tar.zst",
+    "asset_bytes": 616931,
+    "asset_sha256": "2cbbe0bb15745c398dddf355b8b03f2ac5e1c5fcc9e46d9eb3b11d02423749c1",
+    "restore_path": "research/ongoing/slice-c7-va6-va8-prep-Vc5.json.proof.jsonl",
+    "source_bytes": 90856659,
+    "source_sha256": "4f59fc2ec2e8ab58cb2eaa9683e58502c76c7fbd804c07a92a6181c07f9104a6"
+  },
+  {
+    "asset": "research-evidence.zip",
+    "asset_bytes": 12727024,
+    "asset_sha256": "dfa5495c592289a16c0a3290966d36930465c6efd4fde292295042c4cf83e50f",
+    "members": [
+      {
+        "path": "research/ongoing/08-one-wall-each-certificate.json",
+        "bytes": 3440259,
+        "sha256": "c63824af7e0ac3ba019115695f4eaca6bdb90f7811e21cbc00a0f35cf087667c"
+      },
+      {
+        "path": "research/ongoing/191-d6-one-wall-ranked-policies.json",
+        "bytes": 3098988,
+        "sha256": "e34e38cd82907e18c5fb8bd1b1518f9b1c0eb075c56ba379095b6a0b31f3b30c"
+      },
+      {
+        "path": "research/ongoing/198-ve3-two-entrance-finishes-check.json",
+        "bytes": 11109462,
+        "sha256": "49279bfd8aeb96e963e5d03a6d3d423cdd5ea0eeac5560ee8ff58199c482506e"
+      },
+      {
+        "path": "research/ongoing/24-pivot-certificate.json",
+        "bytes": 4102647,
+        "sha256": "e0ca93c0a3e972f3d0a1d9fc070b8c10149f851228b715e8579d85238db1a2af"
+      },
+      {
+        "path": "research/ongoing/67-slow-entry-first-lower-certificate.json",
+        "bytes": 3089058,
+        "sha256": "0092795f08803a9ffd4de04131de150e100ce36da08b3bbad7713b3f3bc0792e"
+      },
+      {
+        "path": "research/ongoing/69-nonterminal-region-certificate.json",
+        "bytes": 2156607,
+        "sha256": "a05ab5a1d08d089dc22f2606730d142ed0266e3d77c605a201555957aa3ba32a"
+      },
+      {
+        "path": "research/ongoing/72-all-second-lower-certificate.json",
+        "bytes": 2183006,
+        "sha256": "e27d6be9b74877b6113d4d9c015d0c5ffc88e422c98a7b7865051ee13855295b"
+      },
+      {
+        "path": "research/ongoing/73-slow-entry-pawn-certificate.json",
+        "bytes": 15505368,
+        "sha256": "98367379bb710ab39875e2b03889ef294376fa4452f2875eb134945e83a21773"
+      },
+      {
+        "path": "research/ongoing/frontier-adaptive-wall-envelope-attacker-regression-result.json",
+        "bytes": 2643465,
+        "sha256": "019a66b303e91f871c1e7808e7088b53a95677cfb753a889dec06f6a148f224d"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-c4-contact-both-routes.json",
+        "bytes": 2923826,
+        "sha256": "bdfac80b650760667ce57af496ea125f6ba0bcba6d872a4be39191243b3b13e0"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-c4-contact-certificate.json",
+        "bytes": 2923826,
+        "sha256": "bdfac80b650760667ce57af496ea125f6ba0bcba6d872a4be39191243b3b13e0"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-c4-fourth-wall-ancestors-solve.json",
+        "bytes": 2331297,
+        "sha256": "de36429c3c36eab1589a6668f5b3e7c850399268cef8b614c501ba04687b8044"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-c4-fourth-wall-stock-proof.jsonl",
+        "bytes": 8136058,
+        "sha256": "e541d11f67b0805933a4f3f8bea806f65f002ed8e3b1a79cbfe0d373dfe70dee"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-c6-contact-policy.json",
+        "bytes": 3095026,
+        "sha256": "4ce3f165143c5697da30fa5b0766177f2200d00449f15ed1f3f9673e685c58d8"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-c6-g4-wall-neighbors-0-12.json",
+        "bytes": 4362960,
+        "sha256": "d69a3f7b518226c94852548a72587bf26f61e465e9c791b2fe7b693fc5cd1441"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-c6-g4-wall-neighbors-12-76.json",
+        "bytes": 34671348,
+        "sha256": "aa11d7f17195eec2996e7dfdd90787c24cd11e4523176eb3a673e509e4c1c706"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-c6-h5-wall-neighbors-0-12.json",
+        "bytes": 4444933,
+        "sha256": "5fe1f6084ef090f5e1889d08c671942963d589f0fa143f3795f831c7b787ed27"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-c6-local-policy.json",
+        "bytes": 3074268,
+        "sha256": "98841797a42e6f1737be91d4608d57e4ce51a969011ad1fc7683ca446f7f1628"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-c6-neighbor-repairs-h5-check.json",
+        "bytes": 4445040,
+        "sha256": "00c087e3517339b07c81fa678f64307c9899bd7766086131794c95c5815db065"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-c6-neighbor-repairs-wall-first-check.json",
+        "bytes": 2853102,
+        "sha256": "b92167514482daa0a82db02861019eefdf14cb04113e4f58ab55d0eb24d989bd"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-c6-other-pawn-neighbors.json",
+        "bytes": 5325741,
+        "sha256": "c766284f1ffa8660e5522616a4992b5c37edd8f6a9b887efde7d2f53b364ff87"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-c8-preemptive-Va6-Vb4-check.json",
+        "bytes": 39020259,
+        "sha256": "9246d57a1b61287dbf253d696c256de2cbb3f2eca46214d05745a0db85b2fdbd"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-root-19-hard.json",
+        "bytes": 14599260,
+        "sha256": "f9c75b6571124035193cd5a8dde0577db1b59b07314ef0b3fea412b8c6d368a4"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-root-19-pilot.json",
+        "bytes": 4227842,
+        "sha256": "24822c2bd7998ba4d33133d9c24550479e10cd68d153171a9c9b1235befe8049"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-root-19-remaining.json",
+        "bytes": 23598688,
+        "sha256": "43e1246b38234c94fd5c7c74a28a71da154578d874129fa0ed4665012e79b7d8"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-root-19-retry-hc.json",
+        "bytes": 6596413,
+        "sha256": "07fe1ff6676be54e211912de43781f2d290f2091ab6527d891b991381a073324"
+      },
+      {
+        "path": "research/ongoing/frontier-vb7-root-19-retry-v.json",
+        "bytes": 6731615,
+        "sha256": "0a70e106006cd8d8199c031c6a1346faa7b3bdf461c73d608969ad799e8f7849"
+      },
+      {
+        "path": "research/ongoing/research-root-delay-15-k4.json",
+        "bytes": 8376487,
+        "sha256": "78a57da3ef502ea4f3b18b73e98ee17d016784294c35589da6250c41dfe2fe1d"
+      },
+      {
+        "path": "research/ongoing/research-root-delay-15-k5.json",
+        "bytes": 44826657,
+        "sha256": "f7d9aad97ed5e83d86978abbe2de2494131637bb34b7959e2bfd2dc69225d5c7"
+      },
+      {
+        "path": "research/ongoing/research-root-delay-15-k6-corridor.json",
+        "bytes": 13751981,
+        "sha256": "8b137b1e14d402611f3271b6addb2eaa823c89af0fd3c9dd93e4436d4b2dc9bf"
+      },
+      {
+        "path": "research/ongoing/slice-c4-early-vb5-a-only.json.queries.json",
+        "bytes": 5684314,
+        "sha256": "2ab570d8ad705277ca37833c4110d545bbc4adedfccb566ebdbe732e2c798ba8"
+      },
+      {
+        "path": "research/ongoing/slice-c4-early-vb5-queries.json",
+        "bytes": 5189550,
+        "sha256": "2ed7568e9d4044fd1ff1deea723b4ff0f02bf47516639a74b911712447a611e6"
+      },
+      {
+        "path": "research/ongoing/slice-c4-three-wall-proof.jsonl",
+        "bytes": 32043327,
+        "sha256": "75550a574f8d796758360246674ba4441c58c98b9ddc9be78cbad34cc00cbed9"
+      },
+      {
+        "path": "research/ongoing/slice-c4-two-wall-certificate.json",
+        "bytes": 18478865,
+        "sha256": "e2e8b3f333c717fa78ed0b0bedc5abdc27328b2719c02f3a5ebd1c79af145c67"
+      },
+      {
+        "path": "research/ongoing/slice-early-va8-two-a-walls-certified.json.proof.jsonl",
+        "bytes": 5586737,
+        "sha256": "4fe6363f6595d19ec2fcb20b192fdf904d07648297900c83205022621bce91e1"
+      }
+    ]
+  }
+]
