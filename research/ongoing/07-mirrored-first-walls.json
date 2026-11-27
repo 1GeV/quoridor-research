@@ -1,0 +1,868 @@
+{
+  "mirrorResponses": [
+    {
+      "first": "Ha1",
+      "second": "Hh8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Va1",
+      "second": "Vh8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hb1",
+      "second": "Hg8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vb1",
+      "second": "Vg8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hc1",
+      "second": "Hf8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vc1",
+      "second": "Vf8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hd1",
+      "second": "He8",
+      "sign": 1,
+      "rank": 19
+    },
+    {
+      "first": "Vd1",
+      "second": "Ve8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "He1",
+      "second": "Hd8",
+      "sign": 1,
+      "rank": 19
+    },
+    {
+      "first": "Ve1",
+      "second": "Vd8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hf1",
+      "second": "Hc8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vf1",
+      "second": "Vc8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hg1",
+      "second": "Hb8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vg1",
+      "second": "Vb8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hh1",
+      "second": "Ha8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vh1",
+      "second": "Va8",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Ha2",
+      "second": "Hh7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Va2",
+      "second": "Vh7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hb2",
+      "second": "Hg7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vb2",
+      "second": "Vg7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hc2",
+      "second": "Hf7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vc2",
+      "second": "Vf7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hd2",
+      "second": "He7",
+      "sign": 1,
+      "rank": 19
+    },
+    {
+      "first": "Vd2",
+      "second": "Ve7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "He2",
+      "second": "Hd7",
+      "sign": 1,
+      "rank": 19
+    },
+    {
+      "first": "Ve2",
+      "second": "Vd7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hf2",
+      "second": "Hc7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vf2",
+      "second": "Vc7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hg2",
+      "second": "Hb7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vg2",
+      "second": "Vb7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hh2",
+      "second": "Ha7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vh2",
+      "second": "Va7",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Ha3",
+      "second": "Hh6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Va3",
+      "second": "Vh6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hb3",
+      "second": "Hg6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vb3",
+      "second": "Vg6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hc3",
+      "second": "Hf6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vc3",
+      "second": "Vf6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hd3",
+      "second": "He6",
+      "sign": 1,
+      "rank": 19
+    },
+    {
+      "first": "Vd3",
+      "second": "Ve6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "He3",
+      "second": "Hd6",
+      "sign": 1,
+      "rank": 19
+    },
+    {
+      "first": "Ve3",
+      "second": "Vd6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hf3",
+      "second": "Hc6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vf3",
+      "second": "Vc6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hg3",
+      "second": "Hb6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vg3",
+      "second": "Vb6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hh3",
+      "second": "Ha6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vh3",
+      "second": "Va6",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Ha4",
+      "second": "Hh5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Va4",
+      "second": "Vh5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hb4",
+      "second": "Hg5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vb4",
+      "second": "Vg5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hc4",
+      "second": "Hf5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vc4",
+      "second": "Vf5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hd4",
+      "second": "He5",
+      "sign": 2,
+      "rank": 20
+    },
+    {
+      "first": "Vd4",
+      "second": "Ve5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "He4",
+      "second": "Hd5",
+      "sign": 2,
+      "rank": 20
+    },
+    {
+      "first": "Ve4",
+      "second": "Vd5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hf4",
+      "second": "Hc5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vf4",
+      "second": "Vc5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hg4",
+      "second": "Hb5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vg4",
+      "second": "Vb5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hh4",
+      "second": "Ha5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vh4",
+      "second": "Va5",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Ha5",
+      "second": "Hh4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Va5",
+      "second": "Vh4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hb5",
+      "second": "Hg4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vb5",
+      "second": "Vg4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hc5",
+      "second": "Hf4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vc5",
+      "second": "Vf4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hd5",
+      "second": "He4",
+      "sign": 2,
+      "rank": 20
+    },
+    {
+      "first": "Vd5",
+      "second": "Ve4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "He5",
+      "second": "Hd4",
+      "sign": 2,
+      "rank": 20
+    },
+    {
+      "first": "Ve5",
+      "second": "Vd4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hf5",
+      "second": "Hc4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vf5",
+      "second": "Vc4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hg5",
+      "second": "Hb4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vg5",
+      "second": "Vb4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hh5",
+      "second": "Ha4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vh5",
+      "second": "Va4",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Ha6",
+      "second": "Hh3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Va6",
+      "second": "Vh3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hb6",
+      "second": "Hg3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vb6",
+      "second": "Vg3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hc6",
+      "second": "Hf3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vc6",
+      "second": "Vf3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hd6",
+      "second": "He3",
+      "sign": 1,
+      "rank": 19
+    },
+    {
+      "first": "Vd6",
+      "second": "Ve3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "He6",
+      "second": "Hd3",
+      "sign": 1,
+      "rank": 19
+    },
+    {
+      "first": "Ve6",
+      "second": "Vd3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hf6",
+      "second": "Hc3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vf6",
+      "second": "Vc3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hg6",
+      "second": "Hb3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vg6",
+      "second": "Vb3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hh6",
+      "second": "Ha3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vh6",
+      "second": "Va3",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Ha7",
+      "second": "Hh2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Va7",
+      "second": "Vh2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hb7",
+      "second": "Hg2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vb7",
+      "second": "Vg2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hc7",
+      "second": "Hf2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vc7",
+      "second": "Vf2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hd7",
+      "second": "He2",
+      "sign": 1,
+      "rank": 19
+    },
+    {
+      "first": "Vd7",
+      "second": "Ve2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "He7",
+      "second": "Hd2",
+      "sign": 1,
+      "rank": 19
+    },
+    {
+      "first": "Ve7",
+      "second": "Vd2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hf7",
+      "second": "Hc2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vf7",
+      "second": "Vc2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hg7",
+      "second": "Hb2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vg7",
+      "second": "Vb2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hh7",
+      "second": "Ha2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vh7",
+      "second": "Va2",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Ha8",
+      "second": "Hh1",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Va8",
+      "second": "Vh1",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hb8",
+      "second": "Hg1",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vb8",
+      "second": "Vg1",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hc8",
+      "second": "Hf1",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vc8",
+      "second": "Vf1",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hd8",
+      "second": "He1",
+      "sign": 1,
+      "rank": 19
+    },
+    {
+      "first": "Vd8",
+      "second": "Ve1",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "He8",
+      "second": "Hd1",
+      "sign": 1,
+      "rank": 19
+    },
+    {
+      "first": "Ve8",
+      "second": "Vd1",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hf8",
+      "second": "Hc1",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vf8",
+      "second": "Vc1",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hg8",
+      "second": "Hb1",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vg8",
+      "second": "Vb1",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Hh8",
+      "second": "Ha1",
+      "sign": 2,
+      "rank": 16
+    },
+    {
+      "first": "Vh8",
+      "second": "Va1",
+      "sign": 2,
+      "rank": 16
+    }
+  ],
+  "notWinningForB": [
+    "Hd1",
+    "He1",
+    "Hd2",
+    "He2",
+    "Hd3",
+    "He3",
+    "Hd6",
+    "He6",
+    "Hd7",
+    "He7",
+    "Hd8",
+    "He8"
+  ],
+  "centralHorizontal": [
+    [
+      "Hd1",
+      1,
+      19
+    ],
+    [
+      "He1",
+      1,
+      19
+    ],
+    [
+      "Hd2",
+      1,
+      19
+    ],
+    [
+      "He2",
+      1,
+      19
+    ],
+    [
+      "Hd3",
+      1,
+      19
+    ],
+    [
+      "He3",
+      1,
+      19
+    ],
+    [
+      "Hd4",
+      2,
+      20
+    ],
+    [
+      "He4",
+      2,
+      20
+    ],
+    [
+      "Hd5",
+      2,
+      20
+    ],
+    [
+      "He5",
+      2,
+      20
+    ],
+    [
+      "Hd6",
+      1,
+      19
+    ],
+    [
+      "He6",
+      1,
+      19
+    ],
+    [
+      "Hd7",
+      1,
+      19
+    ],
+    [
+      "He7",
+      1,
+      19
+    ],
+    [
+      "Hd8",
+      1,
+      19
+    ],
+    [
+      "He8",
+      1,
+      19
+    ]
+  ]
+}

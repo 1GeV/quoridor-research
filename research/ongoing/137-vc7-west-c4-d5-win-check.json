@@ -1,0 +1,1242 @@
+{
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vc7",
+    "d7",
+    "Hd6",
+    "Va5",
+    "g4",
+    "e7",
+    "f4",
+    "f7",
+    "e4",
+    "f6",
+    "d4",
+    "e6",
+    "c4",
+    "d6",
+    "Vc5",
+    "Vd5",
+    "c3",
+    "d5",
+    "d3",
+    "d4",
+    "d5",
+    "c4"
+  ],
+  "summary": {
+    "first_replies": 80,
+    "second_reply_counts": {
+      "d4": 78,
+      "Hb7": 76
+    },
+    "bound_from_half_turn_55": 20,
+    "latest_winning_half_turn": 75
+  },
+  "plans": {
+    "d4": {
+      "A_move": "Va7",
+      "plans": {
+        "b4": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "e4": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "d3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "d5": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Ha1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hb1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hb3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hc1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hc3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hc4": [
+          11,
+          null,
+          "c4 b4 b5 b6 b7 b8 b9"
+        ],
+        "Hd1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hd3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hd4": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hd7": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "He1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "He3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "He4": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "He5": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "He7": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hf1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hf3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hf4": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hf5": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hf6": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hf7": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hg1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hg3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hg4": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hg5": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hg6": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hg7": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hh1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hh3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hh4": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hh5": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hh6": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Hh7": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Va1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vb1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vb3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vb4": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vb5": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vb6": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vb7": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vb8": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vc1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vc2": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vd1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vd3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vd7": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Ve1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Ve2": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Ve3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Ve4": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Ve5": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Ve6": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Ve7": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Ve8": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vf1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vf3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vf4": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vf5": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vf6": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vf7": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vg1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vg2": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vg3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vg4": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vg5": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vg6": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vg7": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vg8": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vh1": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vh3": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vh4": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vh5": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vh6": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ],
+        "Vh7": [
+          9,
+          null,
+          "c4 c5 c6 c7 c8 c9"
+        ]
+      },
+      "bound": 13
+    },
+    "d6": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Ha1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Ha7": [
+      11,
+      "Ha8",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Ha8": [
+      11,
+      "Vb8",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hb1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hb3": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hb7": {
+      "A_move": "b4",
+      "plans": {
+        "d4": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "d6": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Ha1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Ha8": [
+          15,
+          null,
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hb1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hb3": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hb8": [
+          11,
+          null,
+          "b4 b5 b6 b7 a7 a8 a9"
+        ],
+        "Hc1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hc3": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hd1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hd3": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hd7": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "He1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "He3": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "He4": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "He5": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "He7": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hf1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hf3": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hf4": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hf5": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hf6": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hf7": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hg1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hg3": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hg4": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hg5": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hg6": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hg7": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hh1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hh3": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hh4": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hh5": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hh6": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Hh7": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Va1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Va8": [
+          11,
+          null,
+          "b4 b5 b6 b7 a7 a8 a9"
+        ],
+        "Vb1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vb3": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vb4": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vb5": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vb6": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vb8": [
+          11,
+          null,
+          "b4 b5 b6 b7 a7 a8 a9"
+        ],
+        "Vc1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vc2": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vd1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vd3": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vd7": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Ve1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Ve2": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Ve3": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Ve4": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Ve5": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Ve6": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Ve7": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Ve8": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vf1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vf3": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vf4": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vf5": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vf6": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vf7": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vg1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vg2": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vg3": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vg4": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vg5": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vg6": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vg7": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vg8": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vh1": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vh3": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vh4": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vh5": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vh6": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ],
+        "Vh7": [
+          17,
+          "Ha8",
+          "b4 b5 b6 b7 a7 a8 b8 c8 c9"
+        ]
+      },
+      "bound": 19
+    },
+    "Hb8": [
+      15,
+      "Ha7",
+      "c4 c5 c6 c7 c8 b8 a8 a9"
+    ],
+    "Hc1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hc3": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hd1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hd3": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hd7": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "He1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "He3": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "He4": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "He5": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "He7": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hf1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hf3": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hf4": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hf5": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hf6": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hf7": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hg1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hg3": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hg4": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hg5": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hg6": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hg7": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hh1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hh3": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hh4": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hh5": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hh6": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Hh7": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Va1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Va7": [
+      9,
+      null,
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Va8": [
+      11,
+      "Ha7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vb1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vb3": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vb4": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vb5": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vb6": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vb7": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vb8": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vc1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vc2": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vd1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vd3": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vd7": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Ve1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Ve2": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Ve3": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Ve4": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Ve5": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Ve6": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Ve7": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Ve8": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vf1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vf3": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vf4": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vf5": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vf6": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vf7": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vg1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vg2": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vg3": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vg4": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vg5": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vg6": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vg7": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vg8": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vh1": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vh3": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vh4": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vh5": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vh6": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ],
+    "Vh7": [
+      11,
+      "Va7",
+      "c4 c5 c6 c7 c8 c9"
+    ]
+  }
+}

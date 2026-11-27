@@ -1,0 +1,86 @@
+{
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vb7",
+    "c8",
+    "Hb8",
+    "Vc7",
+    "g4",
+    "c7",
+    "f4",
+    "c6",
+    "Vb5",
+    "Vc5",
+    "e4",
+    "c5",
+    "d4",
+    "c4"
+  ],
+  "root": [
+    "c4",
+    "d4",
+    "B"
+  ],
+  "stock": [
+    3,
+    4
+  ],
+  "winner": "A",
+  "covered_replies": 84,
+  "guarded_route_replies": 83,
+  "guarded_route_leaves": 12240,
+  "b4": {
+    "root_position": [
+      "c4",
+      "b4",
+      "A"
+    ],
+    "real_stock": [
+      3,
+      4
+    ],
+    "winner": "A",
+    "certified_stock": [
+      0,
+      4
+    ],
+    "full_rule_states": 27261120,
+    "layout_groups": 1877621,
+    "replayed_edges": 97508233,
+    "terminal_edges": 9350483,
+    "half_turn_bound": 69
+  },
+  "half_turn_bound": 70
+}

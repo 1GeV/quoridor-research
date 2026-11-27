@@ -1,0 +1,102 @@
+[
+  {
+    "initial": [
+      10,
+      0
+    ],
+    "history": [
+      "Ha1",
+      "e8",
+      "Ha2",
+      "e7",
+      "Ha3",
+      "e6",
+      "Ha4",
+      "e5",
+      "Ha5",
+      "e4",
+      "Ha6",
+      "e3",
+      "Ha7",
+      "e2",
+      "Hd1"
+    ],
+    "name": "Stage 44 latest cut without correction with two A walls"
+  },
+  {
+    "initial": [
+      10,
+      10
+    ],
+    "history": [
+      "Ha1",
+      "e8",
+      "Ha2",
+      "e7",
+      "Ha3",
+      "e6",
+      "Ha4",
+      "e5",
+      "Ha5",
+      "e4",
+      "Ha6",
+      "e3",
+      "Ha7",
+      "e2",
+      "Hd1"
+    ],
+    "name": "Stage 44 latest cut without correction at standard reserves"
+  },
+  {
+    "initial": [
+      7,
+      1
+    ],
+    "history": [
+      "Ha8",
+      "e8",
+      "e2",
+      "e7",
+      "e3",
+      "e6",
+      "e4",
+      "Hd7",
+      "Ha7",
+      "e5",
+      "d4",
+      "e4",
+      "Ha6",
+      "e3",
+      "Ha5",
+      "e2",
+      "Hd1"
+    ],
+    "name": "Stage 44 latest cut after correction with two A walls"
+  },
+  {
+    "initial": [
+      10,
+      10
+    ],
+    "history": [
+      "Ha8",
+      "e8",
+      "e2",
+      "e7",
+      "e3",
+      "e6",
+      "e4",
+      "Hd7",
+      "Ha7",
+      "e5",
+      "d4",
+      "e4",
+      "Ha6",
+      "e3",
+      "Ha5",
+      "e2",
+      "Hd1"
+    ],
+    "name": "Stage 44 latest cut after correction at standard reserves"
+  }
+]

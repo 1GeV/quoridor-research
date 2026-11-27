@@ -1,0 +1,6 @@
+Lean (version 4.32.0, x86_64-w64-windows-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+Proof SHA-256: F74E0CE0FA694B635C263477B16471803440CFA369081943B2037275D3335EA9
+'QuoridorRace.sameRowJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuoridorRace.sameDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuoridorRace.boundFromHorizontalJumps' depends on axioms: [propext, Quot.sound]
+Exit code 0

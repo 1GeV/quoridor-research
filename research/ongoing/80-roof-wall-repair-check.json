@@ -1,0 +1,709 @@
+{
+  "totalReplies": 106,
+  "certified": 99,
+  "byBound": {
+    "3": 2,
+    "7": 1,
+    "9": 96
+  },
+  "unresolved": [
+    "Hb7",
+    "Hb8",
+    "Va7",
+    "Va8",
+    "Vb7",
+    "Vc7",
+    "Vc8"
+  ],
+  "witnesses": {
+    "g4": {
+      "bound": 9,
+      "immediateReplies": 106,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "i4": {
+      "bound": 9,
+      "immediateReplies": 105,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "h3": {
+      "bound": 9,
+      "immediateReplies": 105,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "h5": {
+      "bound": 9,
+      "immediateReplies": 106,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Ha1": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Ha5": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Ha6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Ha7": {
+      "bound": 7,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "follow suffix"
+      }
+    },
+    "Ha8": {
+      "bound": 3,
+      "immediateReplies": 103,
+      "cuts": {}
+    },
+    "Hb1": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hb3": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hb4": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hb5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hb6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hc1": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hc3": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hc4": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hc5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hc6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hc7": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hd1": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hd3": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hd4": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hd5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hd6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hd7": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "He1": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "He3": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "He4": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "He5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "He6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "He7": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hf1": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hf3": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hf4": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hf5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hf6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hf7": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hg1": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hg3": {
+      "bound": 9,
+      "immediateReplies": 101,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hg4": {
+      "bound": 9,
+      "immediateReplies": 101,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hg5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hg6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hg7": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hh1": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hh3": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hh4": {
+      "bound": 9,
+      "immediateReplies": 101,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hh5": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hh6": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Hh7": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Va1": {
+      "bound": 9,
+      "immediateReplies": 104,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Va5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Va6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vb1": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vb3": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vb4": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vb5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vb6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vb8": {
+      "bound": 3,
+      "immediateReplies": 103,
+      "cuts": {}
+    },
+    "Vc1": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vc2": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vc3": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vc4": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vc5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vc6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vd1": {
+      "bound": 9,
+      "immediateReplies": 104,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vd3": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vd4": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vd5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vd6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vd7": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Ve1": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Ve2": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Ve3": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Ve4": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Ve5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Ve6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Ve7": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Ve8": {
+      "bound": 9,
+      "immediateReplies": 104,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vf1": {
+      "bound": 9,
+      "immediateReplies": 104,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vf3": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vf4": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vf5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vf6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vf7": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vg1": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vg2": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vg3": {
+      "bound": 9,
+      "immediateReplies": 100,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vg4": {
+      "bound": 9,
+      "immediateReplies": 101,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vg5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vg6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vg7": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vg8": {
+      "bound": 9,
+      "immediateReplies": 104,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vh1": {
+      "bound": 9,
+      "immediateReplies": 104,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vh3": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vh4": {
+      "bound": 9,
+      "immediateReplies": 101,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vh5": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vh6": {
+      "bound": 9,
+      "immediateReplies": 102,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    },
+    "Vh7": {
+      "bound": 9,
+      "immediateReplies": 103,
+      "cuts": {
+        "Hb8": "place Ha7, then follow suffix"
+      }
+    }
+  }
+}

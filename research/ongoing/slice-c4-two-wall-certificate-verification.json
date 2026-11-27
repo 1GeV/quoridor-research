@@ -1,0 +1,19 @@
+{
+  "root_position": [
+    "c4",
+    "b4",
+    "A"
+  ],
+  "actual_stock": [
+    3,
+    4
+  ],
+  "certified_stock": [
+    0,
+    2
+  ],
+  "rows": 136980,
+  "edges": 374660,
+  "goal_edges": 39089,
+  "worst_half_turns": 23
+}

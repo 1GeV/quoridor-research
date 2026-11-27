@@ -1,0 +1,3 @@
+'Quoridor.RoofSprint.defenderCannotFinish' depends on axioms: [propext, Quot.sound]
+'Quoridor.RoofSprint.recoveryFits' depends on axioms: [propext, Quot.sound]
+'Quoridor.RoofSprint.defenderCannotFinishWithWallSlack' depends on axioms: [propext, Quot.sound]

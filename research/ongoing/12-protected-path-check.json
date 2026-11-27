@@ -1,0 +1,61 @@
+{
+  "overlap_example": {
+    "prefix_half_turns": 16,
+    "A_route": [
+      "e7",
+      "e8",
+      "e9"
+    ],
+    "B_cell": [
+      9,
+      7
+    ],
+    "reserves": [
+      8,
+      8
+    ],
+    "earliest_B_turns_without_contact": 6,
+    "geometrically_incompatible_attacks": [
+      "H(d,7)",
+      "H(d,8)",
+      "H(e,7)",
+      "H(e,8)"
+    ],
+    "attacks_forbidden_by_route_legality": [],
+    "A_forced_win_within_half_turns": 3
+  },
+  "route_legality_example": {
+    "prefix_half_turns": 28,
+    "A_route": [
+      "a7",
+      "a8",
+      "a9"
+    ],
+    "B_cell": [
+      5,
+      7
+    ],
+    "reserves": [
+      6,
+      6
+    ],
+    "earliest_B_turns_without_contact": 6,
+    "geometrically_incompatible_attacks": [
+      "H(a,8)"
+    ],
+    "attacks_forbidden_by_route_legality": [
+      "H(a,7)"
+    ],
+    "A_forced_win_within_half_turns": 3
+  },
+  "first_position_shortcut_counterexample": {
+    "prefix_half_turns": 16,
+    "attacking_wall": "H(d,7)",
+    "cut_edge_indices": [
+      0,
+      2
+    ],
+    "legal_before_A_steps": false,
+    "legal_after_A_steps_to_d8": true
+  }
+}

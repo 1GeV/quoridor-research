@@ -1,0 +1,95 @@
+[
+  {
+    "name": "Stage 17 contact regression",
+    "verified_prefix": true,
+    "outcome": "B",
+    "half_turn_bound": 3,
+    "rows": 57,
+    "checked_edges": 164,
+    "checked_wall_edges": 104
+  },
+  {
+    "name": "Stage 13 independently verified draw regression",
+    "verified_prefix": true,
+    "outcome": "draw",
+    "safety": [
+      {
+        "defender": "A",
+        "positions": 395,
+        "checked_edges": 702
+      },
+      {
+        "defender": "B",
+        "positions": 173,
+        "checked_edges": 281
+      }
+    ]
+  },
+  {
+    "name": "zero-wall opening",
+    "verified_prefix": true,
+    "outcome": "B",
+    "half_turn_bound": 16,
+    "rows": 159,
+    "checked_edges": 335,
+    "checked_wall_edges": 0
+  },
+  {
+    "name": "Stage 44 latest cut without correction",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  },
+  {
+    "name": "Stage 44 latest cut after correction",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  },
+  {
+    "name": "Stage 45 e6/e3 cut",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  },
+  {
+    "name": "Stage 45 e7/e2 cut",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  },
+  {
+    "name": "Stage 45 e7/e2 mirrored cut",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  },
+  {
+    "name": "Stage 45 e6/e3 cut with just one B wall available",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  },
+  {
+    "name": "Stage 45 e7/e2 cut with just one B wall available",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 8,
+    "rows": 1335,
+    "checked_edges": 2746,
+    "checked_wall_edges": 861
+  },
+  {
+    "name": "Stage 48 e6/e3 farther cut",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  },
+  {
+    "name": "Stage 49 two-wall obstruction, full stocks",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  },
+  {
+    "name": "Stage 49 two-wall obstruction, B walls exhausted",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 9,
+    "rows": 87,
+    "checked_edges": 160,
+    "checked_wall_edges": 1
+  }
+]

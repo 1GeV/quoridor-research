@@ -1,0 +1,15 @@
+Lean (version 4.32.0, x86_64-w64-windows-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+Source SHA-256: AC26ACEBA9F35FD71BA6A8931E451270D131CAA22CC478622C7285BF14B643DE
+Exit code: 0
+("base replies", [(3, 8), (6, 8), (4, 7), (4, 9)])
+("replies after V(e,8)", [(3, 8), (5, 9), (5, 7), (4, 7), (4, 9)])
+("replies after H(c,8)", [(3, 8), (6, 8), (4, 7)])
+'LastWall.audit_iff_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastWall.audit_implies_forcesBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastWall.keepExposed_iff_gainGuard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastWall.keepsPosWhenBlocking_of_matching' does not depend on any axioms
+'LastWall.singleton_deletion_exposes' does not depend on any axioms
+'LastWall.Example.exposingWallBreaksFixedCertificate' does not depend on any axioms
+'LastWall.Example.strictRefinement' depends on axioms: [propext, Quot.sound]
+'LastWall.Example.mem_replies_iff' depends on axioms: [propext, Quot.sound]
+'LastWall.Example.repairedCertificate' does not depend on any axioms

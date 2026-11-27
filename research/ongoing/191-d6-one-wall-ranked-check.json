@@ -1,0 +1,86 @@
+{
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vc8",
+    "d7",
+    "Vc6",
+    "Va5",
+    "g4",
+    "d6",
+    "Vc4",
+    "d5",
+    "Hc3",
+    "Ve3",
+    "Vd4"
+  ],
+  "deadlines": {
+    "Hd5": {
+      "f4": 87,
+      "g3": 83,
+      "g5": 87,
+      "h4": 83
+    },
+    "He5": {
+      "f4": 91,
+      "g3": 91,
+      "g5": 91,
+      "h4": 91
+    },
+    "Vd6": {
+      "g4": 91
+    }
+  },
+  "counts": {
+    "Hd5": {
+      "pawn_edges": 117867,
+      "wall_edges": 27736,
+      "states": 61089,
+      "repair_edges": 0
+    },
+    "He5": {
+      "pawn_edges": 152880,
+      "wall_edges": 36253,
+      "states": 80751,
+      "repair_edges": 9
+    },
+    "Vd6": {
+      "pawn_edges": 127466,
+      "wall_edges": 29432,
+      "states": 66820,
+      "repair_edges": 15
+    }
+  },
+  "latest_finish": 91
+}

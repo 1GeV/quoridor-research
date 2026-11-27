@@ -1,0 +1,140 @@
+{
+  "cases": [
+    {
+      "name": "roof-Va7-Hb8-h9",
+      "attacker": "A",
+      "attackerWalls": true,
+      "horizon": 9,
+      "entry": {
+        "position": [
+          "c8",
+          "h4",
+          "A"
+        ],
+        "stocks": [
+          5,
+          5
+        ],
+        "walls": [
+          "Hb2",
+          "Hd2",
+          "Hf2",
+          "Hh2",
+          "Va3",
+          "Va7",
+          "Hb8",
+          "Hd8",
+          "Hf8",
+          "Hh8"
+        ]
+      },
+      "limits": {
+        "nodes": 18000,
+        "wallTests": 400000,
+        "belief": 3000
+      }
+    },
+    {
+      "name": "roof-Va7-Hb8-h13",
+      "attacker": "A",
+      "attackerWalls": true,
+      "horizon": 13,
+      "entry": {
+        "position": [
+          "c8",
+          "h4",
+          "A"
+        ],
+        "stocks": [
+          5,
+          5
+        ],
+        "walls": [
+          "Hb2",
+          "Hd2",
+          "Hf2",
+          "Hh2",
+          "Va3",
+          "Va7",
+          "Hb8",
+          "Hd8",
+          "Hf8",
+          "Hh8"
+        ]
+      },
+      "limits": {
+        "nodes": 18000,
+        "wallTests": 400000,
+        "belief": 3000
+      }
+    },
+    {
+      "name": "roof-Va8-Hb8-h9",
+      "attacker": "A",
+      "attackerWalls": true,
+      "horizon": 9,
+      "entry": {
+        "position": [
+          "c8",
+          "h4",
+          "A"
+        ],
+        "stocks": [
+          5,
+          5
+        ],
+        "walls": [
+          "Hb2",
+          "Hd2",
+          "Hf2",
+          "Hh2",
+          "Va3",
+          "Va8",
+          "Hb8",
+          "Hd8",
+          "Hf8",
+          "Hh8"
+        ]
+      },
+      "limits": {
+        "nodes": 18000,
+        "wallTests": 400000,
+        "belief": 3000
+      }
+    },
+    {
+      "name": "roof-Va8-Hb8-h13",
+      "attacker": "A",
+      "attackerWalls": true,
+      "horizon": 13,
+      "entry": {
+        "position": [
+          "c8",
+          "h4",
+          "A"
+        ],
+        "stocks": [
+          5,
+          5
+        ],
+        "walls": [
+          "Hb2",
+          "Hd2",
+          "Hf2",
+          "Hh2",
+          "Va3",
+          "Va8",
+          "Hb8",
+          "Hd8",
+          "Hf8",
+          "Hh8"
+        ]
+      },
+      "limits": {
+        "nodes": 18000,
+        "wallTests": 400000,
+        "belief": 3000
+      }
+    }
+  ]
+}

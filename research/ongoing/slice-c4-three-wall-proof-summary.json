@@ -1,0 +1,107 @@
+[
+  {
+    "name": "c4 contact after B:b4",
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vb7",
+      "c8",
+      "Hb8",
+      "Vc7",
+      "g4",
+      "c7",
+      "f4",
+      "c6",
+      "Vb5",
+      "Vc5",
+      "e4",
+      "c5",
+      "d4",
+      "c4",
+      "b4"
+    ],
+    "position": [
+      "c4",
+      "b4",
+      "A"
+    ],
+    "actualStock": [
+      3,
+      4
+    ],
+    "solved": [
+      {
+        "stock": [
+          0,
+          2
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 2962,
+          "B": 7280,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          0,
+          3
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 2626,
+          "B": 7616,
+          "draw": 0
+        }
+      }
+    ],
+    "stats": {
+      "layoutSlices": 104772,
+      "callsByStock": {
+        "0,2": 88,
+        "0,1": 3724,
+        "0,0": 100959,
+        "0,3": 1
+      },
+      "cacheHits": 799576,
+      "modeledExitStates": 2325511938
+    },
+    "certificate": {
+      "rootStock": 3,
+      "rows": 2412428,
+      "groups": 97645,
+      "terminalEdges": 728279
+    }
+  }
+]

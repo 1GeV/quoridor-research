@@ -1,0 +1,22 @@
+{
+  "6": {
+    "on_file": {
+      "examined": 8826,
+      "obstructions": 120
+    },
+    "sidestepped": {
+      "examined": 936,
+      "obstructions": 28
+    }
+  },
+  "7": {
+    "on_file": {
+      "examined": 2936,
+      "obstructions": 48
+    },
+    "sidestepped": {
+      "examined": 288,
+      "obstructions": 10
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "budgets": [
+    2,
+    1
+  ],
+  "evaluationsByWallsRemaining": [
+    1391,
+    873,
+    135,
+    1
+  ],
+  "cap": 2400,
+  "reports": [
+    {
+      "allowedA": [
+        "Hd8",
+        "Hf8",
+        "Hc8",
+        "He8"
+      ],
+      "outcome": 2,
+      "rankToExit": 10
+    }
+  ],
+  "AWinFound": false
+}

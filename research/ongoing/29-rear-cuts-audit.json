@@ -1,0 +1,58 @@
+[
+  {
+    "retained_round": 1,
+    "states": 1,
+    "edges_checked": 8,
+    "B_wins": 0,
+    "retreat_finishes": 0
+  },
+  {
+    "retained_round": 2,
+    "states": 8,
+    "edges_checked": 75,
+    "B_wins": 0,
+    "retreat_finishes": 0
+  },
+  {
+    "retained_round": 3,
+    "states": 36,
+    "edges_checked": 359,
+    "B_wins": 0,
+    "retreat_finishes": 0
+  },
+  {
+    "retained_round": 4,
+    "states": 112,
+    "edges_checked": 1245,
+    "B_wins": 0,
+    "retreat_finishes": 0
+  },
+  {
+    "retained_round": 5,
+    "states": 348,
+    "edges_checked": 4240,
+    "B_wins": 0,
+    "retreat_finishes": 0
+  },
+  {
+    "retained_round": 6,
+    "states": 1064,
+    "edges_checked": 14546,
+    "B_wins": 140,
+    "retreat_finishes": 4
+  },
+  {
+    "retained_round": 7,
+    "states": 3344,
+    "edges_checked": 51180,
+    "B_wins": 12507,
+    "retreat_finishes": 45
+  },
+  {
+    "retained_round": 8,
+    "states": 7964,
+    "edges_checked": 128346,
+    "B_wins": 126806,
+    "retreat_finishes": 1540
+  }
+]

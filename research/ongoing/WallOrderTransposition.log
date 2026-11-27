@@ -1,0 +1,1 @@
+'Quoridor.Standard.swap_walls_around_A_step' depends on axioms: [propext, Classical.choice, Quot.sound]

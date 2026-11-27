@@ -1,0 +1,210 @@
+{
+  "exact_history_source": "frontier-roof-six-cases.json, replayed from standard opening",
+  "quantifiers": "For each of two specified B replies (Vc7 then Vc8), the named A pawn start is followed by one named legal B wall. After that, for every legal A wall, the output gives a legal B reply that defeats the class of immediate bridge-protected pawn suffixes of length at most eight.",
+  "results": [
+    {
+      "initial_B_reply": "Vc7",
+      "A_tested_pawn_start": "d7",
+      "B_counterwall": "Hd6",
+      "A_distance_before_start": 6,
+      "A_distance_after_start": 5,
+      "A_distance_after_counterwall": 9,
+      "B_distance_before_counterwall": 12,
+      "B_distance_after_counterwall": 12,
+      "A_legal_wall_repairs_exhausted": 92,
+      "every_repair_has_concrete_B_reply_against_protected_suffix": true,
+      "failure_reply_histogram": {
+        "g4": 90,
+        "i4": 2
+      },
+      "repair_counterreply_examples": {
+        "Ha1": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha5": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha6": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha7": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha8": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Hb1": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Hb3": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Hb4": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        }
+      },
+      "scope": "Does not rule out A pawn adaptation, two or more further A walls, or a route that is not immediately bridge-protected."
+    },
+    {
+      "initial_B_reply": "Vc7",
+      "A_tested_pawn_start": "e8",
+      "B_counterwall": "Vc5",
+      "A_distance_before_start": 6,
+      "A_distance_after_start": 7,
+      "A_distance_after_counterwall": 11,
+      "B_distance_before_counterwall": 12,
+      "B_distance_after_counterwall": 12,
+      "A_legal_wall_repairs_exhausted": 93,
+      "every_repair_has_concrete_B_reply_against_protected_suffix": true,
+      "failure_reply_histogram": {
+        "g4": 91,
+        "i4": 2
+      },
+      "repair_counterreply_examples": {
+        "Ha1": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha5": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha6": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha7": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha8": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Hb1": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Hb3": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Hb5": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        }
+      },
+      "scope": "Does not rule out A pawn adaptation, two or more further A walls, or a route that is not immediately bridge-protected."
+    },
+    {
+      "initial_B_reply": "Vc8",
+      "A_tested_pawn_start": "d7",
+      "B_counterwall": "Vc6",
+      "A_distance_before_start": 4,
+      "A_distance_after_start": 3,
+      "A_distance_after_counterwall": 7,
+      "B_distance_before_counterwall": 12,
+      "B_distance_after_counterwall": 12,
+      "A_legal_wall_repairs_exhausted": 97,
+      "every_repair_has_concrete_B_reply_against_protected_suffix": true,
+      "failure_reply_histogram": {
+        "g4": 95,
+        "i4": 2
+      },
+      "repair_counterreply_examples": {
+        "Ha1": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha5": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha6": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha7": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha8": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Hb1": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Hb3": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Hb4": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        }
+      },
+      "scope": "Does not rule out A pawn adaptation, two or more further A walls, or a route that is not immediately bridge-protected."
+    },
+    {
+      "initial_B_reply": "Vc8",
+      "A_tested_pawn_start": "e8",
+      "B_counterwall": "Vc6",
+      "A_distance_before_start": 4,
+      "A_distance_after_start": 5,
+      "A_distance_after_counterwall": 9,
+      "B_distance_before_counterwall": 12,
+      "B_distance_after_counterwall": 12,
+      "A_legal_wall_repairs_exhausted": 97,
+      "every_repair_has_concrete_B_reply_against_protected_suffix": true,
+      "failure_reply_histogram": {
+        "g4": 95,
+        "i4": 2
+      },
+      "repair_counterreply_examples": {
+        "Ha1": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha5": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha6": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha7": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Ha8": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Hb1": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Hb3": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        },
+        "Hb4": {
+          "B_reply": "g4",
+          "reason": "no bridge-protected path within 8 A pawn moves"
+        }
+      },
+      "scope": "Does not rule out A pawn adaptation, two or more further A walls, or a route that is not immediately bridge-protected."
+    }
+  ]
+}

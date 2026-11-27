@@ -1,0 +1,152 @@
+[
+  {
+    "B_second_guard": "Ve1",
+    "wall_pairs": [
+      [
+        "Hc6",
+        "Vd1"
+      ],
+      [
+        "Hf6",
+        "Ve1"
+      ],
+      [
+        "Hc7",
+        "Vf7"
+      ],
+      [
+        "Vd3",
+        "Ve8"
+      ],
+      [
+        "Vd5",
+        "Va1"
+      ],
+      [
+        "Vd7",
+        "Va3"
+      ],
+      [
+        "Ve3",
+        "Va5"
+      ],
+      [
+        "Ve5",
+        "Va7"
+      ],
+      [
+        "Hc8",
+        "Vb1"
+      ]
+    ],
+    "first_live_cut_half_turn": 29,
+    "A_finish_half_turn": 35,
+    "pocket_if_He7_is_played": [
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "B_edges_including_virtual_waits": [
+      2,
+      5,
+      8
+    ],
+    "legal_B_first_wall_replies": 65
+  },
+  {
+    "B_second_guard": "Hf1",
+    "wall_pairs": [
+      [
+        "Hc6",
+        "Vd1"
+      ],
+      [
+        "Hf6",
+        "Hf1"
+      ],
+      [
+        "Hc7",
+        "Vf7"
+      ],
+      [
+        "Vd3",
+        "Ve8"
+      ],
+      [
+        "Vd5",
+        "Va1"
+      ],
+      [
+        "Vd7",
+        "Va3"
+      ],
+      [
+        "Ve3",
+        "Va5"
+      ],
+      [
+        "Ve5",
+        "Va7"
+      ],
+      [
+        "Hc8",
+        "Vb1"
+      ]
+    ],
+    "first_live_cut_half_turn": 29,
+    "A_finish_half_turn": 35,
+    "pocket_if_He7_is_played": [
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "B_edges_including_virtual_waits": [
+      2,
+      5,
+      8
+    ],
+    "legal_B_first_wall_replies": 63
+  }
+]

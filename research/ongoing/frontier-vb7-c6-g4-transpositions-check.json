@@ -1,0 +1,1411 @@
+{
+  "parent_history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vb7",
+    "c8",
+    "Hb8",
+    "Vc7",
+    "g4",
+    "c7"
+  ],
+  "expected_c6_arrivals": 92,
+  "c6_arrivals": 92,
+  "fully_covered": 17,
+  "transpositions_used": 65,
+  "remaining_defenses": {
+    "Ha1": 1,
+    "Hb1": 1,
+    "Hb3": 1,
+    "Hb5": 1,
+    "Hc1": 1,
+    "Hc3": 1,
+    "Hc4": 1,
+    "Hc5": 1,
+    "Hc6": 1,
+    "Hd1": 1,
+    "Hd3": 1,
+    "Hd5": 1,
+    "Hd6": 1,
+    "Hd7": 1,
+    "He1": 1,
+    "He3": 1,
+    "He4": 1,
+    "He5": 1,
+    "He6": 1,
+    "He7": 1,
+    "Hf1": 1,
+    "Hf3": 1,
+    "Hf4": 1,
+    "Hf5": 1,
+    "Hf6": 1,
+    "Hf7": 1,
+    "Hg1": 1,
+    "Hg3": 1,
+    "Hg4": 1,
+    "Hg5": 1,
+    "Hg6": 1,
+    "Hg7": 1,
+    "Hh1": 1,
+    "Hh3": 1,
+    "Hh4": 1,
+    "Hh5": 1,
+    "Hh6": 1,
+    "Hh7": 1,
+    "Va1": 1,
+    "Va6": 2,
+    "Va8": 2,
+    "Vb1": 1,
+    "Vb5": 70,
+    "Vc1": 1,
+    "Vc2": 1,
+    "Vc3": 1,
+    "Vc4": 1,
+    "Vd1": 1,
+    "Vd5": 1,
+    "Vd6": 1,
+    "Vd7": 1,
+    "Ve1": 1,
+    "Ve2": 1,
+    "Ve5": 1,
+    "Ve6": 1,
+    "Ve7": 1,
+    "Ve8": 1,
+    "Vf1": 1,
+    "Vf5": 1,
+    "Vf6": 1,
+    "Vf7": 1,
+    "Vg1": 1,
+    "Vg2": 1,
+    "Vg3": 1,
+    "Vg4": 1,
+    "Vg5": 1,
+    "Vg6": 1,
+    "Vg7": 1,
+    "Vg8": 1,
+    "Vh1": 1,
+    "Vh3": 1,
+    "Vh4": 1,
+    "Vh5": 1,
+    "Vh6": 1,
+    "Vh7": 1,
+    "f4": 1
+  },
+  "verified_source_policies": 8105,
+  "arrivals_by_parent_reply": {
+    "f4": {
+      "legal_defenses": 94,
+      "covered": 93,
+      "transfers": {},
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 20,
+      "route_leaves_with_multiplicity": 14384
+    },
+    "g3": {
+      "legal_defenses": 93,
+      "covered": 93,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7371
+    },
+    "h4": {
+      "legal_defenses": 94,
+      "covered": 94,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7539
+    },
+    "g5": {
+      "legal_defenses": 94,
+      "covered": 94,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7543
+    },
+    "Ha1": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Ha1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6866
+    },
+    "Ha5": {
+      "legal_defenses": 90,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 12,
+      "route_leaves_with_multiplicity": 90
+    },
+    "Hb1": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hb1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6874
+    },
+    "Hb3": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    },
+    "Hb4": {
+      "legal_defenses": 89,
+      "covered": 89,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 16,
+      "route_leaves_with_multiplicity": 260
+    },
+    "Hb5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {},
+      "unresolved": [
+        "Va8"
+      ],
+      "bound_over_covered": 12,
+      "route_leaves_with_multiplicity": 89
+    },
+    "Hc1": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hc1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6872
+    },
+    "Hc3": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hc3"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6879
+    },
+    "Hc4": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {},
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 18,
+      "route_leaves_with_multiplicity": 6474
+    },
+    "Hc5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {},
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 16,
+      "route_leaves_with_multiplicity": 7192
+    },
+    "Hd1": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hd1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6874
+    },
+    "Hd3": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hd3"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6877
+    },
+    "Hd4": {
+      "legal_defenses": 90,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 20,
+      "route_leaves_with_multiplicity": 6872
+    },
+    "Hd5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hd5"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6867
+    },
+    "Hd6": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hd6"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6872
+    },
+    "Hd7": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hd7"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    },
+    "He1": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "He1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6876
+    },
+    "He3": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "He3"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6877
+    },
+    "He4": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "He4"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6875
+    },
+    "He5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "He5"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6878
+    },
+    "He6": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "He6"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6878
+    },
+    "He7": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "He7"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6876
+    },
+    "Hf1": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hf1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6874
+    },
+    "Hf3": {
+      "legal_defenses": 89,
+      "covered": 88,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hf3"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6714
+    },
+    "Hf4": {
+      "legal_defenses": 89,
+      "covered": 88,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hf4"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6707
+    },
+    "Hf5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hf5"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6877
+    },
+    "Hf6": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hf6"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6878
+    },
+    "Hf7": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hf7"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6876
+    },
+    "Hg1": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hg1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6874
+    },
+    "Hg3": {
+      "legal_defenses": 89,
+      "covered": 88,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hg3"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6715
+    },
+    "Hg4": {
+      "legal_defenses": 89,
+      "covered": 88,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hg4"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6710
+    },
+    "Hg5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hg5"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6875
+    },
+    "Hg6": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hg6"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6876
+    },
+    "Hg7": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hg7"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6876
+    },
+    "Hh1": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hh1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7037
+    },
+    "Hh3": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hh3"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    },
+    "Hh4": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hh4"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7036
+    },
+    "Hh5": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hh5"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7041
+    },
+    "Hh6": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hh6"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7041
+    },
+    "Hh7": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hh7"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    },
+    "Va1": {
+      "legal_defenses": 92,
+      "covered": 91,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Va1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7206
+    },
+    "Va5": {
+      "legal_defenses": 89,
+      "covered": 89,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 20,
+      "route_leaves_with_multiplicity": 89
+    },
+    "Va6": {
+      "legal_defenses": 91,
+      "covered": 89,
+      "transfers": {},
+      "unresolved": [
+        "Vc3",
+        "Vc4"
+      ],
+      "bound_over_covered": 20,
+      "route_leaves_with_multiplicity": 7022
+    },
+    "Va7": {
+      "legal_defenses": 90,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 20,
+      "route_leaves_with_multiplicity": 90
+    },
+    "Va8": {
+      "legal_defenses": 92,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [
+        "Hb5",
+        "Vb5"
+      ],
+      "bound_over_covered": 20,
+      "route_leaves_with_multiplicity": 7780
+    },
+    "Vb1": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vb1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    },
+    "Vb3": {
+      "legal_defenses": 90,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 18,
+      "route_leaves_with_multiplicity": 257
+    },
+    "Vb4": {
+      "legal_defenses": 90,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 18,
+      "route_leaves_with_multiplicity": 259
+    },
+    "Vb5": {
+      "legal_defenses": 88,
+      "covered": 17,
+      "transfers": {},
+      "unresolved": [
+        "Ha1",
+        "Hb1",
+        "Hb3",
+        "Hc1",
+        "Hc3",
+        "Hc4",
+        "Hc5",
+        "Hc6",
+        "Hd1",
+        "Hd3",
+        "Hd5",
+        "Hd6",
+        "Hd7",
+        "He1",
+        "He3",
+        "He4",
+        "He5",
+        "He6",
+        "He7",
+        "Hf1",
+        "Hf3",
+        "Hf4",
+        "Hf5",
+        "Hf6",
+        "Hf7",
+        "Hg1",
+        "Hg3",
+        "Hg4",
+        "Hg5",
+        "Hg6",
+        "Hg7",
+        "Hh1",
+        "Hh3",
+        "Hh4",
+        "Hh5",
+        "Hh6",
+        "Hh7",
+        "Va1",
+        "Va8",
+        "Vb1",
+        "Vc1",
+        "Vc2",
+        "Vd1",
+        "Vd5",
+        "Vd6",
+        "Vd7",
+        "Ve1",
+        "Ve2",
+        "Ve5",
+        "Ve6",
+        "Ve7",
+        "Ve8",
+        "Vf1",
+        "Vf5",
+        "Vf6",
+        "Vf7",
+        "Vg1",
+        "Vg2",
+        "Vg3",
+        "Vg4",
+        "Vg5",
+        "Vg6",
+        "Vg7",
+        "Vg8",
+        "Vh1",
+        "Vh3",
+        "Vh4",
+        "Vh5",
+        "Vh6",
+        "Vh7",
+        "f4"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 975
+    },
+    "Vc1": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vc1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    },
+    "Vc2": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vc2"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7045
+    },
+    "Vc3": {
+      "legal_defenses": 89,
+      "covered": 88,
+      "transfers": {},
+      "unresolved": [
+        "Va6"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6545
+    },
+    "Vc4": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {},
+      "unresolved": [
+        "Va6"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6799
+    },
+    "Vc5": {
+      "legal_defenses": 89,
+      "covered": 89,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 20,
+      "route_leaves_with_multiplicity": 6766
+    },
+    "Vd1": {
+      "legal_defenses": 92,
+      "covered": 91,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vd1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7204
+    },
+    "Vd3": {
+      "legal_defenses": 91,
+      "covered": 91,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6936
+    },
+    "Vd4": {
+      "legal_defenses": 90,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6871
+    },
+    "Vd5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vd5"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6868
+    },
+    "Vd6": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vd6"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6876
+    },
+    "Vd7": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vd7"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7037
+    },
+    "Ve1": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Ve1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    },
+    "Ve2": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Ve2"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    },
+    "Ve3": {
+      "legal_defenses": 90,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6856
+    },
+    "Ve4": {
+      "legal_defenses": 90,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6871
+    },
+    "Ve5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Ve5"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6874
+    },
+    "Ve6": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Ve6"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6878
+    },
+    "Ve7": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Ve7"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6872
+    },
+    "Ve8": {
+      "legal_defenses": 92,
+      "covered": 91,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Ve8"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7206
+    },
+    "Vf1": {
+      "legal_defenses": 92,
+      "covered": 91,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vf1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7206
+    },
+    "Vf3": {
+      "legal_defenses": 90,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6859
+    },
+    "Vf4": {
+      "legal_defenses": 89,
+      "covered": 89,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6707
+    },
+    "Vf5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vf5"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6876
+    },
+    "Vf6": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vf6"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6876
+    },
+    "Vf7": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vf7"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    },
+    "Vg1": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vg1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    },
+    "Vg2": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vg2"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    },
+    "Vg3": {
+      "legal_defenses": 89,
+      "covered": 88,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vg3"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6708
+    },
+    "Vg4": {
+      "legal_defenses": 89,
+      "covered": 88,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vg4"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6716
+    },
+    "Vg5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vg5"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6878
+    },
+    "Vg6": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vg6"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6878
+    },
+    "Vg7": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vg7"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6874
+    },
+    "Vg8": {
+      "legal_defenses": 92,
+      "covered": 91,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vg8"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7206
+    },
+    "Vh1": {
+      "legal_defenses": 92,
+      "covered": 91,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vh1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7204
+    },
+    "Vh3": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vh3"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7036
+    },
+    "Vh4": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vh4"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6873
+    },
+    "Vh5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vh5"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6876
+    },
+    "Vh6": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vh6"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6874
+    },
+    "Vh7": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Vh7"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    }
+  }
+}

@@ -1,0 +1,53 @@
+[
+  {
+    "name": "Standard-reachable protected e-file race with live defender wall",
+    "initial": [
+      10,
+      10
+    ],
+    "history": [
+      "Hc6",
+      "Hf6",
+      "Hc7",
+      "Hf7",
+      "Hc8",
+      "Hf8",
+      "Hb1",
+      "Hf1",
+      "d1",
+      "Vh4",
+      "e1",
+      "Hh3",
+      "d1",
+      "Vh7",
+      "e1",
+      "Ha7",
+      "d1",
+      "Ha8",
+      "c1",
+      "e8",
+      "d1",
+      "e7",
+      "e1",
+      "e6",
+      "e2",
+      "d6",
+      "e3",
+      "d5",
+      "e4",
+      "d4",
+      "e5",
+      "d3",
+      "e6"
+    ],
+    "position": [
+      "e6",
+      "d3",
+      "B"
+    ],
+    "reserves": [
+      6,
+      1
+    ]
+  }
+]

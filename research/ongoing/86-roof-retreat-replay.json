@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Vc7-d7-Hd6-Va5-g4-at-wall-cut-before-cut-1",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 4,
+    "rows": 274,
+    "checked_edges": 542,
+    "checked_wall_edges": 259
+  },
+  {
+    "name": "Vc8-d7-Vc6-Va5-g4-at-wall-cut-before-cut-1",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 4,
+    "rows": 280,
+    "checked_edges": 554,
+    "checked_wall_edges": 265
+  },
+  {
+    "name": "Vc7-d7-Hd6-Va5-g4-at-wall-cut-before-cut-2",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 5,
+    "rows": 275,
+    "checked_edges": 543,
+    "checked_wall_edges": 259
+  },
+  {
+    "name": "Vc8-d7-Vc6-Va5-g4-at-wall-cut-before-cut-2",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 5,
+    "rows": 281,
+    "checked_edges": 555,
+    "checked_wall_edges": 265
+  },
+  {
+    "name": "Vc7-d7-Hd6-Va5-g4-at-wall-cut-before-cut-4",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  },
+  {
+    "name": "Vc8-d7-Vc6-Va5-g4-at-wall-cut-before-cut-4",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  }
+]

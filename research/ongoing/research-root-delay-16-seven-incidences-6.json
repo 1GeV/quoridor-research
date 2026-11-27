@@ -1,0 +1,183 @@
+{
+  "stock": 7,
+  "attackerVerticals": 6,
+  "traceRange": [
+    0,
+    16
+  ],
+  "traces": [
+    {
+      "dir": -1,
+      "pivots": [
+        1
+      ],
+      "coverVisits": 44506,
+      "inspected": 1206240,
+      "prunedByGuard": 1116968,
+      "prunedByStrip": 85572,
+      "exactCalls": 3700,
+      "visits": 1775832
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        2
+      ],
+      "coverVisits": 16710,
+      "inspected": 6048748,
+      "prunedByGuard": 5518140,
+      "prunedByStrip": 493442,
+      "exactCalls": 37166,
+      "visits": 8475686
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        3
+      ],
+      "coverVisits": 57189,
+      "inspected": 953692,
+      "prunedByGuard": 861574,
+      "prunedByStrip": 89636,
+      "exactCalls": 2482,
+      "visits": 625370
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        4
+      ],
+      "coverVisits": 41829,
+      "inspected": 1715444,
+      "prunedByGuard": 1600756,
+      "prunedByStrip": 110833,
+      "exactCalls": 3855,
+      "visits": 1014819
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        5
+      ],
+      "coverVisits": 35854,
+      "inspected": 3860892,
+      "prunedByGuard": 3545756,
+      "prunedByStrip": 298488,
+      "exactCalls": 16648,
+      "visits": 3534444
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        6
+      ],
+      "coverVisits": 47417,
+      "inspected": 1045294,
+      "prunedByGuard": 894036,
+      "prunedByStrip": 146134,
+      "exactCalls": 5124,
+      "visits": 1299756
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        7
+      ],
+      "coverVisits": 58846,
+      "inspected": 2142160,
+      "prunedByGuard": 2039896,
+      "prunedByStrip": 98799,
+      "exactCalls": 3465,
+      "visits": 858441
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        8
+      ],
+      "coverVisits": 25865,
+      "inspected": 2850880,
+      "prunedByGuard": 2685472,
+      "prunedByStrip": 157496,
+      "exactCalls": 7912,
+      "visits": 1482700
+    },
+    {
+      "dir": 1,
+      "pivots": [
+        1
+      ],
+      "coverVisits": 43705,
+      "inspected": 1206240,
+      "prunedByGuard": 0,
+      "prunedByStrip": 1175129,
+      "exactCalls": 62222,
+      "visits": 67350926
+    },
+    {
+      "dir": 1,
+      "pivots": [
+        2
+      ],
+      "coverVisits": 805,
+      "inspected": 1906196,
+      "prunedByGuard": 0,
+      "prunedByStrip": 1729783,
+      "exactCalls": 352825,
+      "visits": 441623625
+    }
+  ],
+  "witnesses": [
+    {
+      "dir": 1,
+      "pivots": [
+        2
+      ],
+      "guard": "Hd8",
+      "attackerFirst": true,
+      "labels": [
+        "Hf2",
+        "Ve3",
+        "Vf3",
+        "Ve5",
+        "Vf5",
+        "Ve7",
+        "Vf7"
+      ],
+      "history": [
+        "e2",
+        "Hd2",
+        "f2",
+        "Hd8",
+        "Ve3",
+        "d9",
+        "Vf3",
+        "e9",
+        "f3",
+        "d9",
+        "Hf2",
+        "e9",
+        "f4",
+        "d9",
+        "Ve5",
+        "e9",
+        "Vf5",
+        "d9",
+        "f5",
+        "e9",
+        "f6",
+        "d9",
+        "Ve7",
+        "e9",
+        "Vf7",
+        "d9",
+        "f7",
+        "e9",
+        "f8",
+        "d9",
+        "A-wins"
+      ]
+    }
+  ],
+  "checkedGuardBoards": 246
+}

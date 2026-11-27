@@ -1,0 +1,29 @@
+[
+  {
+    "name": "c4-b4 / (3,0)",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 11,
+    "rows": 76,
+    "checked_edges": 135,
+    "checked_wall_edges": 0
+  },
+  {
+    "name": "c4-b4 / (3,1)",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 11,
+    "rows": 8068,
+    "checked_edges": 16884,
+    "checked_wall_edges": 3338
+  },
+  {
+    "name": "b7-b6 / (3,0)",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 11,
+    "rows": 101,
+    "checked_edges": 163,
+    "checked_wall_edges": 0
+  }
+]

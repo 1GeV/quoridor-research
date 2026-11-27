@@ -1,0 +1,11 @@
+{
+  "tested": {
+    "groups": 32,
+    "postWallTables": 2483,
+    "legalEdges": 9209,
+    "aWins": 9209,
+    "bWins": 0,
+    "draws": 0
+  },
+  "witnesses": []
+}

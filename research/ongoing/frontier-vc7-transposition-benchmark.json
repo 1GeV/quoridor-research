@@ -1,0 +1,586 @@
+{
+  "branch": "d8, Vc7",
+  "verified_shared_win_control": [
+    {
+      "name": "Va8/c8/Vb1",
+      "verified_prefix": true,
+      "outcome": "A",
+      "half_turn_bound": 1,
+      "rows": 1,
+      "checked_edges": 1,
+      "checked_wall_edges": 0
+    },
+    {
+      "name": "Vb1/c8/Va8",
+      "verified_prefix": true,
+      "outcome": "A",
+      "half_turn_bound": 1,
+      "rows": 1,
+      "checked_edges": 1,
+      "checked_wall_edges": 0
+    }
+  ],
+  "frontier_plies": 2,
+  "search_cap": {
+    "plies": 13,
+    "nodes_per_side": 5000,
+    "layouts_per_side": 16000
+  },
+  "census": {
+    "nonterminal_histories": 9824,
+    "exact_positions": 5206,
+    "reflection_classes": 5206,
+    "terminal_histories": 0,
+    "class_sizes": {
+      "1": 588,
+      "2": 4618
+    }
+  },
+  "benchmark": {
+    "sample_histories": 30,
+    "sample_positions": 16,
+    "outcomes_by_history": {
+      "unknown": 30
+    },
+    "trials": {
+      "separate": [
+        {
+          "solve_seconds": 2.7801355999545194,
+          "verify_seconds": 0.720960600010585,
+          "visits": 33230,
+          "proof_edges": 0,
+          "proofs": 0
+        },
+        {
+          "solve_seconds": 2.7395203999476507,
+          "verify_seconds": 0.7860897000064142,
+          "visits": 33230,
+          "proof_edges": 0,
+          "proofs": 0
+        },
+        {
+          "solve_seconds": 2.86895309999818,
+          "verify_seconds": 0.6480422000167891,
+          "visits": 33230,
+          "proof_edges": 0,
+          "proofs": 0
+        }
+      ],
+      "merged": [
+        {
+          "solve_seconds": 1.5766869999933988,
+          "verify_seconds": 0.7219001000048593,
+          "visits": 17708,
+          "proof_edges": 0,
+          "proofs": 0
+        },
+        {
+          "solve_seconds": 1.5676751999999397,
+          "verify_seconds": 0.707786200044211,
+          "visits": 17708,
+          "proof_edges": 0,
+          "proofs": 0
+        },
+        {
+          "solve_seconds": 1.554740599996876,
+          "verify_seconds": 0.8380273000220768,
+          "visits": 17708,
+          "proof_edges": 0,
+          "proofs": 0
+        }
+      ]
+    },
+    "medians": {
+      "separate": {
+        "solve_seconds": 2.7801355999545194,
+        "verify_seconds": 0.720960600010585
+      },
+      "merged": {
+        "solve_seconds": 1.5676751999999397,
+        "verify_seconds": 0.7219001000048593
+      }
+    },
+    "sample_history_labels": {
+      "e8/Hg5": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hb1/He1": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "He1/Hb1": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hb1/He7": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "He7/Hb1": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hb1/Vh6": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Vh6/Hb1": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hb6/Hg6": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hg6/Hb6": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hb6/Vb4": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Vb4/Hb6": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hc3/Hc6": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hc6/Hc3": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hc6/Vd4": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Vd4/Hc6": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hd4/Vf3": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Vf3/Hd4": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hd6/Vd3": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Vd3/Hd6": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "He4/Hh1": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hh1/He4": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hf3/Vh6": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Vh6/Hf3": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hf4/i4": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Hg7/Ve2": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Ve2/Hg7": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Vb1/Vc5": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Vc5/Vb1": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Vf6/Vh7": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ],
+      "Vh7/Vf6": [
+        "unknown",
+        null,
+        [
+          [
+            "A",
+            13,
+            false
+          ],
+          [
+            "B",
+            12,
+            false
+          ]
+        ]
+      ]
+    }
+  }
+}

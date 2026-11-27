@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Fourth-wall continuation 1 / Va8",
+    "verified_prefix": true,
+    "outcome": "B",
+    "half_turn_bound": 12,
+    "rows": 40,
+    "checked_edges": 59,
+    "checked_wall_edges": 0
+  }
+]

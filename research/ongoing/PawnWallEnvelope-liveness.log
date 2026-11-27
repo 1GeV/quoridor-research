@@ -1,0 +1,3 @@
+'Quoridor.WallEnvelope.hidden_deletions_tree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.WallEnvelope.exists_pawn_move_of_routes' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

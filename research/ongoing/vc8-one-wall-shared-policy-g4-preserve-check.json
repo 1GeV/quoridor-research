@@ -1,0 +1,36 @@
+{
+  "verified_variants": {
+    "Ha1": {
+      "states": 2800,
+      "transitions": 7343,
+      "spent_layouts": 69
+    },
+    "Ha7": {
+      "states": 2549,
+      "transitions": 6849,
+      "spent_layouts": 70
+    },
+    "Ha8": {
+      "states": 3918,
+      "transitions": 10700,
+      "spent_layouts": 69
+    },
+    "Hb1": {
+      "states": 2800,
+      "transitions": 7343,
+      "spent_layouts": 69
+    },
+    "Hc1": {
+      "states": 2800,
+      "transitions": 7343,
+      "spent_layouts": 69
+    },
+    "Hd1": {
+      "states": 2800,
+      "transitions": 7343,
+      "spent_layouts": 69
+    }
+  },
+  "shared_live_policy_rows": 130,
+  "win_by_half_turn": 83
+}

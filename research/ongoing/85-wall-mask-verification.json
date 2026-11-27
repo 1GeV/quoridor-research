@@ -1,0 +1,272 @@
+{
+  "ordered_pairs_checked": 6480,
+  "unique_templates_checked": 23516,
+  "diagonal_regression": {
+    "common_history": [
+      "e2",
+      "d9",
+      "e3",
+      "d8",
+      "e4",
+      "c8",
+      "e5",
+      "d8",
+      "e6",
+      "c8",
+      "e7",
+      "d8",
+      "Hc8"
+    ],
+    "compared_suffixes": [
+      [
+        "Ha1",
+        "e8"
+      ],
+      [
+        "Ve7",
+        "e8"
+      ]
+    ],
+    "pawn_pair": [
+      "e8",
+      "d8"
+    ],
+    "B_straight_lost": "f8",
+    "B_diagonal_added": "e9"
+  },
+  "reports": [
+    {
+      "case": "Vc8-first-cut-Hc5",
+      "rank": 17,
+      "positions": 417,
+      "B_pass_edges": 186,
+      "B_pawn_edges": 642,
+      "uniform_compatible": 80,
+      "first_B_turn": {
+        "pawn_pair": [
+          "e6",
+          "g4"
+        ],
+        "legal_walls": 89,
+        "suffix_safe": 79,
+        "uniform_safe": 79,
+        "outside_suffix": [
+          "Ha7",
+          "Ha8",
+          "Hb7",
+          "Hb8",
+          "He5",
+          "Vb4",
+          "Vb5",
+          "Vc4",
+          "Vd4",
+          "Vd5"
+        ],
+        "outside_uniform": [
+          "Ha7",
+          "Ha8",
+          "Hb7",
+          "Hb8",
+          "He5",
+          "Vb4",
+          "Vb5",
+          "Vc4",
+          "Vd4",
+          "Vd5"
+        ]
+      }
+    },
+    {
+      "case": "Vc8-first-cut-Hd5",
+      "rank": 21,
+      "positions": 670,
+      "B_pass_edges": 287,
+      "B_pawn_edges": 972,
+      "uniform_compatible": 65,
+      "first_B_turn": {
+        "pawn_pair": [
+          "e6",
+          "g4"
+        ],
+        "legal_walls": 87,
+        "suffix_safe": 69,
+        "uniform_safe": 64,
+        "outside_suffix": [
+          "Ha7",
+          "Ha8",
+          "Hb7",
+          "Hb8",
+          "Hc7",
+          "Hf5",
+          "Va7",
+          "Va8",
+          "Vb4",
+          "Vb5",
+          "Vb6",
+          "Vb7",
+          "Vb8",
+          "Vc4",
+          "Vd4",
+          "Ve4",
+          "Ve5",
+          "Ve6"
+        ],
+        "outside_uniform": [
+          "Ha7",
+          "Ha8",
+          "Hb4",
+          "Hb7",
+          "Hb8",
+          "Hc4",
+          "Hc7",
+          "Hd4",
+          "He4",
+          "Hf5",
+          "Va7",
+          "Va8",
+          "Vb4",
+          "Vb5",
+          "Vb6",
+          "Vb7",
+          "Vb8",
+          "Vc4",
+          "Vd4",
+          "Ve3",
+          "Ve4",
+          "Ve5",
+          "Ve6"
+        ]
+      }
+    },
+    {
+      "case": "Vc8-first-cut-Vc4",
+      "rank": 19,
+      "positions": 485,
+      "B_pass_edges": 220,
+      "B_pawn_edges": 750,
+      "uniform_compatible": 80,
+      "first_B_turn": {
+        "pawn_pair": [
+          "d5",
+          "g4"
+        ],
+        "legal_walls": 85,
+        "suffix_safe": 78,
+        "uniform_safe": 78,
+        "outside_suffix": [
+          "Hb7",
+          "Hb8",
+          "Hc3",
+          "Hc5",
+          "Hc7",
+          "Hd3",
+          "Hd4"
+        ],
+        "outside_uniform": [
+          "Hb7",
+          "Hb8",
+          "Hc3",
+          "Hc5",
+          "Hc7",
+          "Hd3",
+          "Hd4"
+        ]
+      }
+    },
+    {
+      "case": "Vc8-first-cut-Hb7",
+      "rank": 15,
+      "positions": 333,
+      "B_pass_edges": 144,
+      "B_pawn_edges": 510,
+      "uniform_compatible": 84,
+      "first_B_turn": {
+        "pawn_pair": [
+          "d5",
+          "g4"
+        ],
+        "legal_walls": 86,
+        "suffix_safe": 82,
+        "uniform_safe": 82,
+        "outside_suffix": [
+          "Ha8",
+          "Hc5",
+          "Vb6",
+          "Vc4"
+        ],
+        "outside_uniform": [
+          "Ha8",
+          "Hc5",
+          "Vb6",
+          "Vc4"
+        ]
+      }
+    },
+    {
+      "case": "Vc8-first-cut-Hc7",
+      "rank": 13,
+      "positions": 246,
+      "B_pass_edges": 102,
+      "B_pawn_edges": 367,
+      "uniform_compatible": 83,
+      "first_B_turn": {
+        "pawn_pair": [
+          "d5",
+          "g4"
+        ],
+        "legal_walls": 87,
+        "suffix_safe": 81,
+        "uniform_safe": 81,
+        "outside_suffix": [
+          "Ha8",
+          "Hb8",
+          "Hc5",
+          "Vb6",
+          "Vb7",
+          "Vc4"
+        ],
+        "outside_uniform": [
+          "Ha8",
+          "Hb8",
+          "Hc5",
+          "Vb6",
+          "Vb7",
+          "Vc4"
+        ]
+      }
+    },
+    {
+      "case": "Vc8-first-cut-Hb8",
+      "rank": 15,
+      "positions": 333,
+      "B_pass_edges": 144,
+      "B_pawn_edges": 510,
+      "uniform_compatible": 83,
+      "first_B_turn": {
+        "pawn_pair": [
+          "d5",
+          "g4"
+        ],
+        "legal_walls": 87,
+        "suffix_safe": 81,
+        "uniform_safe": 81,
+        "outside_suffix": [
+          "Hb7",
+          "Hc5",
+          "Hc7",
+          "Va8",
+          "Vb7",
+          "Vc4"
+        ],
+        "outside_uniform": [
+          "Hb7",
+          "Hc5",
+          "Hc7",
+          "Va8",
+          "Vb7",
+          "Vc4"
+        ]
+      }
+    }
+  ]
+}

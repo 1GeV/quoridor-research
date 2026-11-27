@@ -1,0 +1,16 @@
+{
+  "verified_variants": {
+    "Hb7": {
+      "states": 18691,
+      "transitions": 46083,
+      "spent_layouts": 72
+    },
+    "Hc7": {
+      "states": 18707,
+      "transitions": 45897,
+      "spent_layouts": 73
+    }
+  },
+  "shared_live_policy_rows": 348,
+  "win_by_half_turn": 83
+}

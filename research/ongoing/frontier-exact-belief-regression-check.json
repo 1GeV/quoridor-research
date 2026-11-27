@@ -1,0 +1,256 @@
+{
+  "reports": [
+    {
+      "name": "Hidden extension then universal attacker wall legality",
+      "outcome": "transition-regression",
+      "probes": [
+        {
+          "steps": [
+            {
+              "move": "e2",
+              "belief": 1
+            },
+            {
+              "move": "hidden",
+              "belief": 80,
+              "legalExtensions": 80
+            }
+          ],
+          "belief": 80,
+          "walls": [
+            {
+              "wall": "Hb1",
+              "kind": "visible",
+              "legalHistories": 79,
+              "emitted": false,
+              "samples": [
+                "conflict",
+                "legal"
+              ]
+            },
+            {
+              "wall": "He1",
+              "kind": "visible",
+              "legalHistories": 80,
+              "emitted": true,
+              "samples": [
+                "legal"
+              ]
+            }
+          ]
+        },
+        {
+          "steps": [
+            {
+              "move": "e2",
+              "belief": 1
+            },
+            {
+              "move": "hidden",
+              "belief": 80,
+              "legalExtensions": 80
+            },
+            {
+              "move": "e3",
+              "belief": 80
+            },
+            {
+              "move": "Hb1",
+              "belief": 79
+            }
+          ],
+          "belief": 79,
+          "walls": []
+        },
+        {
+          "steps": [
+            {
+              "move": "e2",
+              "belief": 1
+            },
+            {
+              "move": "hidden",
+              "belief": 80,
+              "legalExtensions": 80
+            },
+            {
+              "move": "e3",
+              "belief": 80
+            },
+            {
+              "move": "hidden",
+              "belief": 3062,
+              "legalExtensions": 6124
+            }
+          ],
+          "belief": 3062,
+          "walls": []
+        },
+        {
+          "steps": [
+            {
+              "move": "e2",
+              "belief": 1
+            },
+            {
+              "move": "hidden",
+              "belief": 80,
+              "legalExtensions": 80
+            },
+            {
+              "move": "He1",
+              "belief": 80
+            }
+          ],
+          "belief": 80,
+          "walls": []
+        }
+      ]
+    },
+    {
+      "name": "Tiny positive certificate for independent replay and tamper rejection",
+      "winner": "A",
+      "horizon": 1,
+      "rows": 1,
+      "transitions": {
+        "pawn": 1,
+        "attackerVisibleWall": 0,
+        "defenderVisibleWall": 0,
+        "defenderHidden": 0
+      },
+      "beliefSuccessorObservations": 0,
+      "footprintEdges": 4
+    },
+    {
+      "name": "Adjacent-pawn jump-priority footprint and hidden projection",
+      "outcome": "transition-regression",
+      "probes": [
+        {
+          "steps": [
+            {
+              "move": "hidden",
+              "belief": 64,
+              "legalExtensions": 64
+            }
+          ],
+          "belief": 64,
+          "walls": []
+        }
+      ]
+    },
+    {
+      "name": "A and B route cuts excluded from hidden extensions",
+      "outcome": "transition-regression",
+      "probes": [
+        {
+          "steps": [],
+          "belief": 1,
+          "walls": [
+            {
+              "wall": "Ha2",
+              "kind": "hidden",
+              "legalHistories": 0,
+              "emitted": false,
+              "samples": [
+                "route-A"
+              ]
+            },
+            {
+              "wall": "Hh7",
+              "kind": "hidden",
+              "legalHistories": 0,
+              "emitted": false,
+              "samples": [
+                "route-B"
+              ]
+            }
+          ]
+        },
+        {
+          "steps": [
+            {
+              "move": "hidden",
+              "belief": 120,
+              "legalExtensions": 120
+            }
+          ],
+          "belief": 120,
+          "walls": []
+        }
+      ]
+    },
+    {
+      "name": "Two-ply proof covers actual defender hidden and visible branches",
+      "winner": "A",
+      "horizon": 2,
+      "rows": 16,
+      "transitions": {
+        "pawn": 19,
+        "attackerVisibleWall": 0,
+        "defenderVisibleWall": 10,
+        "defenderHidden": 1
+      },
+      "beliefSuccessorObservations": 112,
+      "footprintEdges": 6
+    },
+    {
+      "name": "Belief cap aborts without a partial certificate",
+      "outcome": "capped"
+    },
+    {
+      "name": "A compatible visible wall can cut a route in one hidden history",
+      "outcome": "transition-regression",
+      "probes": [
+        {
+          "steps": [
+            {
+              "move": "hidden",
+              "belief": 124,
+              "legalExtensions": 124
+            }
+          ],
+          "belief": 124,
+          "walls": [
+            {
+              "wall": "Va1",
+              "kind": "visible",
+              "legalHistories": 122,
+              "emitted": false,
+              "samples": [
+                "route-A",
+                "legal"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Prior attacker-visible wall fixture",
+      "winner": "A",
+      "horizon": 9,
+      "rows": 55,
+      "transitions": {
+        "pawn": 102,
+        "attackerVisibleWall": 1,
+        "defenderVisibleWall": 0,
+        "defenderHidden": 0
+      },
+      "beliefSuccessorObservations": 0,
+      "footprintEdges": 137
+    }
+  ],
+  "positiveCertificates": 3,
+  "transitionProbes": 8,
+  "tamperRejections": [
+    "missing defender successor",
+    "illegal attacker choice",
+    "empty belief set",
+    "missing hidden history",
+    "reused slot",
+    "malformed wall label",
+    "rank tampering",
+    "omitted straight-jump inspection edge",
+    "existential attacker wall legality"
+  ]
+}

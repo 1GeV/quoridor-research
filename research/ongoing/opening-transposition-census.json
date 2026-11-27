@@ -1,0 +1,33 @@
+{
+  "maxPly": 3,
+  "opening": [
+    {
+      "ply": 0,
+      "histories": 1,
+      "exactPositions": 1,
+      "mirrorFixed": 1,
+      "positionsUpToLeftRightReflection": 1
+    },
+    {
+      "ply": 1,
+      "histories": 131,
+      "exactPositions": 131,
+      "mirrorFixed": 1,
+      "positionsUpToLeftRightReflection": 66
+    },
+    {
+      "ply": 2,
+      "histories": 16677,
+      "exactPositions": 8725,
+      "mirrorFixed": 57,
+      "positionsUpToLeftRightReflection": 4391
+    },
+    {
+      "ply": 3,
+      "histories": 2062264,
+      "exactPositions": 369154,
+      "mirrorFixed": 114,
+      "positionsUpToLeftRightReflection": 184634
+    }
+  ]
+}

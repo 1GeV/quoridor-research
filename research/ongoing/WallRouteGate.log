@@ -1,0 +1,3 @@
+'Quoridor.Gate.exit_open_of_legal_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.Gate.required_edges_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

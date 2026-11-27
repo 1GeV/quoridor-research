@@ -1,0 +1,186 @@
+{
+  "stock": 6,
+  "maximumPerTrace": 200,
+  "lateralCount": 1,
+  "fixedTrace": true,
+  "timedStops": true,
+  "traces": [
+    {
+      "direction": -1,
+      "pivots": [
+        1
+      ],
+      "candidates": 200,
+      "leaves": 105457,
+      "searchVisits": 186313,
+      "coveredExhaustively": false,
+      "timedRejections": 814
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        2
+      ],
+      "candidates": 200,
+      "leaves": 28522,
+      "searchVisits": 95617,
+      "coveredExhaustively": false,
+      "timedRejections": 228
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        3
+      ],
+      "candidates": 200,
+      "leaves": 409893,
+      "searchVisits": 95159,
+      "coveredExhaustively": false,
+      "timedRejections": 12056
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        4
+      ],
+      "candidates": 200,
+      "leaves": 246909,
+      "searchVisits": 94230,
+      "coveredExhaustively": false,
+      "timedRejections": 1913
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        5
+      ],
+      "candidates": 200,
+      "leaves": 25643,
+      "searchVisits": 97025,
+      "coveredExhaustively": false,
+      "timedRejections": 165
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        6
+      ],
+      "candidates": 200,
+      "leaves": 297728,
+      "searchVisits": 91559,
+      "coveredExhaustively": false,
+      "timedRejections": 6357
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        7
+      ],
+      "candidates": 200,
+      "leaves": 446484,
+      "searchVisits": 104343,
+      "coveredExhaustively": false,
+      "timedRejections": 3052
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        8
+      ],
+      "candidates": 200,
+      "leaves": 10285,
+      "searchVisits": 97471,
+      "coveredExhaustively": false,
+      "timedRejections": 240
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        1
+      ],
+      "candidates": 200,
+      "leaves": 236541,
+      "searchVisits": 203856,
+      "coveredExhaustively": false,
+      "timedRejections": 1281
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        2
+      ],
+      "candidates": 200,
+      "leaves": 28678,
+      "searchVisits": 100327,
+      "coveredExhaustively": false,
+      "timedRejections": 241
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        3
+      ],
+      "candidates": 200,
+      "leaves": 74165,
+      "searchVisits": 120128,
+      "coveredExhaustively": false,
+      "timedRejections": 743
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        4
+      ],
+      "candidates": 200,
+      "leaves": 402964,
+      "searchVisits": 107128,
+      "coveredExhaustively": false,
+      "timedRejections": 6120
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        5
+      ],
+      "candidates": 200,
+      "leaves": 25530,
+      "searchVisits": 100167,
+      "coveredExhaustively": false,
+      "timedRejections": 164
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        6
+      ],
+      "candidates": 200,
+      "leaves": 103193,
+      "searchVisits": 102183,
+      "coveredExhaustively": false,
+      "timedRejections": 1382
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        7
+      ],
+      "candidates": 200,
+      "leaves": 456090,
+      "searchVisits": 104736,
+      "coveredExhaustively": false,
+      "timedRejections": 3061
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        8
+      ],
+      "candidates": 200,
+      "leaves": 10285,
+      "searchVisits": 97471,
+      "coveredExhaustively": false,
+      "timedRejections": 240
+    }
+  ],
+  "witnesses": []
+}

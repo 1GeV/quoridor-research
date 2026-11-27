@@ -1,0 +1,43 @@
+{
+  "mode": "rank-transfer",
+  "groupLimit": 1100,
+  "tested": {
+    "groups": 1100,
+    "rankTransfers": 463017,
+    "postWallTables": 5557,
+    "legalEdges": 36291,
+    "aWins": 36277,
+    "bWins": 14,
+    "draws": 0
+  },
+  "witnesses": [
+    {
+      "position": [
+        "b8",
+        "a5"
+      ],
+      "extraWalls": [
+        "Ha1",
+        "Vc1",
+        "Va6"
+      ],
+      "fourthWall": "Va8",
+      "after": [
+        "b5",
+        "Ha1",
+        "b6",
+        "b5",
+        "b7",
+        "Va6",
+        "b6",
+        "Vc1",
+        "b7",
+        "a5",
+        "b8",
+        "Va8"
+      ],
+      "zeroStockOutcome": "B",
+      "zeroStockRank": 12
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "name": "b7/a5 before b8 / Va8 trap",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 7,
+    "rows": 677,
+    "checked_edges": 1342,
+    "checked_wall_edges": 442
+  }
+]

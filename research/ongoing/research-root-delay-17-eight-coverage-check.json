@@ -1,0 +1,53 @@
+{
+  "attacker_walls": 8,
+  "attacker_horizon": 17,
+  "complete": true,
+  "splits": [
+    {
+      "verticals": 0,
+      "checked_traces": 16,
+      "witnesses": []
+    },
+    {
+      "verticals": 1,
+      "checked_traces": 16,
+      "witnesses": []
+    },
+    {
+      "verticals": 2,
+      "checked_traces": 16,
+      "witnesses": []
+    },
+    {
+      "verticals": 3,
+      "checked_traces": 16,
+      "witnesses": []
+    },
+    {
+      "verticals": 4,
+      "checked_traces": 16,
+      "witnesses": []
+    },
+    {
+      "verticals": 5,
+      "checked_traces": 16,
+      "witnesses": []
+    },
+    {
+      "verticals": 6,
+      "checked_traces": 16,
+      "witnesses": []
+    },
+    {
+      "verticals": 7,
+      "checked_traces": 16,
+      "witnesses": []
+    },
+    {
+      "verticals": 8,
+      "checked_traces": 16,
+      "witnesses": [],
+      "replayed_witness_replies": 101
+    }
+  ]
+}

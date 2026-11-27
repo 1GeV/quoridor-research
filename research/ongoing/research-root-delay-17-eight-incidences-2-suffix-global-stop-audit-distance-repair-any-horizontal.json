@@ -1,0 +1,268 @@
+{
+  "stock": 8,
+  "attackerVerticals": 2,
+  "traceRange": [
+    0,
+    16
+  ],
+  "traces": [
+    {
+      "dir": -1,
+      "pivots": [
+        1
+      ],
+      "coverVisits": 1,
+      "inspected": 0,
+      "prunedByGuard": 0,
+      "prunedByStrip": 0,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 0,
+      "auditedGlobalStopCalls": 0,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        2
+      ],
+      "coverVisits": 15076,
+      "inspected": 81984,
+      "prunedByGuard": 80320,
+      "prunedByStrip": 1661,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 3,
+      "auditedGlobalStopCalls": 3,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        3
+      ],
+      "coverVisits": 12205,
+      "inspected": 39168,
+      "prunedByGuard": 38400,
+      "prunedByStrip": 766,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 2,
+      "auditedGlobalStopCalls": 2,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        4
+      ],
+      "coverVisits": 10908,
+      "inspected": 16192,
+      "prunedByGuard": 15936,
+      "prunedByStrip": 255,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 1,
+      "auditedGlobalStopCalls": 1,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        5
+      ],
+      "coverVisits": 13622,
+      "inspected": 21888,
+      "prunedByGuard": 21504,
+      "prunedByStrip": 383,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 1,
+      "auditedGlobalStopCalls": 1,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        6
+      ],
+      "coverVisits": 11571,
+      "inspected": 27904,
+      "prunedByGuard": 27392,
+      "prunedByStrip": 510,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 2,
+      "auditedGlobalStopCalls": 2,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        7
+      ],
+      "coverVisits": 15625,
+      "inspected": 56576,
+      "prunedByGuard": 55424,
+      "prunedByStrip": 1149,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 3,
+      "auditedGlobalStopCalls": 3,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        8
+      ],
+      "coverVisits": 9282,
+      "inspected": 4608,
+      "prunedByGuard": 4608,
+      "prunedByStrip": 0,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 0,
+      "auditedGlobalStopCalls": 0,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": 1,
+      "pivots": [
+        1
+      ],
+      "coverVisits": 1,
+      "inspected": 0,
+      "prunedByGuard": 0,
+      "prunedByStrip": 0,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 0,
+      "auditedGlobalStopCalls": 0,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": 1,
+      "pivots": [
+        2
+      ],
+      "coverVisits": 15509,
+      "inspected": 81984,
+      "prunedByGuard": 0,
+      "prunedByStrip": 81848,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 136,
+      "auditedGlobalStopCalls": 256,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": 1,
+      "pivots": [
+        3
+      ],
+      "coverVisits": 12441,
+      "inspected": 39168,
+      "prunedByGuard": 0,
+      "prunedByStrip": 39077,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 91,
+      "auditedGlobalStopCalls": 182,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": 1,
+      "pivots": [
+        4
+      ],
+      "coverVisits": 10765,
+      "inspected": 16192,
+      "prunedByGuard": 0,
+      "prunedByStrip": 16146,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 46,
+      "auditedGlobalStopCalls": 92,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": 1,
+      "pivots": [
+        5
+      ],
+      "coverVisits": 14369,
+      "inspected": 21888,
+      "prunedByGuard": 0,
+      "prunedByStrip": 21842,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 46,
+      "auditedGlobalStopCalls": 92,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": 1,
+      "pivots": [
+        6
+      ],
+      "coverVisits": 12873,
+      "inspected": 27904,
+      "prunedByGuard": 0,
+      "prunedByStrip": 27814,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 90,
+      "auditedGlobalStopCalls": 180,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": 1,
+      "pivots": [
+        7
+      ],
+      "coverVisits": 17184,
+      "inspected": 56576,
+      "prunedByGuard": 0,
+      "prunedByStrip": 56441,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 135,
+      "auditedGlobalStopCalls": 256,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": 1,
+      "pivots": [
+        8
+      ],
+      "coverVisits": 9897,
+      "inspected": 4608,
+      "prunedByGuard": 0,
+      "prunedByStrip": 4604,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 4,
+      "auditedGlobalStopCalls": 8,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    }
+  ],
+  "witnesses": [],
+  "checkedGuardBoards": 246
+}

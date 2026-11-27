@@ -1,0 +1,10 @@
+{
+  "mode": "count only",
+  "traces": 42,
+  "guardedPairs": 2288,
+  "layoutsByTrace": 42104,
+  "stoppedByStrip": 40786,
+  "exactCalls": 0,
+  "searchVisits": 0,
+  "witness": null
+}

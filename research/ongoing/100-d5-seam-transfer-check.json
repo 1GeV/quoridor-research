@@ -1,0 +1,373 @@
+{
+  "history_before_A_repair": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vc8",
+    "d7",
+    "Vc6",
+    "Va5",
+    "g4",
+    "d6",
+    "f4",
+    "d5",
+    "Vc4"
+  ],
+  "repair": "Vd3",
+  "A_route": [
+    "d5",
+    "d4",
+    "d3",
+    "c3",
+    "c4",
+    "c5"
+  ],
+  "B_projection": [
+    {
+      "A_move": [
+        "d5",
+        "d4"
+      ],
+      "B_before": [
+        "f4"
+      ],
+      "B_after": [
+        "e4",
+        "f3",
+        "f4",
+        "f5",
+        "g4"
+      ],
+      "incompatible_with_route_legality": {
+        "Hb3": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        },
+        "Hb4": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        },
+        "Hc3": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        },
+        "Hd4": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        },
+        "Vc2": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        }
+      }
+    },
+    {
+      "A_move": [
+        "d4",
+        "d3"
+      ],
+      "B_before": [
+        "e4",
+        "f3",
+        "f4",
+        "f5",
+        "g4"
+      ],
+      "B_after": [
+        "e3",
+        "e4",
+        "e5",
+        "f3",
+        "f4",
+        "f5",
+        "f6",
+        "g3",
+        "g4",
+        "g5",
+        "h4"
+      ],
+      "incompatible_with_route_legality": {
+        "Hb3": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        },
+        "Hb4": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        },
+        "Hc3": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        },
+        "Vc2": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        }
+      }
+    },
+    {
+      "A_move": [
+        "d3",
+        "c3"
+      ],
+      "B_before": [
+        "e3",
+        "e4",
+        "e5",
+        "f3",
+        "f4",
+        "f5",
+        "f6",
+        "g3",
+        "g4",
+        "g5",
+        "h4"
+      ],
+      "B_after": [
+        "d5",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "f3",
+        "f4",
+        "f5",
+        "f6",
+        "f7",
+        "g3",
+        "g4",
+        "g5",
+        "g6",
+        "h3",
+        "h4",
+        "h5",
+        "i4"
+      ],
+      "incompatible_with_route_legality": {
+        "Hb3": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        },
+        "Hb4": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        },
+        "Hc3": {
+          "A_loses_route": false,
+          "all_B_squares_lose_route": true
+        },
+        "Vc2": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        }
+      }
+    },
+    {
+      "A_move": [
+        "c3",
+        "c4"
+      ],
+      "B_before": [
+        "d5",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "f3",
+        "f4",
+        "f5",
+        "f6",
+        "f7",
+        "g3",
+        "g4",
+        "g5",
+        "g6",
+        "h3",
+        "h4",
+        "h5",
+        "i4"
+      ],
+      "B_after": [
+        "d4",
+        "d5",
+        "d6",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "f3",
+        "f4",
+        "f5",
+        "f6",
+        "f7",
+        "f8",
+        "g3",
+        "g4",
+        "g5",
+        "g6",
+        "g7",
+        "h3",
+        "h4",
+        "h5",
+        "h6",
+        "i3",
+        "i4",
+        "i5"
+      ],
+      "incompatible_with_route_legality": {
+        "Hb3": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        },
+        "Hb4": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        },
+        "Hc3": {
+          "A_loses_route": false,
+          "all_B_squares_lose_route": true
+        }
+      }
+    },
+    {
+      "A_move": [
+        "c4",
+        "c5"
+      ],
+      "B_before": [
+        "d4",
+        "d5",
+        "d6",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "f3",
+        "f4",
+        "f5",
+        "f6",
+        "f7",
+        "f8",
+        "g3",
+        "g4",
+        "g5",
+        "g6",
+        "g7",
+        "h3",
+        "h4",
+        "h5",
+        "h6",
+        "i3",
+        "i4",
+        "i5"
+      ],
+      "B_after": [
+        "d3",
+        "d4",
+        "d5",
+        "d6",
+        "d7",
+        "e3",
+        "e4",
+        "e5",
+        "e6",
+        "e7",
+        "e8",
+        "f3",
+        "f4",
+        "f5",
+        "f6",
+        "f7",
+        "f8",
+        "g3",
+        "g4",
+        "g5",
+        "g6",
+        "g7",
+        "g8",
+        "h3",
+        "h4",
+        "h5",
+        "h6",
+        "h7",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "incompatible_with_route_legality": {
+        "Hb4": {
+          "A_loses_route": true,
+          "all_B_squares_lose_route": true
+        }
+      }
+    }
+  ],
+  "bound_to_c5": 11,
+  "final_B_squares": [
+    "d3",
+    "d4",
+    "d5",
+    "d6",
+    "d7",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "f3",
+    "f4",
+    "f5",
+    "f6",
+    "f7",
+    "f8",
+    "g3",
+    "g4",
+    "g5",
+    "g6",
+    "g7",
+    "g8",
+    "h3",
+    "h4",
+    "h5",
+    "h6",
+    "h7",
+    "i3",
+    "i4",
+    "i5",
+    "i6"
+  ]
+}

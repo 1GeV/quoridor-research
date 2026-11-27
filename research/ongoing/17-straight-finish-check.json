@@ -1,0 +1,22 @@
+{
+  "diagonal_finish": {
+    "walls": 6,
+    "reserves": [
+      7,
+      7
+    ],
+    "prefix_half_turns": 17,
+    "initial_reply": "e4 jumps to e2",
+    "checked_followups": 108
+  },
+  "endpoint_retreat": {
+    "walls": 8,
+    "reserves": [
+      6,
+      6
+    ],
+    "prefix_half_turns": 19,
+    "initial_reply": "e4 jumps to e2",
+    "checked_followups": 202
+  }
+}

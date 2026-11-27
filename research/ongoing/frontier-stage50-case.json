@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Stage 45 e6/e3 cut with just one B wall available",
+    "initial": [
+      10,
+      1
+    ],
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2"
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "attackerStock": 6,
+  "checkedBothMoveOrders": true,
+  "horizon": 16,
+  "turn15OneLateralLayoutCount": 361868,
+  "low": {
+    "traces": 72,
+    "guardTraces": 144,
+    "minRequired": 10,
+    "maxHorizontal": 1,
+    "maxVertical": 3,
+    "maxGuard": 1,
+    "zeroVerticalSupply": 7,
+    "oneVerticalSupply": 9
+  },
+  "orientations": [
+    {
+      "verticals": 2,
+      "exactCalls": 2636,
+      "visits": 936780
+    },
+    {
+      "verticals": 3,
+      "exactCalls": 24540,
+      "visits": 15694615
+    },
+    {
+      "verticals": 4,
+      "exactCalls": 593640,
+      "visits": 355175814
+    },
+    {
+      "verticals": 5,
+      "traces": 72,
+      "exactCalls": 989643,
+      "visits": 351748960
+    },
+    {
+      "verticals": 6,
+      "traces": 72,
+      "exactCalls": 511939,
+      "visits": 196902035
+    }
+  ],
+  "additionalExactCalls": 2122398,
+  "additionalSearchVisits": 920458204
+}

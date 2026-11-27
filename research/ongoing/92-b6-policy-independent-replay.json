@@ -1,0 +1,23 @@
+[
+  {
+    "branch": "Vc7",
+    "verified_first_replies": 6,
+    "all_first_replies": 93,
+    "max_bound_after_reply": 17,
+    "unproved": 87
+  },
+  {
+    "branch": "Vc8",
+    "verified_first_replies": 93,
+    "all_first_replies": 95,
+    "max_bound_after_reply": 15,
+    "unproved": {
+      "Ha7": {
+        "b7_reply_outside_policy": "Vb6"
+      },
+      "Vb6": {
+        "b7_reply_outside_policy": "Ha7"
+      }
+    }
+  }
+]

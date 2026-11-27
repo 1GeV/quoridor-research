@@ -1,0 +1,4 @@
+'Quoridor.OpeningCrossings.displacement_le_lateral' depends on axioms: [propext, Quot.sound]
+'Quoridor.OpeningCrossings.sampled_crossing_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.OpeningCrossings.no_revisit_reopens_rung' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.OpeningCrossings.has_minimal_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

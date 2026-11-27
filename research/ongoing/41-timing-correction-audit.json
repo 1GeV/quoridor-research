@@ -1,0 +1,119 @@
+[
+  {
+    "phase": "initial",
+    "round": 1,
+    "states": 1,
+    "A_actions_checked": 7,
+    "B_wins": 0,
+    "B_retreat_finishes": 0,
+    "corrections": 0
+  },
+  {
+    "phase": "initial",
+    "round": 2,
+    "states": 7,
+    "A_actions_checked": 60,
+    "B_wins": 0,
+    "B_retreat_finishes": 0,
+    "corrections": 0
+  },
+  {
+    "phase": "initial",
+    "round": 3,
+    "states": 38,
+    "A_actions_checked": 353,
+    "B_wins": 0,
+    "B_retreat_finishes": 0,
+    "corrections": 0
+  },
+  {
+    "phase": "initial",
+    "round": 4,
+    "states": 146,
+    "A_actions_checked": 1556,
+    "B_wins": 0,
+    "B_retreat_finishes": 0,
+    "corrections": 8
+  },
+  {
+    "phase": "initial",
+    "round": 5,
+    "states": 467,
+    "A_actions_checked": 5634,
+    "B_wins": 0,
+    "B_retreat_finishes": 0,
+    "corrections": 0
+  },
+  {
+    "phase": "initial",
+    "round": 6,
+    "states": 1390,
+    "A_actions_checked": 18987,
+    "B_wins": 77,
+    "B_retreat_finishes": 0,
+    "corrections": 0
+  },
+  {
+    "phase": "initial",
+    "round": 7,
+    "states": 4167,
+    "A_actions_checked": 64169,
+    "B_wins": 15031,
+    "B_retreat_finishes": 52,
+    "corrections": 0
+  },
+  {
+    "phase": "initial",
+    "round": 8,
+    "states": 9670,
+    "A_actions_checked": 157315,
+    "B_wins": 154307,
+    "B_retreat_finishes": 3008,
+    "corrections": 0
+  },
+  {
+    "phase": "after_correction",
+    "round": 1,
+    "states": 4,
+    "A_actions_checked": 63,
+    "B_wins": 0,
+    "B_retreat_finishes": 0,
+    "corrections": 0
+  },
+  {
+    "phase": "after_correction",
+    "round": 2,
+    "states": 28,
+    "A_actions_checked": 409,
+    "B_wins": 0,
+    "B_retreat_finishes": 0,
+    "corrections": 0
+  },
+  {
+    "phase": "after_correction",
+    "round": 3,
+    "states": 180,
+    "A_actions_checked": 3088,
+    "B_wins": 127,
+    "B_retreat_finishes": 1,
+    "corrections": 0
+  },
+  {
+    "phase": "after_correction",
+    "round": 4,
+    "states": 1008,
+    "A_actions_checked": 18073,
+    "B_wins": 9837,
+    "B_retreat_finishes": 22,
+    "corrections": 0
+  },
+  {
+    "phase": "after_correction",
+    "round": 5,
+    "states": 2180,
+    "A_actions_checked": 40226,
+    "B_wins": 40054,
+    "B_retreat_finishes": 172,
+    "corrections": 0
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "stock": 7,
+  "attackerVerticals": 6,
+  "traceRange": [
+    9,
+    16
+  ],
+  "traces": [
+    {
+      "dir": 1,
+      "pivots": [
+        2
+      ],
+      "coverVisits": 805,
+      "inspected": 1874227,
+      "prunedByGuard": 0,
+      "prunedByStrip": 1700601,
+      "exactCalls": 543,
+      "visits": 454587,
+      "prunedByGlobalStop": 173354,
+      "auditedGlobalStopCalls": 256,
+      "distanceRepairCalls": 1,
+      "distanceRepairVisits": 63
+    }
+  ],
+  "witnesses": [
+    {
+      "dir": 1,
+      "pivots": [
+        2
+      ],
+      "guard": "Hd8",
+      "attackerFirst": true,
+      "labels": [
+        "Hf2",
+        "Ve3",
+        "Vf3",
+        "Ve5",
+        "Vf5",
+        "Ve7",
+        "Vf7"
+      ],
+      "history": [
+        "e2",
+        "Hd2",
+        "f2",
+        "Hd8",
+        "Ve3",
+        "d9",
+        "Vf3",
+        "e9",
+        "f3",
+        "d9",
+        "Hf2",
+        "e9",
+        "f4",
+        "d9",
+        "Ve5",
+        "e9",
+        "Vf5",
+        "d9",
+        "f5",
+        "e9",
+        "f6",
+        "d9",
+        "Ve7",
+        "e9",
+        "Vf7",
+        "d9",
+        "f7",
+        "e9",
+        "f8",
+        "d9",
+        "A-wins"
+      ]
+    }
+  ],
+  "checkedGuardBoards": 246
+}

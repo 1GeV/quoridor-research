@@ -1,0 +1,469 @@
+{
+  "cases": [
+    {
+      "name": "Hidden extension then universal attacker wall legality",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "e1",
+          "e9",
+          "A"
+        ],
+        "stocks": [
+          10,
+          10
+        ],
+        "walls": []
+      },
+      "horizon": 6,
+      "limits": {
+        "nodes": 100,
+        "wallTests": 100000,
+        "belief": 4000
+      },
+      "search": false,
+      "probes": [
+        {
+          "path": [
+            "e2",
+            "hidden"
+          ],
+          "walls": [
+            {
+              "wall": "Hb1",
+              "layoutSamples": [
+                [
+                  "Ha1"
+                ],
+                [
+                  "Va1"
+                ]
+              ]
+            },
+            {
+              "wall": "He1",
+              "layoutSamples": [
+                [
+                  "Ha1"
+                ]
+              ]
+            }
+          ],
+          "expected": {
+            "belief": 80,
+            "stocks": [
+              10,
+              9
+            ],
+            "left": 4,
+            "walls": [
+              {
+                "wall": "Hb1",
+                "kind": "visible",
+                "legalHistories": 79,
+                "emitted": false,
+                "samples": [
+                  "conflict",
+                  "legal"
+                ]
+              },
+              {
+                "wall": "He1",
+                "kind": "visible",
+                "legalHistories": 80,
+                "emitted": true,
+                "samples": [
+                  "legal"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "path": [
+            "e2",
+            "hidden",
+            "e3",
+            "Hb1"
+          ],
+          "layouts": [
+            [
+              "Ha1"
+            ],
+            [
+              "Va1"
+            ]
+          ],
+          "expected": {
+            "belief": 79,
+            "stocks": [
+              10,
+              8
+            ],
+            "layouts": [
+              false,
+              true
+            ]
+          }
+        },
+        {
+          "path": [
+            "e2",
+            "hidden",
+            "e3",
+            "hidden"
+          ],
+          "layouts": [
+            [
+              "Ha1"
+            ],
+            [
+              "Ha1",
+              "Va1"
+            ],
+            [
+              "Ha1",
+              "Hh1"
+            ]
+          ],
+          "expected": {
+            "layouts": [
+              false,
+              false,
+              true
+            ],
+            "hiddenPerLayout": 2,
+            "belief": 3062,
+            "steps": [
+              {
+                "move": "e2",
+                "belief": 1
+              },
+              {
+                "move": "hidden",
+                "belief": 80,
+                "legalExtensions": 80
+              },
+              {
+                "move": "e3",
+                "belief": 80
+              },
+              {
+                "move": "hidden",
+                "belief": 3062,
+                "legalExtensions": 6124
+              }
+            ]
+          }
+        },
+        {
+          "path": [
+            "e2",
+            "hidden",
+            "He1"
+          ],
+          "expected": {
+            "belief": 80,
+            "stocks": [
+              9,
+              9
+            ],
+            "visible": [
+              "He1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tiny positive certificate for independent replay and tamper rejection",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "e8",
+          "g2",
+          "A"
+        ],
+        "stocks": [
+          10,
+          10
+        ],
+        "walls": []
+      },
+      "horizon": 1,
+      "limits": {
+        "nodes": 100,
+        "wallTests": 100000,
+        "belief": 1000
+      },
+      "expected": {
+        "rows": 1,
+        "winner": "A"
+      }
+    },
+    {
+      "probes": [
+        {
+          "path": [
+            "hidden"
+          ],
+          "walls": [],
+          "expected": {
+            "belief": 64
+          }
+        }
+      ],
+      "attacker": "A",
+      "search": false,
+      "limits": {
+        "nodes": 100,
+        "belief": 1000,
+        "wallTests": 100000
+      },
+      "entry": {
+        "position": [
+          "c4",
+          "d4",
+          "B"
+        ],
+        "walls": [],
+        "stocks": [
+          10,
+          10
+        ]
+      },
+      "horizon": 4,
+      "name": "Adjacent-pawn jump-priority footprint and hidden projection"
+    },
+    {
+      "name": "A and B route cuts excluded from hidden extensions",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "a1",
+          "i9",
+          "B"
+        ],
+        "stocks": [
+          1,
+          1
+        ],
+        "walls": [
+          "Va1",
+          "Vh8"
+        ]
+      },
+      "horizon": 2,
+      "search": false,
+      "probes": [
+        {
+          "path": [],
+          "walls": [
+            {
+              "wall": "Ha2",
+              "layoutSamples": [
+                []
+              ]
+            },
+            {
+              "wall": "Hh7",
+              "layoutSamples": [
+                []
+              ]
+            }
+          ],
+          "expected": {
+            "walls": [
+              {
+                "wall": "Ha2",
+                "kind": "hidden",
+                "legalHistories": 0,
+                "emitted": false,
+                "samples": [
+                  "route-A"
+                ]
+              },
+              {
+                "wall": "Hh7",
+                "kind": "hidden",
+                "legalHistories": 0,
+                "emitted": false,
+                "samples": [
+                  "route-B"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "path": [
+            "hidden"
+          ],
+          "layouts": [
+            [
+              "Ha2"
+            ],
+            [
+              "Hh7"
+            ]
+          ],
+          "expected": {
+            "layouts": [
+              false,
+              false
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Two-ply proof covers actual defender hidden and visible branches",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "e8",
+          "g3",
+          "B"
+        ],
+        "stocks": [
+          1,
+          1
+        ],
+        "walls": [
+          "Vd8",
+          "Ve8"
+        ]
+      },
+      "horizon": 2,
+      "attackerWalls": false,
+      "expected": {
+        "winner": "A",
+        "rows": 16,
+        "transitions": {
+          "pawn": 19,
+          "attackerVisibleWall": 0,
+          "defenderVisibleWall": 10,
+          "defenderHidden": 1
+        },
+        "beliefSuccessorObservations": 112
+      }
+    },
+    {
+      "name": "Belief cap aborts without a partial certificate",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "e8",
+          "g3",
+          "B"
+        ],
+        "stocks": [
+          1,
+          1
+        ],
+        "walls": [
+          "Vd8",
+          "Ve8"
+        ]
+      },
+      "horizon": 2,
+      "attackerWalls": false,
+      "limits": {
+        "nodes": 100,
+        "wallTests": 10000,
+        "belief": 1
+      },
+      "expected": {
+        "status": "capped",
+        "cap": "belief"
+      }
+    },
+    {
+      "name": "A compatible visible wall can cut a route in one hidden history",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "a1",
+          "i9",
+          "B"
+        ],
+        "stocks": [
+          1,
+          1
+        ],
+        "walls": []
+      },
+      "horizon": 2,
+      "search": false,
+      "probes": [
+        {
+          "path": [
+            "hidden"
+          ],
+          "walls": [
+            {
+              "wall": "Va1",
+              "layoutSamples": [
+                [
+                  "Ha2"
+                ],
+                [
+                  "Ha4"
+                ]
+              ]
+            }
+          ],
+          "expected": {
+            "walls": [
+              {
+                "wall": "Va1",
+                "kind": "visible",
+                "legalHistories": 122,
+                "emitted": false,
+                "samples": [
+                  "route-A",
+                  "legal"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Prior attacker-visible wall fixture",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "e5",
+          "d4",
+          "A"
+        ],
+        "stocks": [
+          9,
+          0
+        ],
+        "walls": [
+          "Hb1",
+          "Hf1"
+        ]
+      },
+      "horizon": 9,
+      "limits": {
+        "nodes": 3000,
+        "wallTests": 100000,
+        "belief": 1000
+      },
+      "expected": {
+        "winner": "A",
+        "rows": 55,
+        "transitions": {
+          "pawn": 102,
+          "attackerVisibleWall": 1,
+          "defenderVisibleWall": 0,
+          "defenderHidden": 0
+        }
+      }
+    }
+  ]
+}

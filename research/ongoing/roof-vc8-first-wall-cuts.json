@@ -1,0 +1,135 @@
+{
+  "prefix": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vc8",
+    "d7",
+    "Vc6",
+    "Va5",
+    "g4"
+  ],
+  "A_first_step": "d6",
+  "prescribed_shortest_route": [
+    "d7",
+    "d6",
+    "d5",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9"
+  ],
+  "legal_B_wall_replies": 91,
+  "route_cutting_wall_replies": [
+    {
+      "wall": "Hb7",
+      "first_cut_route_edge": [
+        "c7",
+        "c8"
+      ],
+      "A_distance_after_wall": 8,
+      "B_distance_after_wall": 15,
+      "stocks_after_wall": [
+        4,
+        4
+      ]
+    },
+    {
+      "wall": "Hb8",
+      "first_cut_route_edge": [
+        "c8",
+        "c9"
+      ],
+      "A_distance_after_wall": 8,
+      "B_distance_after_wall": 15,
+      "stocks_after_wall": [
+        4,
+        4
+      ]
+    },
+    {
+      "wall": "Hc5",
+      "first_cut_route_edge": [
+        "d6",
+        "d5"
+      ],
+      "A_distance_after_wall": 9,
+      "B_distance_after_wall": 15,
+      "stocks_after_wall": [
+        4,
+        4
+      ]
+    },
+    {
+      "wall": "Hc7",
+      "first_cut_route_edge": [
+        "c7",
+        "c8"
+      ],
+      "A_distance_after_wall": 7,
+      "B_distance_after_wall": 15,
+      "stocks_after_wall": [
+        4,
+        4
+      ]
+    },
+    {
+      "wall": "Hd5",
+      "first_cut_route_edge": [
+        "d6",
+        "d5"
+      ],
+      "A_distance_after_wall": 10,
+      "B_distance_after_wall": 15,
+      "stocks_after_wall": [
+        4,
+        4
+      ]
+    },
+    {
+      "wall": "Vc4",
+      "first_cut_route_edge": [
+        "d5",
+        "c5"
+      ],
+      "A_distance_after_wall": 10,
+      "B_distance_after_wall": 17,
+      "stocks_after_wall": [
+        4,
+        4
+      ]
+    }
+  ],
+  "quantifier": "Exhausts all legal B wall replies after A:d6 in this exact state; does not cover B pawn replies or later adaptive play."
+}

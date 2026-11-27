@@ -1,0 +1,3 @@
+'Quoridor.CertifiedSwitch.safe_after_certified_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.CertifiedSwitch.surviving_attack_of_stronger_switch' does not depend on any axioms
+'Quoridor.CertifiedSwitch.two_round_switch' does not depend on any axioms

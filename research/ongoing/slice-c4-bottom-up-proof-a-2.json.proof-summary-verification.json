@@ -1,0 +1,20 @@
+{
+  "root_position": [
+    "c4",
+    "b4",
+    "A"
+  ],
+  "real_stock": [
+    3,
+    4
+  ],
+  "winner": "A",
+  "certified_stock": [
+    0,
+    2
+  ],
+  "full_rule_states": 136980,
+  "layout_groups": 3719,
+  "replayed_edges": 374660,
+  "terminal_edges": 39089
+}

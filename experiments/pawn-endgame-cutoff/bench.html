@@ -1,0 +1,8 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Quoridor fixed-board policy benchmark</title>
+<pre id="result"></pre>
+<script type="module">
+import { runBench } from "./bench.mjs";
+document.getElementById("result").textContent = JSON.stringify(runBench(navigator.userAgent));
+</script>

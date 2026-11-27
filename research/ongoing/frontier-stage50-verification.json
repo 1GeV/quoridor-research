@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Stage 45 e6/e3 cut with just one B wall available",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 10,
+    "rows": 3909,
+    "checked_edges": 8680,
+    "checked_wall_edges": 2209
+  }
+]

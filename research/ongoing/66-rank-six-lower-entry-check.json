@@ -1,0 +1,10 @@
+{
+  "initial_lower_wall_entries": 81,
+  "initial_pawn_entries": 3,
+  "first_lower_wall_replies": 6276,
+  "max_preparation_wall_count": 4,
+  "sprint_entries_on_pawn_reply": 24877,
+  "first_pawn_replies": 246,
+  "sprint_entries_on_wall_reply": 9586,
+  "finishing_half_turn_bound": 39
+}

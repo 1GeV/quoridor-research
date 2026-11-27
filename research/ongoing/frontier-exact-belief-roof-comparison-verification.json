@@ -1,0 +1,58 @@
+{
+  "reports": [
+    {
+      "name": "Stage 17 contact regression",
+      "winner": "B",
+      "horizon": 3,
+      "rows": 29,
+      "transitions": {
+        "pawn": 32,
+        "attackerVisibleWall": 0,
+        "defenderVisibleWall": 22,
+        "defenderHidden": 1
+      },
+      "beliefSuccessorObservations": 82,
+      "footprintEdges": 25
+    },
+    {
+      "name": "Protected final step from legal community opening",
+      "winner": "A",
+      "horizon": 2,
+      "rows": 16,
+      "transitions": {
+        "pawn": 19,
+        "attackerVisibleWall": 0,
+        "defenderVisibleWall": 10,
+        "defenderHidden": 1
+      },
+      "beliefSuccessorObservations": 112,
+      "footprintEdges": 6
+    },
+    {
+      "name": "Vc8-first-cut-Hc5",
+      "outcome": "capped"
+    },
+    {
+      "name": "Vc8-first-cut-Hd5",
+      "outcome": "capped"
+    },
+    {
+      "name": "Vc8-first-cut-Vc4",
+      "outcome": "capped"
+    },
+    {
+      "name": "Vc8-first-cut-Hb7",
+      "outcome": "capped"
+    },
+    {
+      "name": "Vc8-first-cut-Hc7",
+      "outcome": "capped"
+    },
+    {
+      "name": "Vc8-first-cut-Hb8",
+      "outcome": "capped"
+    }
+  ],
+  "positiveCertificates": 2,
+  "transitionProbes": 0
+}

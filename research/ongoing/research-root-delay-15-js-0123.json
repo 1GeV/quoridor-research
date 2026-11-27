@@ -1,0 +1,26 @@
+[
+  {
+    "stock": 0,
+    "checkedWallSets": 1,
+    "expanded": 1410,
+    "witnesses": []
+  },
+  {
+    "stock": 1,
+    "checkedWallSets": 72,
+    "expanded": 154710,
+    "witnesses": []
+  },
+  {
+    "stock": 2,
+    "checkedWallSets": 2746,
+    "expanded": 6322673,
+    "witnesses": []
+  },
+  {
+    "stock": 3,
+    "checkedWallSets": 71948,
+    "expanded": 218691402,
+    "witnesses": []
+  }
+]

@@ -1,0 +1,193 @@
+{
+  "policyFound": false,
+  "entry": "Va7,c8,Hb8",
+  "best": [
+    {
+      "first": "Vb6",
+      "protected": 4,
+      "total": 93,
+      "examples": {
+        "Ha5": [
+          "c8",
+          "b8",
+          "b7",
+          "b6",
+          "a6",
+          "a7",
+          "a8",
+          "a9"
+        ],
+        "Hc7": [
+          "c8",
+          "b8",
+          "b7",
+          "b6",
+          "a6",
+          "a7",
+          "a8",
+          "a9"
+        ],
+        "Vc7": [
+          "c8",
+          "b8",
+          "b7",
+          "b6",
+          "a6",
+          "a7",
+          "a8",
+          "a9"
+        ]
+      }
+    },
+    {
+      "first": "b8",
+      "protected": 2,
+      "total": 97,
+      "examples": {
+        "Vb7": [
+          "b8",
+          "b7",
+          "b6",
+          "a6",
+          "a7",
+          "a8",
+          "a9"
+        ],
+        "Vc7": [
+          "b8",
+          "b7",
+          "b6",
+          "a6",
+          "a7",
+          "a8",
+          "a9"
+        ]
+      }
+    },
+    {
+      "first": "Vc7",
+      "protected": 2,
+      "total": 91,
+      "examples": {
+        "Hc6": [
+          "c8",
+          "b8",
+          "b7",
+          "b6",
+          "a6",
+          "a7",
+          "a8",
+          "a9"
+        ],
+        "Vb6": [
+          "c8",
+          "b8",
+          "b7",
+          "b6",
+          "a6",
+          "a7",
+          "a8",
+          "a9"
+        ]
+      }
+    },
+    {
+      "first": "Vc8",
+      "protected": 1,
+      "total": 94,
+      "examples": {
+        "Vb6": [
+          "c8",
+          "b8",
+          "b7",
+          "b6",
+          "a6",
+          "a7",
+          "a8",
+          "a9"
+        ]
+      }
+    },
+    {
+      "first": "Hc7",
+      "protected": 1,
+      "total": 93,
+      "examples": {
+        "Vb6": [
+          "c8",
+          "b8",
+          "b7",
+          "b6",
+          "a6",
+          "a7",
+          "a8",
+          "a9"
+        ]
+      }
+    },
+    {
+      "first": "Hc6",
+      "protected": 1,
+      "total": 93,
+      "examples": {
+        "Vc7": [
+          "c8",
+          "b8",
+          "b7",
+          "b6",
+          "a6",
+          "a7",
+          "a8",
+          "a9"
+        ]
+      }
+    },
+    {
+      "first": "Ha5",
+      "protected": 1,
+      "total": 95,
+      "examples": {
+        "Vb6": [
+          "c8",
+          "b8",
+          "b7",
+          "b6",
+          "a6",
+          "a7",
+          "a8",
+          "a9"
+        ]
+      }
+    },
+    {
+      "first": "d8",
+      "protected": 0,
+      "total": 97,
+      "examples": {}
+    },
+    {
+      "first": "c7",
+      "protected": 0,
+      "total": 97,
+      "examples": {}
+    },
+    {
+      "first": "Vh7",
+      "protected": 0,
+      "total": 94,
+      "examples": {}
+    },
+    {
+      "first": "Vh6",
+      "protected": 0,
+      "total": 93,
+      "examples": {}
+    },
+    {
+      "first": "Vh5",
+      "protected": 0,
+      "total": 93,
+      "examples": {}
+    }
+  ]
+}

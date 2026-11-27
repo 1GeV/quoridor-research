@@ -1,0 +1,20 @@
+{
+  "reports": [
+    {
+      "name": "Standard-reachable protected e-file race with live defender wall",
+      "winner": "A",
+      "horizon": 8,
+      "rows": 2484,
+      "transitions": {
+        "pawn": 4056,
+        "attackerVisibleWall": 77,
+        "defenderVisibleWall": 1597,
+        "defenderHidden": 21
+      },
+      "beliefSuccessorObservations": 105,
+      "footprintEdges": 89
+    }
+  ],
+  "positiveCertificates": 1,
+  "transitionProbes": 0
+}

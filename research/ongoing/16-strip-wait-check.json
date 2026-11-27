@@ -1,0 +1,357 @@
+{
+  "strip_frontier": [
+    {
+      "verticals": 0,
+      "centered_H": 0,
+      "flank": 5,
+      "V": 0,
+      "gaps": 109,
+      "crossings": 0
+    },
+    {
+      "verticals": 0,
+      "centered_H": 1,
+      "flank": 4,
+      "V": 0,
+      "gaps": 91,
+      "crossings": 64
+    },
+    {
+      "verticals": 0,
+      "centered_H": 2,
+      "flank": 2,
+      "V": 0,
+      "gaps": 86,
+      "crossings": 80
+    },
+    {
+      "verticals": 0,
+      "centered_H": 3,
+      "flank": 1,
+      "V": 0,
+      "gaps": 85,
+      "crossings": 84
+    },
+    {
+      "verticals": 0,
+      "centered_H": 4,
+      "flank": 0,
+      "V": 0,
+      "gaps": 85,
+      "crossings": 85
+    },
+    {
+      "verticals": 1,
+      "centered_H": 0,
+      "flank": 3,
+      "V": 4,
+      "gaps": 98,
+      "crossings": 0
+    },
+    {
+      "verticals": 1,
+      "centered_H": 1,
+      "flank": 2,
+      "V": 1,
+      "gaps": 88,
+      "crossings": 64
+    },
+    {
+      "verticals": 1,
+      "centered_H": 2,
+      "flank": 1,
+      "V": 1,
+      "gaps": 84,
+      "crossings": 80
+    },
+    {
+      "verticals": 1,
+      "centered_H": 3,
+      "flank": 0,
+      "V": 1,
+      "gaps": 84,
+      "crossings": 84
+    },
+    {
+      "verticals": 2,
+      "centered_H": 0,
+      "flank": 2,
+      "V": 5,
+      "gaps": 96,
+      "crossings": 0
+    },
+    {
+      "verticals": 2,
+      "centered_H": 1,
+      "flank": 0,
+      "V": 18,
+      "gaps": 64,
+      "crossings": 64
+    },
+    {
+      "verticals": 3,
+      "centered_H": 0,
+      "flank": 0,
+      "V": 73,
+      "gaps": 0,
+      "crossings": 0
+    }
+  ],
+  "board_bounds": [
+    {
+      "horizontal": 0,
+      "vertical_lower_bound": 24,
+      "total_wall_lower_bound": 24,
+      "H_distribution": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "horizontal": 1,
+      "vertical_lower_bound": 23,
+      "total_wall_lower_bound": 24,
+      "H_distribution": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "horizontal": 2,
+      "vertical_lower_bound": 21,
+      "total_wall_lower_bound": 23,
+      "H_distribution": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "horizontal": 3,
+      "vertical_lower_bound": 18,
+      "total_wall_lower_bound": 21,
+      "H_distribution": [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "horizontal": 4,
+      "vertical_lower_bound": 16,
+      "total_wall_lower_bound": 20,
+      "H_distribution": [
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "horizontal": 5,
+      "vertical_lower_bound": 15,
+      "total_wall_lower_bound": 20,
+      "H_distribution": [
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "horizontal": 6,
+      "vertical_lower_bound": 12,
+      "total_wall_lower_bound": 18,
+      "H_distribution": [
+        0,
+        3,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "horizontal": 7,
+      "vertical_lower_bound": 10,
+      "total_wall_lower_bound": 17,
+      "H_distribution": [
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "horizontal": 8,
+      "vertical_lower_bound": 8,
+      "total_wall_lower_bound": 16,
+      "H_distribution": [
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "horizontal": 9,
+      "vertical_lower_bound": 7,
+      "total_wall_lower_bound": 16,
+      "H_distribution": [
+        1,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "horizontal": 10,
+      "vertical_lower_bound": 6,
+      "total_wall_lower_bound": 16,
+      "H_distribution": [
+        2,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0
+      ]
+    }
+  ],
+  "half_bounds": [
+    {
+      "horizontal": 0,
+      "vertical_lower_bound": 12,
+      "total_wall_lower_bound": 12,
+      "H_distribution": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "horizontal": 1,
+      "vertical_lower_bound": 11,
+      "total_wall_lower_bound": 12,
+      "H_distribution": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "horizontal": 2,
+      "vertical_lower_bound": 9,
+      "total_wall_lower_bound": 11,
+      "H_distribution": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "horizontal": 3,
+      "vertical_lower_bound": 6,
+      "total_wall_lower_bound": 9,
+      "H_distribution": [
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "horizontal": 4,
+      "vertical_lower_bound": 4,
+      "total_wall_lower_bound": 8,
+      "H_distribution": [
+        0,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "horizontal": 5,
+      "vertical_lower_bound": 3,
+      "total_wall_lower_bound": 8,
+      "H_distribution": [
+        1,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "horizontal": 6,
+      "vertical_lower_bound": 2,
+      "total_wall_lower_bound": 8,
+      "H_distribution": [
+        2,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "horizontal": 7,
+      "vertical_lower_bound": 1,
+      "total_wall_lower_bound": 8,
+      "H_distribution": [
+        3,
+        1,
+        3,
+        0
+      ]
+    }
+  ]
+}

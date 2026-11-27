@@ -1,0 +1,12 @@
+{
+  "horizon": 19,
+  "states": 99523,
+  "checkedAttackerStarts": 99,
+  "numberOfLegalStarts": 101,
+  "replayedTransitions": 117323,
+  "groupedAttackerWalls": 469832,
+  "unresolved": [
+    "Vc6",
+    "Vd6"
+  ]
+}

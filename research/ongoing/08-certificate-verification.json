@@ -1,0 +1,13 @@
+{
+  "reachable_rows": 187050,
+  "checked_edges_by_player_and_kind": [
+    256453,
+    88934,
+    72887,
+    911
+  ],
+  "terminal_B_moves": 43080,
+  "proved_upper_bound_half_turns": 20,
+  "sha256": "c63824af7e0ac3ba019115695f4eaca6bdb90f7811e21cbc00a0f35cf087667c",
+  "scope": "9x9 initially empty, one reserve wall per player"
+}

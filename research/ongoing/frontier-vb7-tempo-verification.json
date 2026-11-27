@@ -1,0 +1,21 @@
+{
+  "reports": [
+    {
+      "horizon": 13,
+      "attackerStarts": 101,
+      "oneReplyPolicies": 98,
+      "twoReplyPolicies": 3,
+      "concreteDefenderReplies": 373,
+      "relaxedLeaves": 370
+    },
+    {
+      "horizon": 15,
+      "attackerStarts": 101,
+      "oneReplyPolicies": 96,
+      "twoReplyPolicies": 5,
+      "concreteDefenderReplies": 566,
+      "relaxedLeaves": 561
+    }
+  ],
+  "tamperRejections": 1
+}

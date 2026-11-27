@@ -1,0 +1,9 @@
+{
+  "horizon": 19,
+  "states": 112889,
+  "checkedAttackerStarts": 101,
+  "numberOfLegalStarts": 101,
+  "replayedTransitions": 135794,
+  "groupedAttackerWalls": 471176,
+  "unresolved": []
+}

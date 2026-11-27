@@ -1,0 +1,393 @@
+{
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vb7",
+    "c8",
+    "Hb8",
+    "Vc7"
+  ],
+  "transposed_wall_pawn_pairs": 86,
+  "pending_proof": [],
+  "g4_illegal_after": [
+    "Vg3",
+    "Vg4"
+  ],
+  "continuations": {
+    "Ha1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Ha5": {
+      "action": "c6",
+      "bound_after_reply": 13
+    },
+    "Hb1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hb3": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hb4": {
+      "action": "c6",
+      "bound_after_reply": 17
+    },
+    "Hb5": {
+      "action": "c6",
+      "bound_after_reply": 13
+    },
+    "Hc1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hc3": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hc4": {
+      "action": "Hb5",
+      "bound_after_reply": 15
+    },
+    "Hc5": {
+      "action": "Vb4",
+      "bound_after_reply": 19
+    },
+    "Hd1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hd3": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hd4": {
+      "action": "c6",
+      "bound_after_reply": 21
+    },
+    "Hd5": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hd6": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hd7": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "He1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "He3": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "He4": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "He5": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "He6": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "He7": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hf1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hf3": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hf4": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hf5": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hf6": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hf7": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hg1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hg3": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hg4": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hg5": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hg6": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hg7": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hh1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hh3": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hh4": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hh5": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hh6": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Hh7": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Va1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Va5": {
+      "action": "c6",
+      "bound_after_reply": 21
+    },
+    "Va6": {
+      "action": "Vc5",
+      "bound_after_reply": 21
+    },
+    "Va7": {
+      "action": "c6",
+      "bound_after_reply": 21
+    },
+    "Va8": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vb1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vb3": {
+      "action": "c6",
+      "bound_after_reply": 19
+    },
+    "Vb4": {
+      "action": "c6",
+      "bound_after_reply": 19
+    },
+    "Vb5": {
+      "action": "Vc5",
+      "bound_after_reply": 89
+    },
+    "Vc1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vc2": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vc3": {
+      "action": "Ha5",
+      "bound_after_reply": 15
+    },
+    "Vc4": {
+      "action": "Ha5",
+      "bound_after_reply": 15
+    },
+    "Vc5": {
+      "action": "c6",
+      "bound_after_reply": 21
+    },
+    "Vd1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vd3": {
+      "action": "c6",
+      "bound_after_reply": 23
+    },
+    "Vd4": {
+      "action": "c6",
+      "bound_after_reply": 23
+    },
+    "Vd5": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vd6": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vd7": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Ve1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Ve2": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Ve3": {
+      "action": "c6",
+      "bound_after_reply": 23
+    },
+    "Ve4": {
+      "action": "c6",
+      "bound_after_reply": 23
+    },
+    "Ve5": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Ve6": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Ve7": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Ve8": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vf1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vf3": {
+      "action": "c6",
+      "bound_after_reply": 23
+    },
+    "Vf4": {
+      "action": "c6",
+      "bound_after_reply": 23
+    },
+    "Vf5": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vf6": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vf7": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vg1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vg2": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vg5": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vg6": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vg7": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vg8": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vh1": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vh3": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vh4": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vh5": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vh6": {
+      "action": "c6",
+      "bound_after_reply": 83
+    },
+    "Vh7": {
+      "action": "c6",
+      "bound_after_reply": 83
+    }
+  }
+}

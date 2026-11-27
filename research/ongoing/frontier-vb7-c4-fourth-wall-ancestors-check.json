@@ -1,0 +1,34 @@
+[
+  {
+    "name": "trap ancestor minus 3",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 14,
+    "rows": 3025,
+    "checked_edges": 5740,
+    "checked_wall_edges": 1305
+  },
+  {
+    "name": "trap ancestor minus 4",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 9,
+    "rows": 1479,
+    "checked_edges": 3145,
+    "checked_wall_edges": 941
+  },
+  {
+    "name": "trap ancestor minus 5",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  },
+  {
+    "name": "trap ancestor minus 6",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 7,
+    "rows": 11879,
+    "checked_edges": 31865,
+    "checked_wall_edges": 16997
+  }
+]

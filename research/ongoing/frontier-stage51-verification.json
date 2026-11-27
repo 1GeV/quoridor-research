@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Stage 51 farther cut with just one B wall available",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 10,
+    "rows": 3204,
+    "checked_edges": 7413,
+    "checked_wall_edges": 1979
+  }
+]

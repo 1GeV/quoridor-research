@@ -1,0 +1,94 @@
+{
+  "name": "c6 after Hc4 and Vb5",
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vb7",
+    "c8",
+    "Hb8",
+    "Vc7",
+    "g4",
+    "c7",
+    "Hc4",
+    "c6",
+    "Vb5"
+  ],
+  "root": [
+    "c6",
+    "g4",
+    "A"
+  ],
+  "actualStocks": [
+    4,
+    3
+  ],
+  "analyzedStocks": [
+    1,
+    3
+  ],
+  "outcome": "A not winning",
+  "counts": {
+    "A": 3454,
+    "A not winning": 6788
+  },
+  "elapsedMs": 764983,
+  "evaluator": "implicit reverse transitions, A attractor",
+  "levelStats": [
+    {
+      "added": 4,
+      "layouts": 1789417,
+      "elapsedMs": 694854
+    },
+    {
+      "added": 3,
+      "layouts": 94017,
+      "elapsedMs": 67594
+    },
+    {
+      "added": 2,
+      "layouts": 3554,
+      "elapsedMs": 2476
+    },
+    {
+      "added": 1,
+      "layouts": 86,
+      "elapsedMs": 53
+    },
+    {
+      "added": 0,
+      "layouts": 1,
+      "elapsedMs": 3
+    }
+  ]
+}

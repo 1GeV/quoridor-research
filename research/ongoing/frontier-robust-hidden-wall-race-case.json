@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Protected e-file race with live defender wall",
+    "initial": [
+      10,
+      5
+    ],
+    "history": [
+      "Hc6",
+      "Hf6",
+      "Hc7",
+      "Hf7",
+      "Hc8",
+      "Hf8",
+      "Hb1",
+      "Hf1",
+      "d1",
+      "e8",
+      "e1",
+      "e7",
+      "e2",
+      "e6",
+      "e3",
+      "e5",
+      "e4",
+      "e3",
+      "e5",
+      "d3",
+      "e6"
+    ],
+    "position": [
+      "e6",
+      "d3",
+      "B"
+    ],
+    "reserves": [
+      6,
+      1
+    ]
+  }
+]

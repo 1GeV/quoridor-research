@@ -1,0 +1,269 @@
+[
+  {
+    "name": "Stage 17 contact regression",
+    "history": [
+      "Hc1",
+      "Hf1",
+      "Hc2",
+      "Hf2",
+      "Hc3",
+      "Hf3",
+      "d1",
+      "e8",
+      "e1",
+      "e7",
+      "d1",
+      "e6",
+      "e1",
+      "e5",
+      "e2",
+      "e4",
+      "e3"
+    ]
+  },
+  {
+    "name": "Stage 13 independently verified draw regression",
+    "history": [
+      "Vb2",
+      "He2",
+      "Vc2",
+      "Hh3",
+      "He4",
+      "Vf6",
+      "Hc7",
+      "Hh5",
+      "Ve7",
+      "Hb4",
+      "Vf2",
+      "Va8",
+      "Va2",
+      "Vh4",
+      "Hd1",
+      "Hf1",
+      "Hc5",
+      "Hf8",
+      "Hh1",
+      "Vh2",
+      "d1",
+      "e8",
+      "c1",
+      "e7",
+      "c2",
+      "e6",
+      "c3",
+      "e5",
+      "c4",
+      "d5",
+      "d4",
+      "d3",
+      "e4",
+      "d2"
+    ]
+  },
+  {
+    "name": "zero-wall opening",
+    "initial": [
+      0,
+      0
+    ],
+    "history": []
+  },
+  {
+    "name": "Stage 44 latest cut without correction",
+    "history": [
+      "Ha1",
+      "e8",
+      "Ha2",
+      "e7",
+      "Ha3",
+      "e6",
+      "Ha4",
+      "e5",
+      "Ha5",
+      "e4",
+      "Ha6",
+      "e3",
+      "Ha7",
+      "e2",
+      "Hd1"
+    ]
+  },
+  {
+    "name": "Stage 44 latest cut after correction",
+    "history": [
+      "Ha8",
+      "e8",
+      "e2",
+      "e7",
+      "e3",
+      "e6",
+      "e4",
+      "Hd7",
+      "Ha7",
+      "e5",
+      "d4",
+      "e4",
+      "Ha6",
+      "e3",
+      "Ha5",
+      "e2",
+      "Hd1"
+    ]
+  },
+  {
+    "name": "Stage 45 e6/e3 cut",
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2"
+    ]
+  },
+  {
+    "name": "Stage 45 e7/e2 cut",
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "e7",
+      "e2",
+      "Hd1"
+    ]
+  },
+  {
+    "name": "Stage 45 e7/e2 mirrored cut",
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "e7",
+      "e2",
+      "He1"
+    ]
+  },
+  {
+    "name": "Stage 45 e6/e3 cut with just one B wall available",
+    "initial": [
+      10,
+      1
+    ],
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2"
+    ]
+  },
+  {
+    "name": "Stage 45 e7/e2 cut with just one B wall available",
+    "initial": [
+      10,
+      1
+    ],
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "e7",
+      "e2",
+      "Hd1"
+    ]
+  },
+  {
+    "name": "Stage 48 e6/e3 farther cut",
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd1"
+    ]
+  },
+  {
+    "name": "Stage 49 two-wall obstruction, full stocks",
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8"
+    ]
+  },
+  {
+    "name": "Stage 49 two-wall obstruction, B walls exhausted",
+    "initial": [
+      10,
+      2
+    ],
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8"
+    ]
+  }
+]

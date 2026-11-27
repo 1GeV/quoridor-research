@@ -1,0 +1,379 @@
+{
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vc8",
+    "d7",
+    "Vc6",
+    "Va5",
+    "g4",
+    "d6",
+    "f4",
+    "d5",
+    "Vc4",
+    "Vd3",
+    "Ha7",
+    "d4",
+    "Hb8",
+    "d3",
+    "e4",
+    "c3",
+    "f4",
+    "c4",
+    "e4",
+    "c5"
+  ],
+  "position": [
+    "c5",
+    "e4",
+    "B"
+  ],
+  "stocks": [
+    3,
+    2
+  ],
+  "B_reply_counts_by_approach_endpoint": {
+    "d5": 74,
+    "e4": 74,
+    "e6": 75,
+    "f3": 74,
+    "f5": 75,
+    "f7": 75,
+    "g4": 75,
+    "g6": 75,
+    "h3": 74,
+    "h5": 75,
+    "i4": 74
+  },
+  "B_replies": 74,
+  "policy": {
+    "f4": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "e3": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "e5": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Ha1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hb1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hc1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hc5": {
+      "route": "c5 b5 b6 b7 c7 c8 b8 a8 a9",
+      "bound_after_reply": 15
+    },
+    "Hd1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hd5": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hd6": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hd7": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "He1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "He3": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "He4": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "He5": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "He6": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "He7": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hf1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hf3": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hf4": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hf5": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hf6": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hf7": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hg1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hg3": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hg4": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hg5": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hg6": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hg7": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hh1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hh3": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hh4": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hh5": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hh6": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Hh7": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Va1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vb1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vb3": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vb4": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vb5": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vb6": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vc1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vd1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vd5": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vd6": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vd7": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Ve1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Ve2": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Ve3": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Ve4": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Ve5": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Ve6": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Ve7": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Ve8": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vf1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vf3": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vf4": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vf5": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vf6": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vf7": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vg1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vg2": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vg3": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vg4": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vg5": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vg6": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vg7": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vg8": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vh1": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vh3": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vh4": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vh5": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vh6": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    },
+    "Vh7": {
+      "route": "c5 c6 c7 c8 b8 a8 a9",
+      "bound_after_reply": 11
+    }
+  },
+  "bound_from_B_turn": 16
+}

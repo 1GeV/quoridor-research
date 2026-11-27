@@ -1,0 +1,771 @@
+{
+  "projected_first_replies": {
+    "b5": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 10490,
+      "candidate_attacks": 45,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 0
+    },
+    "c4": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 9262,
+      "candidate_attacks": 45,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 0
+    },
+    "c6": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 32042,
+      "candidate_attacks": 45,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          2,
+          6
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 0
+    },
+    "d5": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 30849,
+      "candidate_attacks": 45,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 0
+    },
+    "strip-preserving wall": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 30243,
+      "candidate_attacks": 45,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 57
+    }
+  },
+  "explicit_first_wall_replies": {
+    "H(a,6)": null,
+    "H(a,7)": null,
+    "H(a,8)": null,
+    "H(b,6)": null,
+    "H(b,7)": null,
+    "H(b,8)": null,
+    "H(c,6)": null,
+    "H(c,7)": null,
+    "H(d,6)": null,
+    "H(d,7)": null,
+    "H(e,6)": null,
+    "H(e,7)": null,
+    "H(f,6)": null,
+    "H(f,7)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 27867,
+      "candidate_attacks": 41,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "H(g,6)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 27757,
+      "candidate_attacks": 41,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "H(g,7)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 27756,
+      "candidate_attacks": 41,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "H(h,6)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 28364,
+      "candidate_attacks": 42,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "H(h,7)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 28372,
+      "candidate_attacks": 42,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "V(a,7)": null,
+    "V(a,8)": null,
+    "V(b,5)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 28472,
+      "candidate_attacks": 43,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "V(b,6)": null,
+    "V(b,7)": null,
+    "V(b,8)": null,
+    "V(c,5)": null,
+    "V(c,6)": null,
+    "V(c,7)": null,
+    "V(c,8)": null,
+    "V(d,5)": null,
+    "V(d,6)": null,
+    "V(d,7)": null,
+    "V(e,5)": null,
+    "V(e,6)": null,
+    "V(e,7)": null,
+    "V(e,8)": null,
+    "V(f,5)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 27616,
+      "candidate_attacks": 43,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "V(f,6)": null,
+    "V(f,7)": null,
+    "V(g,5)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 28176,
+      "candidate_attacks": 43,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "V(g,6)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 27122,
+      "candidate_attacks": 41,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "V(g,7)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 27691,
+      "candidate_attacks": 41,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "V(g,8)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 28993,
+      "candidate_attacks": 43,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "V(h,5)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 28657,
+      "candidate_attacks": 43,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "V(h,6)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 27490,
+      "candidate_attacks": 41,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "V(h,7)": {
+      "sprint_floor": 6,
+      "checked_policy_nodes": 28376,
+      "candidate_attacks": 42,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    }
+  },
+  "explicit_first_walls_with_wider_strip": {
+    "H(e,7)": {
+      "sprint_floor": 5,
+      "checked_policy_nodes": 15673,
+      "candidate_attacks": 55,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          5
+        ],
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "V(b,8)": {
+      "sprint_floor": 5,
+      "checked_policy_nodes": 17953,
+      "candidate_attacks": 56,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [],
+      "B_immediate_wall_replies_in_this_entry": 1
+    },
+    "V(e,8)": {
+      "sprint_floor": 5,
+      "checked_policy_nodes": 15894,
+      "candidate_attacks": 57,
+      "A_turns_with_attack": 10,
+      "safe_repair_walls_used": [
+        [
+          "H",
+          2,
+          5
+        ],
+        [
+          "H",
+          2,
+          6
+        ],
+        [
+          "H",
+          2,
+          7
+        ],
+        [
+          "H",
+          3,
+          7
+        ],
+        [
+          "V",
+          3,
+          6
+        ],
+        [
+          "V",
+          3,
+          7
+        ]
+      ],
+      "B_immediate_wall_replies_in_this_entry": 1
+    }
+  }
+}

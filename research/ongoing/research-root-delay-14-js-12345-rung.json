@@ -1,0 +1,42 @@
+[
+  {
+    "stock": 1,
+    "availableWallSets": 8,
+    "startIndex": 0,
+    "checkedWallSets": 8,
+    "expanded": 1236,
+    "witnesses": []
+  },
+  {
+    "stock": 2,
+    "availableWallSets": 712,
+    "startIndex": 0,
+    "checkedWallSets": 712,
+    "expanded": 157454,
+    "witnesses": []
+  },
+  {
+    "stock": 3,
+    "availableWallSets": 608,
+    "startIndex": 0,
+    "checkedWallSets": 608,
+    "expanded": 113180,
+    "witnesses": []
+  },
+  {
+    "stock": 4,
+    "availableWallSets": 3561,
+    "startIndex": 0,
+    "checkedWallSets": 3561,
+    "expanded": 828098,
+    "witnesses": []
+  },
+  {
+    "stock": 5,
+    "availableWallSets": 19740,
+    "startIndex": 0,
+    "checkedWallSets": 19740,
+    "expanded": 6315340,
+    "witnesses": []
+  }
+]

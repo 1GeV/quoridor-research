@@ -1,0 +1,20 @@
+{
+  "verified": [
+    {
+      "name": "Standard-reachable protected e-file race with live defender wall",
+      "winner": "A",
+      "bound": 8,
+      "rows": 2484,
+      "attackerVisibleWalls": 77,
+      "robustAttackerWalls": 1,
+      "defenderVisibleWalls": 1597,
+      "hiddenPasses": 21,
+      "pawnMoves": 4056,
+      "prefixVerified": true
+    }
+  ],
+  "certificatesFound": 1,
+  "inconclusive": 0,
+  "searchNoWinWithinHorizon": 0,
+  "negativeChecks": 2
+}

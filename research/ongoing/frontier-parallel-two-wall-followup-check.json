@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Stage 44 latest cut without correction with two A walls",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  },
+  {
+    "name": "Stage 44 latest cut without correction at standard reserves",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  },
+  {
+    "name": "Stage 44 latest cut after correction with two A walls",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  },
+  {
+    "name": "Stage 44 latest cut after correction at standard reserves",
+    "verified_prefix": true,
+    "outcome": "unknown"
+  }
+]

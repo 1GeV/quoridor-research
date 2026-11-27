@@ -1,0 +1,58 @@
+{
+  "verified": [
+    {
+      "gap": 1,
+      "first_layouts": 126,
+      "second_layouts": 15152,
+      "second_pawn_cases": 1090842
+    },
+    {
+      "gap": 2,
+      "first_layouts": 126,
+      "second_layouts": 15033,
+      "second_pawn_cases": 1082316
+    },
+    {
+      "gap": 3,
+      "first_layouts": 126,
+      "second_layouts": 15034,
+      "second_pawn_cases": 1082416
+    },
+    {
+      "gap": 4,
+      "first_layouts": 126,
+      "second_layouts": 15034,
+      "second_pawn_cases": 1082416
+    },
+    {
+      "gap": 5,
+      "first_layouts": 126,
+      "second_layouts": 15034,
+      "second_pawn_cases": 1082416
+    },
+    {
+      "gap": 6,
+      "first_layouts": 126,
+      "second_layouts": 15034,
+      "second_pawn_cases": 1082416
+    },
+    {
+      "gap": 7,
+      "first_layouts": 126,
+      "second_layouts": 15033,
+      "second_pawn_cases": 1082344
+    },
+    {
+      "gap": 8,
+      "first_layouts": 126,
+      "second_layouts": 15155,
+      "second_pawn_cases": 1091128
+    }
+  ],
+  "totals": {
+    "first_layouts": 1008,
+    "second_layouts": 120509,
+    "second_pawn_cases": 8676294
+  },
+  "certificate_sha256": "18af4e26c7d55f7d3dcedd59b0aebe7126d59d9f142b63aa3af5bd253a7106c0"
+}

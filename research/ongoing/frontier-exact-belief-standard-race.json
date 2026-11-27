@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "name": "Standard-reachable protected e-file race with live defender wall",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "e6",
+          "d3",
+          "B"
+        ],
+        "stocks": [
+          6,
+          1
+        ],
+        "walls": [
+          "Hb1",
+          "Hf1",
+          "Hh3",
+          "Vh4",
+          "Hc6",
+          "Hf6",
+          "Ha7",
+          "Hc7",
+          "Hf7",
+          "Vh7",
+          "Ha8",
+          "Hc8",
+          "Hf8"
+        ]
+      },
+      "horizon": 8,
+      "limits": {
+        "nodes": 16000,
+        "wallTests": 150000,
+        "belief": 1500
+      }
+    }
+  ]
+}

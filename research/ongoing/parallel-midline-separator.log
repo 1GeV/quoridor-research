@@ -1,0 +1,6 @@
+Lean (version 4.32.0, x86_64-w64-windows-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+Proof SHA-256: AEC8AA4A72569AB3ADA29CCF3EEDB3FEAB7F4AF17CC68884C1DF12722ABEAFC5
+'QuoridorMidline.pocketDistance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuoridorMidline.noContactAlongEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuoridorMidline.opponentCannotFinish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code 0

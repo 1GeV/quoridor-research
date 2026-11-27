@@ -1,0 +1,7 @@
+'Quoridor.BackRow.back_row_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.BackRow.bounded_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.BackRow.shortest_route_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.BackRow.shortest_route_pawn_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.BackRow.follow_path_or_finish' depends on axioms: [propext, Quot.sound]
+'Quoridor.BackRow.potential_drops_after_wall' depends on axioms: [propext, Quot.sound]
+LEAN_EXIT=0

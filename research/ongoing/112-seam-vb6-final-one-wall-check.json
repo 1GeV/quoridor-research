@@ -1,0 +1,1127 @@
+{
+  "prefix": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vc8",
+    "d7",
+    "Vc6",
+    "Va5",
+    "g4",
+    "d6",
+    "f4",
+    "d5",
+    "Vc4",
+    "Vd3"
+  ],
+  "A_first": "b5",
+  "response_to_Ha7": {
+    "d3": {
+      "A_wall": "Hc3",
+      "B_before_wall": [
+        "d3"
+      ],
+      "B_observations": {
+        "Ha1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ha8": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hb1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hb8": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 b8 a8 a9"
+          ]
+        },
+        "Hc1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hd1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hd4": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hd5": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hd6": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hd7": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "He1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "He3": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "He4": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "He5": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "He6": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "He7": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hf1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hf3": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hf4": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hf5": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hf6": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hf7": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hg1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hg3": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hg4": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hg5": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hg6": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hg7": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hh1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hh3": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hh4": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hh5": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hh6": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hh7": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Va1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Va8": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vb1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vb8": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vc1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vd1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vd5": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vd6": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vd7": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve2": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve3": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve4": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve5": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve6": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve7": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve8": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vf1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vf3": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vf4": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vf5": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vf6": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vf7": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg2": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg3": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg4": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg5": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg6": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg7": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg8": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vh1": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vh3": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vh4": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vh5": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vh6": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vh7": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "pawn": {
+          "plan": [
+            "Ha8",
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        }
+      }
+    },
+    "elsewhere": {
+      "A_wall": "Vb8",
+      "B_before_wall": [
+        "d5",
+        "d7",
+        "e4",
+        "e6",
+        "e8",
+        "f3",
+        "f5",
+        "f7",
+        "g4",
+        "g6",
+        "g8",
+        "h3",
+        "h5",
+        "h7",
+        "i4",
+        "i6"
+      ],
+      "B_observations": {
+        "Ha1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ha8": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hb1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hc1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hd1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hd5": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hd6": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hd7": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "He1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "He3": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "He4": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "He5": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "He6": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "He7": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hf1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hf3": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hf4": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hf5": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hf6": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hf7": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hg1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hg3": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hg4": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hg5": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hg6": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hg7": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hh1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hh3": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hh4": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hh5": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hh6": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Hh7": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Va1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Va8": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vb1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vb3": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vb4": {
+          "by_B_square": {
+            "d5": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "d7": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "e4": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "e6": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "e8": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "f3": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "f5": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "f7": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "g4": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "g6": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "g8": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "h3": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "h5": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "h7": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "i4": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ],
+            "i6": [
+              null,
+              "b5 b4 b3 c3 c4 c5 c6 c7 c8 c9"
+            ]
+          }
+        },
+        "Vc1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vd1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vd5": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vd6": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vd7": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve2": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve3": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve4": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve5": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve6": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve7": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Ve8": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vf1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vf3": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vf4": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vf5": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vf6": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vf7": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg2": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg3": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg4": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg5": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg6": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg7": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vg8": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vh1": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vh3": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vh4": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vh5": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vh6": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "Vh7": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        },
+        "pawn": {
+          "plan": [
+            null,
+            "b5 c5 c6 c7 c8 c9"
+          ]
+        }
+      }
+    }
+  },
+  "summary": {
+    "B_observations_after_repair": 143,
+    "bound_from_turn_54": 21,
+    "latest_winning_half_turn": 75
+  },
+  "illustrative_histories": {
+    "d3": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "f4",
+      "d5",
+      "Vc4",
+      "Vd3",
+      "Vb6",
+      "d4",
+      "f5",
+      "d3",
+      "e5",
+      "c3",
+      "d5",
+      "c4",
+      "d4",
+      "c5",
+      "d3",
+      "b5",
+      "Ha7",
+      "Hc3"
+    ],
+    "d5": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "f4",
+      "d5",
+      "Vc4",
+      "Vd3",
+      "Vb6",
+      "d4",
+      "f3",
+      "d3",
+      "f4",
+      "c3",
+      "f5",
+      "c4",
+      "e5",
+      "c5",
+      "d5",
+      "b5",
+      "Ha7",
+      "Vb8",
+      "Vb4"
+    ]
+  }
+}

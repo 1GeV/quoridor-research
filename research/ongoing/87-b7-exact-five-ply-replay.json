@@ -1,0 +1,138 @@
+[
+  {
+    "initial_branch": "Vc7",
+    "B_b7_reply": "Ha7",
+    "A_actions": 89,
+    "checked_defenses": 89,
+    "winning_repairs": {},
+    "five_ply_outcome": "A-delayed"
+  },
+  {
+    "initial_branch": "Vc8",
+    "B_b7_reply": "Ha7",
+    "A_actions": 90,
+    "checked_defenses": 90,
+    "winning_repairs": {},
+    "five_ply_outcome": "A-delayed"
+  },
+  {
+    "initial_branch": "Vc7",
+    "B_b7_reply": "Ha8",
+    "A_actions": 89,
+    "checked_defenses": 89,
+    "winning_repairs": {},
+    "five_ply_outcome": "A-delayed"
+  },
+  {
+    "initial_branch": "Vc8",
+    "B_b7_reply": "Ha8",
+    "A_actions": 91,
+    "checked_defenses": 91,
+    "winning_repairs": {},
+    "five_ply_outcome": "A-delayed"
+  },
+  {
+    "initial_branch": "Vc7",
+    "B_b7_reply": "Hb7",
+    "A_actions": 88,
+    "checked_defenses": 88,
+    "winning_repairs": {},
+    "five_ply_outcome": "A-delayed"
+  },
+  {
+    "initial_branch": "Vc8",
+    "B_b7_reply": "Hb7",
+    "A_actions": 89,
+    "checked_defenses": 89,
+    "winning_repairs": {},
+    "five_ply_outcome": "A-delayed"
+  },
+  {
+    "initial_branch": "Vc7",
+    "B_b7_reply": "Hb8",
+    "A_actions": 89,
+    "checked_defenses": 89,
+    "winning_repairs": {},
+    "five_ply_outcome": "A-delayed"
+  },
+  {
+    "initial_branch": "Vc8",
+    "B_b7_reply": "Hb8",
+    "A_actions": 91,
+    "checked_defenses": 91,
+    "winning_repairs": {},
+    "five_ply_outcome": "A-delayed"
+  },
+  {
+    "initial_branch": "Vc7",
+    "B_b7_reply": "Va8",
+    "A_actions": 90,
+    "checked_defenses": 90,
+    "winning_repairs": {},
+    "five_ply_outcome": "A-delayed"
+  },
+  {
+    "initial_branch": "Vc8",
+    "B_b7_reply": "Va8",
+    "A_actions": 92,
+    "checked_defenses": 92,
+    "winning_repairs": {},
+    "five_ply_outcome": "A-delayed"
+  },
+  {
+    "initial_branch": "Vc7",
+    "B_b7_reply": "Vb7",
+    "A_actions": 88,
+    "checked_defenses": 87,
+    "winning_repairs": {
+      "Va7": {
+        "first_B_replies": 83,
+        "second_B_replies": 6599
+      }
+    },
+    "five_ply_outcome": "A-wins"
+  },
+  {
+    "initial_branch": "Vc8",
+    "B_b7_reply": "Vb7",
+    "A_actions": 90,
+    "checked_defenses": 89,
+    "winning_repairs": {
+      "Va7": {
+        "first_B_replies": 85,
+        "second_B_replies": 6929
+      }
+    },
+    "five_ply_outcome": "A-wins"
+  },
+  {
+    "initial_branch": "Vc7",
+    "B_b7_reply": "Vb8",
+    "A_actions": 90,
+    "checked_defenses": 89,
+    "winning_repairs": {
+      "Va7": {
+        "first_B_replies": 84,
+        "second_B_replies": 6761
+      }
+    },
+    "five_ply_outcome": "A-wins"
+  },
+  {
+    "initial_branch": "Vc8",
+    "B_b7_reply": "Vb8",
+    "A_actions": 92,
+    "checked_defenses": 90,
+    "winning_repairs": {
+      "Hc7": {
+        "first_B_replies": 86,
+        "second_B_replies": 7186
+      },
+      "Va7": {
+        "first_B_replies": 86,
+        "second_B_replies": 7097
+      }
+    },
+    "five_ply_outcome": "A-wins"
+  }
+]

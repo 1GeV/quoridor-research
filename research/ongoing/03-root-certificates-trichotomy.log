@@ -1,0 +1,6 @@
+'Quoridor.winCertificate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.twoSafetyCertificates' does not depend on any axioms
+'Quoridor.finiteWin_or_safety' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.finiteArenaOutcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.lowerGame_sound' does not depend on any axioms
+LEAN_EXIT=0

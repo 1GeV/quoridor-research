@@ -1,0 +1,33 @@
+[{
+  "name": "Full-stock protected three-step race, defender to move",
+  "initial": [
+    10,
+    10
+  ],
+  "history": [
+    "Hc6",
+    "Hf6",
+    "Hc7",
+    "Hf7",
+    "Hc8",
+    "Hf8",
+    "e2",
+    "f9",
+    "e3",
+    "g9",
+    "e4",
+    "h9",
+    "e5",
+    "i9",
+    "e6"
+  ],
+  "position": [
+    "e6",
+    "i9",
+    "B"
+  ],
+  "reserves": [
+    7,
+    7
+  ]
+}]

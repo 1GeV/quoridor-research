@@ -1,0 +1,73 @@
+{
+  "stage_48_gap_1": {
+    "status": "unknown",
+    "half_turn_bound": null,
+    "entry_legal_wall_count": 124,
+    "entry_route_preserving_walls": 118,
+    "entry_route_cutting_walls": [
+      "Hd6",
+      "Hd7",
+      "Hd8",
+      "He6",
+      "He7",
+      "He8"
+    ],
+    "projected_positions": 63,
+    "merged_wall_branches": 19,
+    "zero_stock_defender_turns": 0,
+    "zero_stock_passes": 0,
+    "opponent_goal_replies": 1,
+    "cut_obligations": 52,
+    "occupied_route_steps": 0
+  },
+  "hidden_wall_diagonal": {
+    "status": "unknown",
+    "half_turn_bound": null,
+    "entry_legal_wall_count": 124,
+    "entry_route_preserving_walls": 109,
+    "entry_route_cutting_walls": [
+      "Hd2",
+      "Hd3",
+      "Hd4",
+      "Hd5",
+      "Hd6",
+      "Hd7",
+      "Hd8",
+      "He1",
+      "He2",
+      "He3",
+      "He4",
+      "He5",
+      "He6",
+      "He7",
+      "He8"
+    ],
+    "projected_positions": 462,
+    "merged_wall_branches": 79,
+    "zero_stock_defender_turns": 109,
+    "zero_stock_passes": 0,
+    "opponent_goal_replies": 42,
+    "cut_obligations": 443,
+    "occupied_route_steps": 15
+  },
+  "verified_diagonal_reply": [
+    1,
+    "d2",
+    0,
+    "e1"
+  ],
+  "positive_route": {
+    "status": "A wins",
+    "half_turn_bound": 2,
+    "entry_legal_wall_count": 122,
+    "entry_route_preserving_walls": 122,
+    "entry_route_cutting_walls": [],
+    "projected_positions": 6,
+    "merged_wall_branches": 1,
+    "zero_stock_defender_turns": 0,
+    "zero_stock_passes": 0,
+    "opponent_goal_replies": 0,
+    "cut_obligations": 0,
+    "occupied_route_steps": 0
+  }
+}

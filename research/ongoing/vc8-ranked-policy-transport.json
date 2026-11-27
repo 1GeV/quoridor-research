@@ -1,0 +1,2265 @@
+{
+  "fixed_policy": {
+    "source": "Hc7 ranked policy, after Vb3 on half-turn 59",
+    "win_deadline": 83,
+    "same_layout_controls": 3,
+    "alternate_layouts_verified": 0,
+    "alternate_walls_verified": [],
+    "alternate_starts_verified": 0,
+    "failure_counts": {
+      "missing pawn position after last wall": 202,
+      "policy move illegal": 15,
+      "preparation wall illegal": 8
+    },
+    "largest_shared_tail": null,
+    "last_wall_cover": null,
+    "results": {
+      "b3": {
+        "legal_wall_replies": 76,
+        "verified": [
+          "Hc7"
+        ],
+        "rejected": {
+          "Ha1": "missing pawn position after last wall",
+          "Ha7": "policy move illegal",
+          "Ha8": "policy move illegal",
+          "Hb1": "missing pawn position after last wall",
+          "Hb7": "policy move illegal",
+          "Hb8": "policy move illegal",
+          "Hc1": "missing pawn position after last wall",
+          "Hc3": "missing pawn position after last wall",
+          "Hd1": "missing pawn position after last wall",
+          "Hd3": "missing pawn position after last wall",
+          "Hd6": "missing pawn position after last wall",
+          "Hd7": "missing pawn position after last wall",
+          "He1": "missing pawn position after last wall",
+          "He3": "missing pawn position after last wall",
+          "He4": "missing pawn position after last wall",
+          "He6": "missing pawn position after last wall",
+          "He7": "missing pawn position after last wall",
+          "Hf1": "missing pawn position after last wall",
+          "Hf3": "missing pawn position after last wall",
+          "Hf4": "missing pawn position after last wall",
+          "Hf5": "missing pawn position after last wall",
+          "Hf6": "missing pawn position after last wall",
+          "Hf7": "missing pawn position after last wall",
+          "Hg1": "missing pawn position after last wall",
+          "Hg3": "missing pawn position after last wall",
+          "Hg4": "missing pawn position after last wall",
+          "Hg5": "missing pawn position after last wall",
+          "Hg6": "missing pawn position after last wall",
+          "Hg7": "missing pawn position after last wall",
+          "Hh1": "missing pawn position after last wall",
+          "Hh3": "missing pawn position after last wall",
+          "Hh4": "missing pawn position after last wall",
+          "Hh5": "missing pawn position after last wall",
+          "Hh6": "missing pawn position after last wall",
+          "Hh7": "missing pawn position after last wall",
+          "Va1": "missing pawn position after last wall",
+          "Va7": "missing pawn position after last wall",
+          "Va8": "missing pawn position after last wall",
+          "Vb1": "missing pawn position after last wall",
+          "Vb3": "preparation wall illegal",
+          "Vb4": "preparation wall illegal",
+          "Vb8": "policy move illegal",
+          "Vc1": "missing pawn position after last wall",
+          "Vc2": "missing pawn position after last wall",
+          "Vd1": "missing pawn position after last wall",
+          "Vd6": "missing pawn position after last wall",
+          "Vd7": "missing pawn position after last wall",
+          "Ve1": "missing pawn position after last wall",
+          "Ve2": "missing pawn position after last wall",
+          "Ve3": "missing pawn position after last wall",
+          "Ve4": "missing pawn position after last wall",
+          "Ve5": "missing pawn position after last wall",
+          "Ve6": "missing pawn position after last wall",
+          "Ve7": "missing pawn position after last wall",
+          "Ve8": "missing pawn position after last wall",
+          "Vf1": "missing pawn position after last wall",
+          "Vf3": "missing pawn position after last wall",
+          "Vf4": "missing pawn position after last wall",
+          "Vf5": "missing pawn position after last wall",
+          "Vf6": "missing pawn position after last wall",
+          "Vf7": "missing pawn position after last wall",
+          "Vg1": "missing pawn position after last wall",
+          "Vg2": "missing pawn position after last wall",
+          "Vg3": "missing pawn position after last wall",
+          "Vg4": "missing pawn position after last wall",
+          "Vg5": "missing pawn position after last wall",
+          "Vg6": "missing pawn position after last wall",
+          "Vg7": "missing pawn position after last wall",
+          "Vg8": "missing pawn position after last wall",
+          "Vh1": "missing pawn position after last wall",
+          "Vh3": "missing pawn position after last wall",
+          "Vh4": "missing pawn position after last wall",
+          "Vh5": "missing pawn position after last wall",
+          "Vh6": "missing pawn position after last wall",
+          "Vh7": "missing pawn position after last wall"
+        }
+      },
+      "c4": {
+        "legal_wall_replies": 77,
+        "verified": [
+          "Hc7"
+        ],
+        "rejected": {
+          "Ha1": "missing pawn position after last wall",
+          "Ha7": "policy move illegal",
+          "Ha8": "policy move illegal",
+          "Hb1": "missing pawn position after last wall",
+          "Hb3": "preparation wall illegal",
+          "Hb7": "policy move illegal",
+          "Hb8": "policy move illegal",
+          "Hc1": "missing pawn position after last wall",
+          "Hc3": "missing pawn position after last wall",
+          "Hd1": "missing pawn position after last wall",
+          "Hd3": "missing pawn position after last wall",
+          "Hd6": "missing pawn position after last wall",
+          "Hd7": "missing pawn position after last wall",
+          "He1": "missing pawn position after last wall",
+          "He3": "missing pawn position after last wall",
+          "He4": "missing pawn position after last wall",
+          "He6": "missing pawn position after last wall",
+          "He7": "missing pawn position after last wall",
+          "Hf1": "missing pawn position after last wall",
+          "Hf3": "missing pawn position after last wall",
+          "Hf4": "missing pawn position after last wall",
+          "Hf5": "missing pawn position after last wall",
+          "Hf6": "missing pawn position after last wall",
+          "Hf7": "missing pawn position after last wall",
+          "Hg1": "missing pawn position after last wall",
+          "Hg3": "missing pawn position after last wall",
+          "Hg4": "missing pawn position after last wall",
+          "Hg5": "missing pawn position after last wall",
+          "Hg6": "missing pawn position after last wall",
+          "Hg7": "missing pawn position after last wall",
+          "Hh1": "missing pawn position after last wall",
+          "Hh3": "missing pawn position after last wall",
+          "Hh4": "missing pawn position after last wall",
+          "Hh5": "missing pawn position after last wall",
+          "Hh6": "missing pawn position after last wall",
+          "Hh7": "missing pawn position after last wall",
+          "Va1": "missing pawn position after last wall",
+          "Va7": "missing pawn position after last wall",
+          "Va8": "missing pawn position after last wall",
+          "Vb1": "missing pawn position after last wall",
+          "Vb3": "preparation wall illegal",
+          "Vb4": "preparation wall illegal",
+          "Vb8": "policy move illegal",
+          "Vc1": "missing pawn position after last wall",
+          "Vc2": "missing pawn position after last wall",
+          "Vd1": "missing pawn position after last wall",
+          "Vd6": "missing pawn position after last wall",
+          "Vd7": "missing pawn position after last wall",
+          "Ve1": "missing pawn position after last wall",
+          "Ve2": "missing pawn position after last wall",
+          "Ve3": "missing pawn position after last wall",
+          "Ve4": "missing pawn position after last wall",
+          "Ve5": "missing pawn position after last wall",
+          "Ve6": "missing pawn position after last wall",
+          "Ve7": "missing pawn position after last wall",
+          "Ve8": "missing pawn position after last wall",
+          "Vf1": "missing pawn position after last wall",
+          "Vf3": "missing pawn position after last wall",
+          "Vf4": "missing pawn position after last wall",
+          "Vf5": "missing pawn position after last wall",
+          "Vf6": "missing pawn position after last wall",
+          "Vf7": "missing pawn position after last wall",
+          "Vg1": "missing pawn position after last wall",
+          "Vg2": "missing pawn position after last wall",
+          "Vg3": "missing pawn position after last wall",
+          "Vg4": "missing pawn position after last wall",
+          "Vg5": "missing pawn position after last wall",
+          "Vg6": "missing pawn position after last wall",
+          "Vg7": "missing pawn position after last wall",
+          "Vg8": "missing pawn position after last wall",
+          "Vh1": "missing pawn position after last wall",
+          "Vh3": "missing pawn position after last wall",
+          "Vh4": "missing pawn position after last wall",
+          "Vh5": "missing pawn position after last wall",
+          "Vh6": "missing pawn position after last wall",
+          "Vh7": "missing pawn position after last wall"
+        }
+      },
+      "d3": {
+        "legal_wall_replies": 75,
+        "verified": [
+          "Hc7"
+        ],
+        "rejected": {
+          "Ha1": "missing pawn position after last wall",
+          "Ha7": "policy move illegal",
+          "Ha8": "policy move illegal",
+          "Hb1": "missing pawn position after last wall",
+          "Hb7": "policy move illegal",
+          "Hb8": "policy move illegal",
+          "Hc1": "missing pawn position after last wall",
+          "Hc3": "preparation wall illegal",
+          "Hd1": "missing pawn position after last wall",
+          "Hd3": "missing pawn position after last wall",
+          "Hd6": "missing pawn position after last wall",
+          "Hd7": "missing pawn position after last wall",
+          "He1": "missing pawn position after last wall",
+          "He3": "missing pawn position after last wall",
+          "He4": "missing pawn position after last wall",
+          "He6": "missing pawn position after last wall",
+          "He7": "missing pawn position after last wall",
+          "Hf1": "missing pawn position after last wall",
+          "Hf3": "missing pawn position after last wall",
+          "Hf4": "missing pawn position after last wall",
+          "Hf5": "missing pawn position after last wall",
+          "Hf6": "missing pawn position after last wall",
+          "Hf7": "missing pawn position after last wall",
+          "Hg1": "missing pawn position after last wall",
+          "Hg3": "missing pawn position after last wall",
+          "Hg4": "missing pawn position after last wall",
+          "Hg5": "missing pawn position after last wall",
+          "Hg6": "missing pawn position after last wall",
+          "Hg7": "missing pawn position after last wall",
+          "Hh1": "missing pawn position after last wall",
+          "Hh3": "missing pawn position after last wall",
+          "Hh4": "missing pawn position after last wall",
+          "Hh5": "missing pawn position after last wall",
+          "Hh6": "missing pawn position after last wall",
+          "Hh7": "missing pawn position after last wall",
+          "Va1": "missing pawn position after last wall",
+          "Va7": "missing pawn position after last wall",
+          "Va8": "missing pawn position after last wall",
+          "Vb1": "missing pawn position after last wall",
+          "Vb3": "preparation wall illegal",
+          "Vb4": "preparation wall illegal",
+          "Vb8": "policy move illegal",
+          "Vc1": "missing pawn position after last wall",
+          "Vd1": "missing pawn position after last wall",
+          "Vd6": "missing pawn position after last wall",
+          "Vd7": "missing pawn position after last wall",
+          "Ve1": "missing pawn position after last wall",
+          "Ve2": "missing pawn position after last wall",
+          "Ve3": "missing pawn position after last wall",
+          "Ve4": "missing pawn position after last wall",
+          "Ve5": "missing pawn position after last wall",
+          "Ve6": "missing pawn position after last wall",
+          "Ve7": "missing pawn position after last wall",
+          "Ve8": "missing pawn position after last wall",
+          "Vf1": "missing pawn position after last wall",
+          "Vf3": "missing pawn position after last wall",
+          "Vf4": "missing pawn position after last wall",
+          "Vf5": "missing pawn position after last wall",
+          "Vf6": "missing pawn position after last wall",
+          "Vf7": "missing pawn position after last wall",
+          "Vg1": "missing pawn position after last wall",
+          "Vg2": "missing pawn position after last wall",
+          "Vg3": "missing pawn position after last wall",
+          "Vg4": "missing pawn position after last wall",
+          "Vg5": "missing pawn position after last wall",
+          "Vg6": "missing pawn position after last wall",
+          "Vg7": "missing pawn position after last wall",
+          "Vg8": "missing pawn position after last wall",
+          "Vh1": "missing pawn position after last wall",
+          "Vh3": "missing pawn position after last wall",
+          "Vh4": "missing pawn position after last wall",
+          "Vh5": "missing pawn position after last wall",
+          "Vh6": "missing pawn position after last wall",
+          "Vh7": "missing pawn position after last wall"
+        }
+      }
+    }
+  },
+  "shared_tails": {
+    "source": "Hc7 ranked policy, after Vb3 on half-turn 59",
+    "win_deadline": 83,
+    "same_layout_controls": 3,
+    "alternate_layouts_verified": 0,
+    "alternate_walls_verified": [],
+    "alternate_starts_verified": 0,
+    "failure_counts": {
+      "missing pawn position after last wall": 196,
+      "policy move illegal": 21,
+      "preparation wall illegal": 8
+    },
+    "largest_shared_tail": {
+      "template": "Ha1",
+      "distinct_last_wall_layouts": 68,
+      "distinct_alternate_layouts": 67,
+      "starting_positions": 202,
+      "accepted_last_walls": [
+        "Ha1",
+        "Hb1",
+        "Hc1",
+        "Hc3",
+        "Hd1",
+        "Hd3",
+        "Hd6",
+        "He1",
+        "He3",
+        "He4",
+        "He6",
+        "He7",
+        "Hf1",
+        "Hf3",
+        "Hf4",
+        "Hf5",
+        "Hf6",
+        "Hf7",
+        "Hg1",
+        "Hg3",
+        "Hg4",
+        "Hg5",
+        "Hg6",
+        "Hg7",
+        "Hh1",
+        "Hh3",
+        "Hh4",
+        "Hh5",
+        "Hh6",
+        "Hh7",
+        "Va1",
+        "Va7",
+        "Va8",
+        "Vb1",
+        "Vb8",
+        "Vc1",
+        "Vc2",
+        "Vd1",
+        "Vd6",
+        "Vd7",
+        "Ve1",
+        "Ve2",
+        "Ve3",
+        "Ve4",
+        "Ve5",
+        "Ve6",
+        "Ve7",
+        "Ve8",
+        "Vf1",
+        "Vf3",
+        "Vf4",
+        "Vf5",
+        "Vf6",
+        "Vf7",
+        "Vg1",
+        "Vg2",
+        "Vg3",
+        "Vg4",
+        "Vg5",
+        "Vg6",
+        "Vg7",
+        "Vg8",
+        "Vh1",
+        "Vh3",
+        "Vh4",
+        "Vh5",
+        "Vh6",
+        "Vh7"
+      ],
+      "accepted_entries": [
+        [
+          "b3",
+          "Ha1"
+        ],
+        [
+          "b3",
+          "Hb1"
+        ],
+        [
+          "b3",
+          "Hc1"
+        ],
+        [
+          "b3",
+          "Hc3"
+        ],
+        [
+          "b3",
+          "Hd1"
+        ],
+        [
+          "b3",
+          "Hd3"
+        ],
+        [
+          "b3",
+          "Hd6"
+        ],
+        [
+          "b3",
+          "He1"
+        ],
+        [
+          "b3",
+          "He3"
+        ],
+        [
+          "b3",
+          "He4"
+        ],
+        [
+          "b3",
+          "He6"
+        ],
+        [
+          "b3",
+          "He7"
+        ],
+        [
+          "b3",
+          "Hf1"
+        ],
+        [
+          "b3",
+          "Hf3"
+        ],
+        [
+          "b3",
+          "Hf4"
+        ],
+        [
+          "b3",
+          "Hf5"
+        ],
+        [
+          "b3",
+          "Hf6"
+        ],
+        [
+          "b3",
+          "Hf7"
+        ],
+        [
+          "b3",
+          "Hg1"
+        ],
+        [
+          "b3",
+          "Hg3"
+        ],
+        [
+          "b3",
+          "Hg4"
+        ],
+        [
+          "b3",
+          "Hg5"
+        ],
+        [
+          "b3",
+          "Hg6"
+        ],
+        [
+          "b3",
+          "Hg7"
+        ],
+        [
+          "b3",
+          "Hh1"
+        ],
+        [
+          "b3",
+          "Hh3"
+        ],
+        [
+          "b3",
+          "Hh4"
+        ],
+        [
+          "b3",
+          "Hh5"
+        ],
+        [
+          "b3",
+          "Hh6"
+        ],
+        [
+          "b3",
+          "Hh7"
+        ],
+        [
+          "b3",
+          "Va1"
+        ],
+        [
+          "b3",
+          "Va7"
+        ],
+        [
+          "b3",
+          "Va8"
+        ],
+        [
+          "b3",
+          "Vb1"
+        ],
+        [
+          "b3",
+          "Vb8"
+        ],
+        [
+          "b3",
+          "Vc1"
+        ],
+        [
+          "b3",
+          "Vc2"
+        ],
+        [
+          "b3",
+          "Vd1"
+        ],
+        [
+          "b3",
+          "Vd6"
+        ],
+        [
+          "b3",
+          "Vd7"
+        ],
+        [
+          "b3",
+          "Ve1"
+        ],
+        [
+          "b3",
+          "Ve2"
+        ],
+        [
+          "b3",
+          "Ve3"
+        ],
+        [
+          "b3",
+          "Ve4"
+        ],
+        [
+          "b3",
+          "Ve5"
+        ],
+        [
+          "b3",
+          "Ve6"
+        ],
+        [
+          "b3",
+          "Ve7"
+        ],
+        [
+          "b3",
+          "Ve8"
+        ],
+        [
+          "b3",
+          "Vf1"
+        ],
+        [
+          "b3",
+          "Vf3"
+        ],
+        [
+          "b3",
+          "Vf4"
+        ],
+        [
+          "b3",
+          "Vf5"
+        ],
+        [
+          "b3",
+          "Vf6"
+        ],
+        [
+          "b3",
+          "Vf7"
+        ],
+        [
+          "b3",
+          "Vg1"
+        ],
+        [
+          "b3",
+          "Vg2"
+        ],
+        [
+          "b3",
+          "Vg3"
+        ],
+        [
+          "b3",
+          "Vg4"
+        ],
+        [
+          "b3",
+          "Vg5"
+        ],
+        [
+          "b3",
+          "Vg6"
+        ],
+        [
+          "b3",
+          "Vg7"
+        ],
+        [
+          "b3",
+          "Vg8"
+        ],
+        [
+          "b3",
+          "Vh1"
+        ],
+        [
+          "b3",
+          "Vh3"
+        ],
+        [
+          "b3",
+          "Vh4"
+        ],
+        [
+          "b3",
+          "Vh5"
+        ],
+        [
+          "b3",
+          "Vh6"
+        ],
+        [
+          "b3",
+          "Vh7"
+        ],
+        [
+          "c4",
+          "Ha1"
+        ],
+        [
+          "c4",
+          "Hb1"
+        ],
+        [
+          "c4",
+          "Hc1"
+        ],
+        [
+          "c4",
+          "Hc3"
+        ],
+        [
+          "c4",
+          "Hd1"
+        ],
+        [
+          "c4",
+          "Hd3"
+        ],
+        [
+          "c4",
+          "Hd6"
+        ],
+        [
+          "c4",
+          "He1"
+        ],
+        [
+          "c4",
+          "He3"
+        ],
+        [
+          "c4",
+          "He4"
+        ],
+        [
+          "c4",
+          "He6"
+        ],
+        [
+          "c4",
+          "He7"
+        ],
+        [
+          "c4",
+          "Hf1"
+        ],
+        [
+          "c4",
+          "Hf3"
+        ],
+        [
+          "c4",
+          "Hf4"
+        ],
+        [
+          "c4",
+          "Hf5"
+        ],
+        [
+          "c4",
+          "Hf6"
+        ],
+        [
+          "c4",
+          "Hf7"
+        ],
+        [
+          "c4",
+          "Hg1"
+        ],
+        [
+          "c4",
+          "Hg3"
+        ],
+        [
+          "c4",
+          "Hg4"
+        ],
+        [
+          "c4",
+          "Hg5"
+        ],
+        [
+          "c4",
+          "Hg6"
+        ],
+        [
+          "c4",
+          "Hg7"
+        ],
+        [
+          "c4",
+          "Hh1"
+        ],
+        [
+          "c4",
+          "Hh3"
+        ],
+        [
+          "c4",
+          "Hh4"
+        ],
+        [
+          "c4",
+          "Hh5"
+        ],
+        [
+          "c4",
+          "Hh6"
+        ],
+        [
+          "c4",
+          "Hh7"
+        ],
+        [
+          "c4",
+          "Va1"
+        ],
+        [
+          "c4",
+          "Va7"
+        ],
+        [
+          "c4",
+          "Va8"
+        ],
+        [
+          "c4",
+          "Vb1"
+        ],
+        [
+          "c4",
+          "Vb8"
+        ],
+        [
+          "c4",
+          "Vc1"
+        ],
+        [
+          "c4",
+          "Vc2"
+        ],
+        [
+          "c4",
+          "Vd1"
+        ],
+        [
+          "c4",
+          "Vd6"
+        ],
+        [
+          "c4",
+          "Vd7"
+        ],
+        [
+          "c4",
+          "Ve1"
+        ],
+        [
+          "c4",
+          "Ve2"
+        ],
+        [
+          "c4",
+          "Ve3"
+        ],
+        [
+          "c4",
+          "Ve4"
+        ],
+        [
+          "c4",
+          "Ve5"
+        ],
+        [
+          "c4",
+          "Ve6"
+        ],
+        [
+          "c4",
+          "Ve7"
+        ],
+        [
+          "c4",
+          "Ve8"
+        ],
+        [
+          "c4",
+          "Vf1"
+        ],
+        [
+          "c4",
+          "Vf3"
+        ],
+        [
+          "c4",
+          "Vf4"
+        ],
+        [
+          "c4",
+          "Vf5"
+        ],
+        [
+          "c4",
+          "Vf6"
+        ],
+        [
+          "c4",
+          "Vf7"
+        ],
+        [
+          "c4",
+          "Vg1"
+        ],
+        [
+          "c4",
+          "Vg2"
+        ],
+        [
+          "c4",
+          "Vg3"
+        ],
+        [
+          "c4",
+          "Vg4"
+        ],
+        [
+          "c4",
+          "Vg5"
+        ],
+        [
+          "c4",
+          "Vg6"
+        ],
+        [
+          "c4",
+          "Vg7"
+        ],
+        [
+          "c4",
+          "Vg8"
+        ],
+        [
+          "c4",
+          "Vh1"
+        ],
+        [
+          "c4",
+          "Vh3"
+        ],
+        [
+          "c4",
+          "Vh4"
+        ],
+        [
+          "c4",
+          "Vh5"
+        ],
+        [
+          "c4",
+          "Vh6"
+        ],
+        [
+          "c4",
+          "Vh7"
+        ],
+        [
+          "d3",
+          "Ha1"
+        ],
+        [
+          "d3",
+          "Hb1"
+        ],
+        [
+          "d3",
+          "Hc1"
+        ],
+        [
+          "d3",
+          "Hd1"
+        ],
+        [
+          "d3",
+          "Hd3"
+        ],
+        [
+          "d3",
+          "Hd6"
+        ],
+        [
+          "d3",
+          "He1"
+        ],
+        [
+          "d3",
+          "He3"
+        ],
+        [
+          "d3",
+          "He4"
+        ],
+        [
+          "d3",
+          "He6"
+        ],
+        [
+          "d3",
+          "He7"
+        ],
+        [
+          "d3",
+          "Hf1"
+        ],
+        [
+          "d3",
+          "Hf3"
+        ],
+        [
+          "d3",
+          "Hf4"
+        ],
+        [
+          "d3",
+          "Hf5"
+        ],
+        [
+          "d3",
+          "Hf6"
+        ],
+        [
+          "d3",
+          "Hf7"
+        ],
+        [
+          "d3",
+          "Hg1"
+        ],
+        [
+          "d3",
+          "Hg3"
+        ],
+        [
+          "d3",
+          "Hg4"
+        ],
+        [
+          "d3",
+          "Hg5"
+        ],
+        [
+          "d3",
+          "Hg6"
+        ],
+        [
+          "d3",
+          "Hg7"
+        ],
+        [
+          "d3",
+          "Hh1"
+        ],
+        [
+          "d3",
+          "Hh3"
+        ],
+        [
+          "d3",
+          "Hh4"
+        ],
+        [
+          "d3",
+          "Hh5"
+        ],
+        [
+          "d3",
+          "Hh6"
+        ],
+        [
+          "d3",
+          "Hh7"
+        ],
+        [
+          "d3",
+          "Va1"
+        ],
+        [
+          "d3",
+          "Va7"
+        ],
+        [
+          "d3",
+          "Va8"
+        ],
+        [
+          "d3",
+          "Vb1"
+        ],
+        [
+          "d3",
+          "Vb8"
+        ],
+        [
+          "d3",
+          "Vc1"
+        ],
+        [
+          "d3",
+          "Vd1"
+        ],
+        [
+          "d3",
+          "Vd6"
+        ],
+        [
+          "d3",
+          "Vd7"
+        ],
+        [
+          "d3",
+          "Ve1"
+        ],
+        [
+          "d3",
+          "Ve2"
+        ],
+        [
+          "d3",
+          "Ve3"
+        ],
+        [
+          "d3",
+          "Ve4"
+        ],
+        [
+          "d3",
+          "Ve5"
+        ],
+        [
+          "d3",
+          "Ve6"
+        ],
+        [
+          "d3",
+          "Ve7"
+        ],
+        [
+          "d3",
+          "Ve8"
+        ],
+        [
+          "d3",
+          "Vf1"
+        ],
+        [
+          "d3",
+          "Vf3"
+        ],
+        [
+          "d3",
+          "Vf4"
+        ],
+        [
+          "d3",
+          "Vf5"
+        ],
+        [
+          "d3",
+          "Vf6"
+        ],
+        [
+          "d3",
+          "Vf7"
+        ],
+        [
+          "d3",
+          "Vg1"
+        ],
+        [
+          "d3",
+          "Vg2"
+        ],
+        [
+          "d3",
+          "Vg3"
+        ],
+        [
+          "d3",
+          "Vg4"
+        ],
+        [
+          "d3",
+          "Vg5"
+        ],
+        [
+          "d3",
+          "Vg6"
+        ],
+        [
+          "d3",
+          "Vg7"
+        ],
+        [
+          "d3",
+          "Vg8"
+        ],
+        [
+          "d3",
+          "Vh1"
+        ],
+        [
+          "d3",
+          "Vh3"
+        ],
+        [
+          "d3",
+          "Vh4"
+        ],
+        [
+          "d3",
+          "Vh5"
+        ],
+        [
+          "d3",
+          "Vh6"
+        ],
+        [
+          "d3",
+          "Vh7"
+        ]
+      ]
+    },
+    "last_wall_cover": {
+      "immediate_replies": 208,
+      "original_templates": 70,
+      "shared_templates": 3,
+      "original_template_rows": 30511,
+      "shared_template_rows": 1471,
+      "assignments": {
+        "Ha1": [
+          [
+            "b3",
+            "Ha1"
+          ],
+          [
+            "b3",
+            "Hb1"
+          ],
+          [
+            "b3",
+            "Hc1"
+          ],
+          [
+            "b3",
+            "Hc3"
+          ],
+          [
+            "b3",
+            "Hd1"
+          ],
+          [
+            "b3",
+            "Hd3"
+          ],
+          [
+            "b3",
+            "Hd6"
+          ],
+          [
+            "b3",
+            "He1"
+          ],
+          [
+            "b3",
+            "He3"
+          ],
+          [
+            "b3",
+            "He4"
+          ],
+          [
+            "b3",
+            "He6"
+          ],
+          [
+            "b3",
+            "He7"
+          ],
+          [
+            "b3",
+            "Hf1"
+          ],
+          [
+            "b3",
+            "Hf3"
+          ],
+          [
+            "b3",
+            "Hf4"
+          ],
+          [
+            "b3",
+            "Hf5"
+          ],
+          [
+            "b3",
+            "Hf6"
+          ],
+          [
+            "b3",
+            "Hf7"
+          ],
+          [
+            "b3",
+            "Hg1"
+          ],
+          [
+            "b3",
+            "Hg3"
+          ],
+          [
+            "b3",
+            "Hg4"
+          ],
+          [
+            "b3",
+            "Hg5"
+          ],
+          [
+            "b3",
+            "Hg6"
+          ],
+          [
+            "b3",
+            "Hg7"
+          ],
+          [
+            "b3",
+            "Hh1"
+          ],
+          [
+            "b3",
+            "Hh3"
+          ],
+          [
+            "b3",
+            "Hh4"
+          ],
+          [
+            "b3",
+            "Hh5"
+          ],
+          [
+            "b3",
+            "Hh6"
+          ],
+          [
+            "b3",
+            "Hh7"
+          ],
+          [
+            "b3",
+            "Va1"
+          ],
+          [
+            "b3",
+            "Va7"
+          ],
+          [
+            "b3",
+            "Va8"
+          ],
+          [
+            "b3",
+            "Vb1"
+          ],
+          [
+            "b3",
+            "Vb8"
+          ],
+          [
+            "b3",
+            "Vc1"
+          ],
+          [
+            "b3",
+            "Vc2"
+          ],
+          [
+            "b3",
+            "Vd1"
+          ],
+          [
+            "b3",
+            "Vd6"
+          ],
+          [
+            "b3",
+            "Vd7"
+          ],
+          [
+            "b3",
+            "Ve1"
+          ],
+          [
+            "b3",
+            "Ve2"
+          ],
+          [
+            "b3",
+            "Ve3"
+          ],
+          [
+            "b3",
+            "Ve4"
+          ],
+          [
+            "b3",
+            "Ve5"
+          ],
+          [
+            "b3",
+            "Ve6"
+          ],
+          [
+            "b3",
+            "Ve7"
+          ],
+          [
+            "b3",
+            "Ve8"
+          ],
+          [
+            "b3",
+            "Vf1"
+          ],
+          [
+            "b3",
+            "Vf3"
+          ],
+          [
+            "b3",
+            "Vf4"
+          ],
+          [
+            "b3",
+            "Vf5"
+          ],
+          [
+            "b3",
+            "Vf6"
+          ],
+          [
+            "b3",
+            "Vf7"
+          ],
+          [
+            "b3",
+            "Vg1"
+          ],
+          [
+            "b3",
+            "Vg2"
+          ],
+          [
+            "b3",
+            "Vg3"
+          ],
+          [
+            "b3",
+            "Vg4"
+          ],
+          [
+            "b3",
+            "Vg5"
+          ],
+          [
+            "b3",
+            "Vg6"
+          ],
+          [
+            "b3",
+            "Vg7"
+          ],
+          [
+            "b3",
+            "Vg8"
+          ],
+          [
+            "b3",
+            "Vh1"
+          ],
+          [
+            "b3",
+            "Vh3"
+          ],
+          [
+            "b3",
+            "Vh4"
+          ],
+          [
+            "b3",
+            "Vh5"
+          ],
+          [
+            "b3",
+            "Vh6"
+          ],
+          [
+            "b3",
+            "Vh7"
+          ],
+          [
+            "c4",
+            "Ha1"
+          ],
+          [
+            "c4",
+            "Hb1"
+          ],
+          [
+            "c4",
+            "Hc1"
+          ],
+          [
+            "c4",
+            "Hc3"
+          ],
+          [
+            "c4",
+            "Hd1"
+          ],
+          [
+            "c4",
+            "Hd3"
+          ],
+          [
+            "c4",
+            "Hd6"
+          ],
+          [
+            "c4",
+            "He1"
+          ],
+          [
+            "c4",
+            "He3"
+          ],
+          [
+            "c4",
+            "He4"
+          ],
+          [
+            "c4",
+            "He6"
+          ],
+          [
+            "c4",
+            "He7"
+          ],
+          [
+            "c4",
+            "Hf1"
+          ],
+          [
+            "c4",
+            "Hf3"
+          ],
+          [
+            "c4",
+            "Hf4"
+          ],
+          [
+            "c4",
+            "Hf5"
+          ],
+          [
+            "c4",
+            "Hf6"
+          ],
+          [
+            "c4",
+            "Hf7"
+          ],
+          [
+            "c4",
+            "Hg1"
+          ],
+          [
+            "c4",
+            "Hg3"
+          ],
+          [
+            "c4",
+            "Hg4"
+          ],
+          [
+            "c4",
+            "Hg5"
+          ],
+          [
+            "c4",
+            "Hg6"
+          ],
+          [
+            "c4",
+            "Hg7"
+          ],
+          [
+            "c4",
+            "Hh1"
+          ],
+          [
+            "c4",
+            "Hh3"
+          ],
+          [
+            "c4",
+            "Hh4"
+          ],
+          [
+            "c4",
+            "Hh5"
+          ],
+          [
+            "c4",
+            "Hh6"
+          ],
+          [
+            "c4",
+            "Hh7"
+          ],
+          [
+            "c4",
+            "Va1"
+          ],
+          [
+            "c4",
+            "Va7"
+          ],
+          [
+            "c4",
+            "Va8"
+          ],
+          [
+            "c4",
+            "Vb1"
+          ],
+          [
+            "c4",
+            "Vb8"
+          ],
+          [
+            "c4",
+            "Vc1"
+          ],
+          [
+            "c4",
+            "Vc2"
+          ],
+          [
+            "c4",
+            "Vd1"
+          ],
+          [
+            "c4",
+            "Vd6"
+          ],
+          [
+            "c4",
+            "Vd7"
+          ],
+          [
+            "c4",
+            "Ve1"
+          ],
+          [
+            "c4",
+            "Ve2"
+          ],
+          [
+            "c4",
+            "Ve3"
+          ],
+          [
+            "c4",
+            "Ve4"
+          ],
+          [
+            "c4",
+            "Ve5"
+          ],
+          [
+            "c4",
+            "Ve6"
+          ],
+          [
+            "c4",
+            "Ve7"
+          ],
+          [
+            "c4",
+            "Ve8"
+          ],
+          [
+            "c4",
+            "Vf1"
+          ],
+          [
+            "c4",
+            "Vf3"
+          ],
+          [
+            "c4",
+            "Vf4"
+          ],
+          [
+            "c4",
+            "Vf5"
+          ],
+          [
+            "c4",
+            "Vf6"
+          ],
+          [
+            "c4",
+            "Vf7"
+          ],
+          [
+            "c4",
+            "Vg1"
+          ],
+          [
+            "c4",
+            "Vg2"
+          ],
+          [
+            "c4",
+            "Vg3"
+          ],
+          [
+            "c4",
+            "Vg4"
+          ],
+          [
+            "c4",
+            "Vg5"
+          ],
+          [
+            "c4",
+            "Vg6"
+          ],
+          [
+            "c4",
+            "Vg7"
+          ],
+          [
+            "c4",
+            "Vg8"
+          ],
+          [
+            "c4",
+            "Vh1"
+          ],
+          [
+            "c4",
+            "Vh3"
+          ],
+          [
+            "c4",
+            "Vh4"
+          ],
+          [
+            "c4",
+            "Vh5"
+          ],
+          [
+            "c4",
+            "Vh6"
+          ],
+          [
+            "c4",
+            "Vh7"
+          ],
+          [
+            "d3",
+            "Ha1"
+          ],
+          [
+            "d3",
+            "Hb1"
+          ],
+          [
+            "d3",
+            "Hc1"
+          ],
+          [
+            "d3",
+            "Hd1"
+          ],
+          [
+            "d3",
+            "Hd3"
+          ],
+          [
+            "d3",
+            "Hd6"
+          ],
+          [
+            "d3",
+            "He1"
+          ],
+          [
+            "d3",
+            "He3"
+          ],
+          [
+            "d3",
+            "He4"
+          ],
+          [
+            "d3",
+            "He6"
+          ],
+          [
+            "d3",
+            "He7"
+          ],
+          [
+            "d3",
+            "Hf1"
+          ],
+          [
+            "d3",
+            "Hf3"
+          ],
+          [
+            "d3",
+            "Hf4"
+          ],
+          [
+            "d3",
+            "Hf5"
+          ],
+          [
+            "d3",
+            "Hf6"
+          ],
+          [
+            "d3",
+            "Hf7"
+          ],
+          [
+            "d3",
+            "Hg1"
+          ],
+          [
+            "d3",
+            "Hg3"
+          ],
+          [
+            "d3",
+            "Hg4"
+          ],
+          [
+            "d3",
+            "Hg5"
+          ],
+          [
+            "d3",
+            "Hg6"
+          ],
+          [
+            "d3",
+            "Hg7"
+          ],
+          [
+            "d3",
+            "Hh1"
+          ],
+          [
+            "d3",
+            "Hh3"
+          ],
+          [
+            "d3",
+            "Hh4"
+          ],
+          [
+            "d3",
+            "Hh5"
+          ],
+          [
+            "d3",
+            "Hh6"
+          ],
+          [
+            "d3",
+            "Hh7"
+          ],
+          [
+            "d3",
+            "Va1"
+          ],
+          [
+            "d3",
+            "Va7"
+          ],
+          [
+            "d3",
+            "Va8"
+          ],
+          [
+            "d3",
+            "Vb1"
+          ],
+          [
+            "d3",
+            "Vb8"
+          ],
+          [
+            "d3",
+            "Vc1"
+          ],
+          [
+            "d3",
+            "Vd1"
+          ],
+          [
+            "d3",
+            "Vd6"
+          ],
+          [
+            "d3",
+            "Vd7"
+          ],
+          [
+            "d3",
+            "Ve1"
+          ],
+          [
+            "d3",
+            "Ve2"
+          ],
+          [
+            "d3",
+            "Ve3"
+          ],
+          [
+            "d3",
+            "Ve4"
+          ],
+          [
+            "d3",
+            "Ve5"
+          ],
+          [
+            "d3",
+            "Ve6"
+          ],
+          [
+            "d3",
+            "Ve7"
+          ],
+          [
+            "d3",
+            "Ve8"
+          ],
+          [
+            "d3",
+            "Vf1"
+          ],
+          [
+            "d3",
+            "Vf3"
+          ],
+          [
+            "d3",
+            "Vf4"
+          ],
+          [
+            "d3",
+            "Vf5"
+          ],
+          [
+            "d3",
+            "Vf6"
+          ],
+          [
+            "d3",
+            "Vf7"
+          ],
+          [
+            "d3",
+            "Vg1"
+          ],
+          [
+            "d3",
+            "Vg2"
+          ],
+          [
+            "d3",
+            "Vg3"
+          ],
+          [
+            "d3",
+            "Vg4"
+          ],
+          [
+            "d3",
+            "Vg5"
+          ],
+          [
+            "d3",
+            "Vg6"
+          ],
+          [
+            "d3",
+            "Vg7"
+          ],
+          [
+            "d3",
+            "Vg8"
+          ],
+          [
+            "d3",
+            "Vh1"
+          ],
+          [
+            "d3",
+            "Vh3"
+          ],
+          [
+            "d3",
+            "Vh4"
+          ],
+          [
+            "d3",
+            "Vh5"
+          ],
+          [
+            "d3",
+            "Vh6"
+          ],
+          [
+            "d3",
+            "Vh7"
+          ]
+        ],
+        "Ha8": [
+          [
+            "b3",
+            "Ha8"
+          ],
+          [
+            "c4",
+            "Ha8"
+          ],
+          [
+            "d3",
+            "Ha8"
+          ]
+        ],
+        "Hb8": [
+          [
+            "b3",
+            "Hb8"
+          ],
+          [
+            "c4",
+            "Hb8"
+          ],
+          [
+            "d3",
+            "Hb8"
+          ]
+        ]
+      }
+    },
+    "results": {
+      "b3": {
+        "legal_wall_replies": 76,
+        "verified": [
+          "Hc7"
+        ],
+        "rejected": {
+          "Ha1": "missing pawn position after last wall",
+          "Ha7": "policy move illegal",
+          "Ha8": "policy move illegal",
+          "Hb1": "missing pawn position after last wall",
+          "Hb7": "policy move illegal",
+          "Hb8": "policy move illegal",
+          "Hc1": "missing pawn position after last wall",
+          "Hc3": "missing pawn position after last wall",
+          "Hd1": "missing pawn position after last wall",
+          "Hd3": "missing pawn position after last wall",
+          "Hd6": "missing pawn position after last wall",
+          "Hd7": "missing pawn position after last wall",
+          "He1": "missing pawn position after last wall",
+          "He3": "missing pawn position after last wall",
+          "He4": "missing pawn position after last wall",
+          "He6": "missing pawn position after last wall",
+          "He7": "missing pawn position after last wall",
+          "Hf1": "missing pawn position after last wall",
+          "Hf3": "missing pawn position after last wall",
+          "Hf4": "missing pawn position after last wall",
+          "Hf5": "missing pawn position after last wall",
+          "Hf6": "missing pawn position after last wall",
+          "Hf7": "missing pawn position after last wall",
+          "Hg1": "missing pawn position after last wall",
+          "Hg3": "missing pawn position after last wall",
+          "Hg4": "missing pawn position after last wall",
+          "Hg5": "missing pawn position after last wall",
+          "Hg6": "missing pawn position after last wall",
+          "Hg7": "missing pawn position after last wall",
+          "Hh1": "missing pawn position after last wall",
+          "Hh3": "missing pawn position after last wall",
+          "Hh4": "missing pawn position after last wall",
+          "Hh5": "missing pawn position after last wall",
+          "Hh6": "missing pawn position after last wall",
+          "Hh7": "missing pawn position after last wall",
+          "Va1": "missing pawn position after last wall",
+          "Va7": "policy move illegal",
+          "Va8": "policy move illegal",
+          "Vb1": "missing pawn position after last wall",
+          "Vb3": "preparation wall illegal",
+          "Vb4": "preparation wall illegal",
+          "Vb8": "policy move illegal",
+          "Vc1": "missing pawn position after last wall",
+          "Vc2": "missing pawn position after last wall",
+          "Vd1": "missing pawn position after last wall",
+          "Vd6": "missing pawn position after last wall",
+          "Vd7": "missing pawn position after last wall",
+          "Ve1": "missing pawn position after last wall",
+          "Ve2": "missing pawn position after last wall",
+          "Ve3": "missing pawn position after last wall",
+          "Ve4": "missing pawn position after last wall",
+          "Ve5": "missing pawn position after last wall",
+          "Ve6": "missing pawn position after last wall",
+          "Ve7": "missing pawn position after last wall",
+          "Ve8": "missing pawn position after last wall",
+          "Vf1": "missing pawn position after last wall",
+          "Vf3": "missing pawn position after last wall",
+          "Vf4": "missing pawn position after last wall",
+          "Vf5": "missing pawn position after last wall",
+          "Vf6": "missing pawn position after last wall",
+          "Vf7": "missing pawn position after last wall",
+          "Vg1": "missing pawn position after last wall",
+          "Vg2": "missing pawn position after last wall",
+          "Vg3": "missing pawn position after last wall",
+          "Vg4": "missing pawn position after last wall",
+          "Vg5": "missing pawn position after last wall",
+          "Vg6": "missing pawn position after last wall",
+          "Vg7": "missing pawn position after last wall",
+          "Vg8": "missing pawn position after last wall",
+          "Vh1": "missing pawn position after last wall",
+          "Vh3": "missing pawn position after last wall",
+          "Vh4": "missing pawn position after last wall",
+          "Vh5": "missing pawn position after last wall",
+          "Vh6": "missing pawn position after last wall",
+          "Vh7": "missing pawn position after last wall"
+        }
+      },
+      "c4": {
+        "legal_wall_replies": 77,
+        "verified": [
+          "Hc7"
+        ],
+        "rejected": {
+          "Ha1": "missing pawn position after last wall",
+          "Ha7": "policy move illegal",
+          "Ha8": "policy move illegal",
+          "Hb1": "missing pawn position after last wall",
+          "Hb3": "preparation wall illegal",
+          "Hb7": "policy move illegal",
+          "Hb8": "policy move illegal",
+          "Hc1": "missing pawn position after last wall",
+          "Hc3": "missing pawn position after last wall",
+          "Hd1": "missing pawn position after last wall",
+          "Hd3": "missing pawn position after last wall",
+          "Hd6": "missing pawn position after last wall",
+          "Hd7": "missing pawn position after last wall",
+          "He1": "missing pawn position after last wall",
+          "He3": "missing pawn position after last wall",
+          "He4": "missing pawn position after last wall",
+          "He6": "missing pawn position after last wall",
+          "He7": "missing pawn position after last wall",
+          "Hf1": "missing pawn position after last wall",
+          "Hf3": "missing pawn position after last wall",
+          "Hf4": "missing pawn position after last wall",
+          "Hf5": "missing pawn position after last wall",
+          "Hf6": "missing pawn position after last wall",
+          "Hf7": "missing pawn position after last wall",
+          "Hg1": "missing pawn position after last wall",
+          "Hg3": "missing pawn position after last wall",
+          "Hg4": "missing pawn position after last wall",
+          "Hg5": "missing pawn position after last wall",
+          "Hg6": "missing pawn position after last wall",
+          "Hg7": "missing pawn position after last wall",
+          "Hh1": "missing pawn position after last wall",
+          "Hh3": "missing pawn position after last wall",
+          "Hh4": "missing pawn position after last wall",
+          "Hh5": "missing pawn position after last wall",
+          "Hh6": "missing pawn position after last wall",
+          "Hh7": "missing pawn position after last wall",
+          "Va1": "missing pawn position after last wall",
+          "Va7": "policy move illegal",
+          "Va8": "policy move illegal",
+          "Vb1": "missing pawn position after last wall",
+          "Vb3": "preparation wall illegal",
+          "Vb4": "preparation wall illegal",
+          "Vb8": "policy move illegal",
+          "Vc1": "missing pawn position after last wall",
+          "Vc2": "missing pawn position after last wall",
+          "Vd1": "missing pawn position after last wall",
+          "Vd6": "missing pawn position after last wall",
+          "Vd7": "missing pawn position after last wall",
+          "Ve1": "missing pawn position after last wall",
+          "Ve2": "missing pawn position after last wall",
+          "Ve3": "missing pawn position after last wall",
+          "Ve4": "missing pawn position after last wall",
+          "Ve5": "missing pawn position after last wall",
+          "Ve6": "missing pawn position after last wall",
+          "Ve7": "missing pawn position after last wall",
+          "Ve8": "missing pawn position after last wall",
+          "Vf1": "missing pawn position after last wall",
+          "Vf3": "missing pawn position after last wall",
+          "Vf4": "missing pawn position after last wall",
+          "Vf5": "missing pawn position after last wall",
+          "Vf6": "missing pawn position after last wall",
+          "Vf7": "missing pawn position after last wall",
+          "Vg1": "missing pawn position after last wall",
+          "Vg2": "missing pawn position after last wall",
+          "Vg3": "missing pawn position after last wall",
+          "Vg4": "missing pawn position after last wall",
+          "Vg5": "missing pawn position after last wall",
+          "Vg6": "missing pawn position after last wall",
+          "Vg7": "missing pawn position after last wall",
+          "Vg8": "missing pawn position after last wall",
+          "Vh1": "missing pawn position after last wall",
+          "Vh3": "missing pawn position after last wall",
+          "Vh4": "missing pawn position after last wall",
+          "Vh5": "missing pawn position after last wall",
+          "Vh6": "missing pawn position after last wall",
+          "Vh7": "missing pawn position after last wall"
+        }
+      },
+      "d3": {
+        "legal_wall_replies": 75,
+        "verified": [
+          "Hc7"
+        ],
+        "rejected": {
+          "Ha1": "missing pawn position after last wall",
+          "Ha7": "policy move illegal",
+          "Ha8": "policy move illegal",
+          "Hb1": "missing pawn position after last wall",
+          "Hb7": "policy move illegal",
+          "Hb8": "policy move illegal",
+          "Hc1": "missing pawn position after last wall",
+          "Hc3": "preparation wall illegal",
+          "Hd1": "missing pawn position after last wall",
+          "Hd3": "missing pawn position after last wall",
+          "Hd6": "missing pawn position after last wall",
+          "Hd7": "missing pawn position after last wall",
+          "He1": "missing pawn position after last wall",
+          "He3": "missing pawn position after last wall",
+          "He4": "missing pawn position after last wall",
+          "He6": "missing pawn position after last wall",
+          "He7": "missing pawn position after last wall",
+          "Hf1": "missing pawn position after last wall",
+          "Hf3": "missing pawn position after last wall",
+          "Hf4": "missing pawn position after last wall",
+          "Hf5": "missing pawn position after last wall",
+          "Hf6": "missing pawn position after last wall",
+          "Hf7": "missing pawn position after last wall",
+          "Hg1": "missing pawn position after last wall",
+          "Hg3": "missing pawn position after last wall",
+          "Hg4": "missing pawn position after last wall",
+          "Hg5": "missing pawn position after last wall",
+          "Hg6": "missing pawn position after last wall",
+          "Hg7": "missing pawn position after last wall",
+          "Hh1": "missing pawn position after last wall",
+          "Hh3": "missing pawn position after last wall",
+          "Hh4": "missing pawn position after last wall",
+          "Hh5": "missing pawn position after last wall",
+          "Hh6": "missing pawn position after last wall",
+          "Hh7": "missing pawn position after last wall",
+          "Va1": "missing pawn position after last wall",
+          "Va7": "policy move illegal",
+          "Va8": "policy move illegal",
+          "Vb1": "missing pawn position after last wall",
+          "Vb3": "preparation wall illegal",
+          "Vb4": "preparation wall illegal",
+          "Vb8": "policy move illegal",
+          "Vc1": "missing pawn position after last wall",
+          "Vd1": "missing pawn position after last wall",
+          "Vd6": "missing pawn position after last wall",
+          "Vd7": "missing pawn position after last wall",
+          "Ve1": "missing pawn position after last wall",
+          "Ve2": "missing pawn position after last wall",
+          "Ve3": "missing pawn position after last wall",
+          "Ve4": "missing pawn position after last wall",
+          "Ve5": "missing pawn position after last wall",
+          "Ve6": "missing pawn position after last wall",
+          "Ve7": "missing pawn position after last wall",
+          "Ve8": "missing pawn position after last wall",
+          "Vf1": "missing pawn position after last wall",
+          "Vf3": "missing pawn position after last wall",
+          "Vf4": "missing pawn position after last wall",
+          "Vf5": "missing pawn position after last wall",
+          "Vf6": "missing pawn position after last wall",
+          "Vf7": "missing pawn position after last wall",
+          "Vg1": "missing pawn position after last wall",
+          "Vg2": "missing pawn position after last wall",
+          "Vg3": "missing pawn position after last wall",
+          "Vg4": "missing pawn position after last wall",
+          "Vg5": "missing pawn position after last wall",
+          "Vg6": "missing pawn position after last wall",
+          "Vg7": "missing pawn position after last wall",
+          "Vg8": "missing pawn position after last wall",
+          "Vh1": "missing pawn position after last wall",
+          "Vh3": "missing pawn position after last wall",
+          "Vh4": "missing pawn position after last wall",
+          "Vh5": "missing pawn position after last wall",
+          "Vh6": "missing pawn position after last wall",
+          "Vh7": "missing pawn position after last wall"
+        }
+      }
+    }
+  }
+}

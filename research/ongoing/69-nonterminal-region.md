@@ -1,0 +1,21 @@
+# Route preservation on the reachable nonterminal region
+
+During a preparation phase, suppose A stays at a fixed square a. Suppose B starts at b0, and the preparation certificate proves that each B pawn reply is an ordinary move. For Quoridor the certificate guarantees this by checking a row gap of at least two before every B reply. Let R be the component of b0 in the ordinary graph at phase entry after removing B’s goal row. Continue to use this fixed R until starting a new table at a known state.
+
+**Lemma.** At every preparation decision reached before B wins, B belongs to R. To justify an A candidate wall, form the augmented layout with all actual walls and all unused candidates. It suffices to check geometric compatibility, a route for A from a to its goal, and a route for B from every square in R that can occur at a preparation decision. Any established superset of those squares within R suffices. For the certificates below, use all squares of R in rows 1–6.
+
+B stays in R by induction. Each wall placement leaves the pawn where it is. An ordinary B move in a continuing game follows an edge in the entry graph and does not enter B’s goal row. Wall placement only removes edges. Thus this move extends a path in the nonterminal entry graph. To justify a prescribed wall, the two augmented routes witness routes after the candidate is placed, because that actual graph includes the augmented graph. The other legality checks are geometric compatibility and the wall stock. Recomputing R at a new known table entry is valid. When following one table, retaining its original R avoids losing membership if a later wall separates the defender from its earlier square.
+
+The Lean proof establishes ordinary-step membership and the two route implications. Both theorems pass under Lean 4.32.0 and Mathlib with no axioms in the printed dependency report. The grid geometry and the exclusion of preparation jumps are checked separately by the replay.
+
+## Five concrete continuations
+
+After any of the five Stage 67 entries, A plays H(f,2) and B replies V(h,2). Use V(a,3) on half-turn 23. The base table uses the candidates V(a,3), V(a,5), H(h,1), H(f,1), H(d,1), and H(b,1) in that order. It handles B’s pawn replies and walls preserving the required strip and augmented routes. A strip-preserving wall on half-turn 24 that breaks the base augmentation on its new region has a replacement certificate.
+
+The wall H(h,3) on half-turn 24 demonstrates the strict improvement. The walls V(h,2) and H(h,3) leave the two-cell nonterminal component {i2,i3}, with its exit to i1. B on d3 lies in another component of the graph with row 1 removed. Adding candidate H(h,1) closes that exit in the augmentation. This fails the test on all squares in rows 1–6. The new nonterminal-region condition succeeds because i2 and i3 are outside R. The checker verifies this strict case in each of the five upper layouts.
+
+**Proposition.** With this prefix, A wins by half-turn 49 against all B pawn replies and all strip-preserving B placements on half-turn 24, under the following continuation conditions. Later B walls must preserve the indicated strip, and during any remaining preparation they must preserve the selected table’s compatibility and augmented routes on its fixed region. The strip is rows 7–9 in the H(b,8) case and rows 6–9 in the four vertical cases.
+
+The replay checks 286 legal strip-preserving wall replies on half-turn 24. It checks 61 replacements and 83,166 sprint nodes in those replacements. For a wall compatible with the base table on the new region, reuse the recorded stay successor and reset R to the actual nonterminal region after that wall. The model covers B pawn moves and stays until the sprint. The proof then uses the Stage 62 projected B replies and the decreasing sprint counter. No augmented route assumptions are needed after sprint entry. These results cover this specified second lower-wall branch. Further attacks that violate the table’s regional condition or the designated strip require separate continuations.
+
+[Stage 68](68-west-aisle-preparation.md) · [Lean lemma](69-nonterminal-region.lean) · [Lean output](69-nonterminal-region.log) · [Checker](69-verify-nonterminal-region.py) · [Certificate](69-nonterminal-region-certificate.json) · [Replay totals](69-nonterminal-region-check.json)

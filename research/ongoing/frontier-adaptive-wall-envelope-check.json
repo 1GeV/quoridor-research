@@ -1,0 +1,46 @@
+{
+  "verified": [
+    {
+      "name": "Stage 17 contact regression",
+      "winner": "B",
+      "bound": 3,
+      "rows": 29,
+      "visibleWallReplies": 22,
+      "hiddenTurns": 1,
+      "pawnReplies": 33,
+      "verifiedPrefix": true
+    },
+    {
+      "name": "Stage 44 latest cut without correction with pawn-only B and one defender wall",
+      "winner": "B",
+      "bound": 7,
+      "rows": 64,
+      "visibleWallReplies": 51,
+      "hiddenTurns": 1,
+      "pawnReplies": 69,
+      "verifiedPrefix": true
+    },
+    {
+      "name": "Stage 44 latest cut after correction with pawn-only B and one defender wall",
+      "winner": "B",
+      "bound": 7,
+      "rows": 113,
+      "visibleWallReplies": 88,
+      "hiddenTurns": 1,
+      "pawnReplies": 131,
+      "verifiedPrefix": true
+    },
+    {
+      "name": "Protected final step from legal community opening",
+      "winner": "A",
+      "bound": 2,
+      "rows": 16,
+      "visibleWallReplies": 10,
+      "hiddenTurns": 1,
+      "pawnReplies": 19,
+      "verifiedPrefix": true
+    }
+  ],
+  "negativeChecks": 2,
+  "straightTestInFootprint": true
+}

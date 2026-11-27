@@ -1,0 +1,93 @@
+{
+  "entry": [
+    "c7",
+    "d3",
+    "A"
+  ],
+  "stocksBeforeAttack": [
+    9,
+    7
+  ],
+  "attack": "Hb2",
+  "legalBReplies": 115,
+  "exceptions": [
+    {
+      "reply": "e3",
+      "stocks": [
+        8,
+        7
+      ],
+      "c8Legal": true,
+      "c8c9Open": true,
+      "BGoalDistance": 3,
+      "checkedObstruction": "deferred-repair clock precondition fails"
+    },
+    {
+      "reply": "Hb7",
+      "stocks": [
+        8,
+        6
+      ],
+      "c8Legal": false,
+      "c8c9Open": true,
+      "checkedObstruction": "H(b,2) defense cuts c7-c8"
+    },
+    {
+      "reply": "Hb8",
+      "stocks": [
+        8,
+        6
+      ],
+      "c8Legal": true,
+      "c8c9Open": false,
+      "checkedObstruction": "direct c8-c9 exit is cut"
+    },
+    {
+      "reply": "Hc7",
+      "stocks": [
+        8,
+        6
+      ],
+      "c8Legal": false,
+      "c8c9Open": true,
+      "checkedObstruction": "H(b,2) defense cuts c7-c8"
+    },
+    {
+      "reply": "Va7",
+      "stocks": [
+        8,
+        6
+      ],
+      "c8Legal": true,
+      "c8c9Open": true,
+      "Ha7RepairLegalAfterHb8": false,
+      "SuffixMoveA8LegalAfterB8": false,
+      "checkedObstruction": "H(a,7) repair and a8 suffix step fail"
+    },
+    {
+      "reply": "Va8",
+      "stocks": [
+        8,
+        6
+      ],
+      "c8Legal": true,
+      "c8c9Open": true,
+      "Ha7RepairLegalAfterHb8": false,
+      "SuffixMoveA8LegalAfterB8": false,
+      "checkedObstruction": "H(a,7) repair and a8 suffix step fail"
+    },
+    {
+      "reply": "Vb7",
+      "stocks": [
+        8,
+        6
+      ],
+      "c8Legal": true,
+      "c8c9Open": true,
+      "Ha7RepairLegalAfterHb8": false,
+      "SuffixMoveB8LegalAfterHb8": false,
+      "checkedObstruction": "H(a,7) repair and b8 entry fail"
+    }
+  ],
+  "claim": "These checks refute only the prescribed c8/repair policy."
+}

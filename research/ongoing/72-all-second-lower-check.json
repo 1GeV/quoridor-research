@@ -1,0 +1,12 @@
+{
+  "first_pawn": 15,
+  "two_wall_branches": 20,
+  "intermediate_replies": 1133,
+  "max_preparation": 2,
+  "one_wall": 246,
+  "first_wall": 286,
+  "direct": 35,
+  "sprint_nodes": 111904,
+  "sprint_models": 326,
+  "entries": 5
+}

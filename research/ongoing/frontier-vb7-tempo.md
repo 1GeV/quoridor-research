@@ -1,0 +1,15 @@
+# A bounded defense after V(b,7)
+
+From the standard empty board, replay the Stage 84 history through the 34th half-turn V(b,7). A is at d8, B is at h4, A moves next, and the reserves are (5,6). B has a policy that prevents A from reaching row 9 in the next 19 half-turns. The value of this position and of the standard opening remains open.
+
+At horizon 15, the defender picks one concrete reply for 96 of the 101 legal A actions. For c8, d7, H(a,6), H(a,7), and H(a,8), B responds with H(b,8) after c8 and V(c,7) after each of the other moves. The policy then covers every following A action with a legal B reply. Each resulting leaf prevents goal arrival in the remaining time, even when either pawn can stay and a jump can take any open nonbacktracking two-edge route through the opponent. Further walls can only delete edges. The relaxed game already permits all diagonals any later wall can enable.
+
+An independent checker replayed the prefix and both bounded policies using direct enumeration of relaxed pawn pairs. At the 13-half-turn horizon it checked 373 defender replies and 370 leaf positions. At horizon 15 it checked 566 defender replies and 561 leaves. It also rejected a certificate with a missing reply.
+
+At horizon 17, B answers each first move with a legal wall. The two-reply policy handles 98 of the first moves completely and leaves 206 second A moves across H(a,6), H(a,7), and H(a,8). The remaining continuations let B choose additional legal wall or pawn replies. A wall turn can be grouped whenever a relaxed trace starting from the same pawn pair with B to move already precludes A reaching the goal. This test covers every route-legal wall because their actions project to the same stay and their edge deletions give a subgraph of the relaxed board.
+
+The composed replay covers all 101 first moves, 9,287 defender replies, 9,186 relaxed leaves, and all 206 remaining continuations. In the latter, the checker replayed 1,484 transitions across 1,690 ranked positions and checked the test grouping 16,263 A wall actions. The bit-set and coordinate implementations of the relaxed pawn graph agreed on 900 legal fixture queries. [Composed replay](frontier-vb7-tempo-17-complete-verification.json) · [Continuation certificate](frontier-vb7-continuation-defense.json) · [Bit-set comparison](frontier-relaxed-pawn-bitset-test.json)
+
+At horizon 19, each legal A start has a separately replayed defense. The verifier reconstructs all subsequent A actions at every expanded state. For a grouped wall turn it runs the relaxed pawn reachability test from the unchanged layout; any wall A can legally add gives a subgraph of that layout. The replay covers 112,889 ranked states, 135,794 explicit transitions, and 471,176 grouped attacker wall actions. [Replay report](frontier-vb7-root-19-complete-verification.json) · [Independent verifier](frontier-vb7-verify-frontier-defense.py)
+
+[Case, legal defenses, and horizon claims](frontier-vb7-tempo-audit.json) · [Search script](frontier-vb7-tempo-audit.py) · [Independent checker](frontier-vb7-tempo-verify.py) · [Replay report](frontier-vb7-tempo-verification.json)

@@ -1,0 +1,58 @@
+{
+  "firstWallRange": [
+    1,
+    24
+  ],
+  "timed": true,
+  "countOnly": false,
+  "compatible": 172601,
+  "horizontalOnly": 0,
+  "insufficientTouchedGaps": 17131,
+  "stripRejected": 125745,
+  "timedRejected": 16033,
+  "replayed": 13692,
+  "visits": 6720202,
+  "witness": {
+    "attackerFirst": true,
+    "labels": [
+      "Va1",
+      "Va3",
+      "Va5",
+      "Va7"
+    ],
+    "reply": [
+      "d1",
+      "Hd8",
+      "c1",
+      "d9",
+      "b1",
+      "e9",
+      "a1",
+      "d9",
+      "Va1",
+      "e9",
+      "a2",
+      "d9",
+      "Va3",
+      "e9",
+      "a3",
+      "d9",
+      "a4",
+      "e9",
+      "Va5",
+      "d9",
+      "a5",
+      "e9",
+      "a6",
+      "d9",
+      "Va7",
+      "e9",
+      "a7",
+      "d9",
+      "a8",
+      "e9",
+      "A-wins"
+    ]
+  },
+  "elapsedSeconds": 13.13
+}

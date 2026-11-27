@@ -1,0 +1,2330 @@
+{
+  "parent_history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8"
+  ],
+  "reference_states": 95,
+  "entries": {
+    "Hb8/c8": {
+      "total_replies": 103,
+      "verified_wins": 101,
+      "unresolved": [
+        "Va7",
+        "Va8"
+      ],
+      "max_half_turns_after_reply": 93,
+      "methods": {
+        "wall and ordinary route": 99,
+        "ordinary route": 1,
+        "Vb7 certificate": 1
+      },
+      "proofs": {
+        "g4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "i4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "h3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "h5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Ha1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Ha5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Ha6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Ha7": {
+          "mode": "ordinary route",
+          "wall": null,
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 5
+        },
+        "Hb1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hb3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hb4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hb5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hb6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hb7": {
+          "mode": "wall and ordinary route",
+          "wall": "Vc7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hc1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hc3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hc4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hc5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hc6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hc7": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hd1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hd3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hd4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hd5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hd6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hd7": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "He1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "He3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "He4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "He5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "He6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "He7": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hf1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hf3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hf4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hf5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hf6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hf7": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hg1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hg3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hg4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hg5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hg6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hg7": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hh1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hh3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hh4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hh5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hh6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Hh7": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Va1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Va5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Va6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vb1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vb3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vb4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vb5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vb6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vb7": {
+          "mode": "Vb7 certificate",
+          "reference": [
+            "e2",
+            "e8",
+            "e3",
+            "e7",
+            "e4",
+            "e6",
+            "e5",
+            "e4",
+            "e6",
+            "e3",
+            "Hd2",
+            "d3",
+            "e7",
+            "Hd8",
+            "f7",
+            "Hf8",
+            "g7",
+            "Hh8",
+            "Hb2",
+            "d4",
+            "Hf2",
+            "d3",
+            "Va3",
+            "e3",
+            "Hh2",
+            "f3",
+            "g8",
+            "g3",
+            "f8",
+            "h3",
+            "e8",
+            "h4",
+            "d8",
+            "Vb7",
+            "c8",
+            "Hb8"
+          ],
+          "half_turns": 93
+        },
+        "Vc1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vc2": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vc3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vc4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vc5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vc6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vc7": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vc8": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vd1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vd3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vd4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vd5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vd6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vd7": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Ve1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Ve2": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Ve3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Ve4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Ve5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Ve6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Ve7": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Ve8": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vf1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vf3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vf4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vf5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vf6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vf7": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vg1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vg2": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vg3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vg4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vg5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vg6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vg7": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vg8": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vh1": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vh3": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vh4": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vh5": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vh6": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        },
+        "Vh7": {
+          "mode": "wall and ordinary route",
+          "wall": "Ha7",
+          "route": [
+            "c8",
+            "b8",
+            "a8",
+            "a9"
+          ],
+          "half_turns": 7
+        }
+      }
+    },
+    "Va7/c8": {
+      "total_replies": 102,
+      "verified_wins": 101,
+      "unresolved": [
+        "Hb8"
+      ],
+      "max_half_turns_after_reply": 1,
+      "methods": {
+        "immediate goal": 101
+      },
+      "proofs": {
+        "g4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "i4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "h3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "h5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ha1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ha5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ha6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ha8": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hb1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hb3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hb4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hb5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hb6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hb7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hc1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hc3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hc4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hc5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hc6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hc7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hd1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hd3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hd4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hd5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hd6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hd7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "He1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "He3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "He4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "He5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "He6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "He7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hf1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hf3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hf4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hf5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hf6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hf7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hg1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hg3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hg4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hg5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hg6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hg7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hh1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hh3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hh4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hh5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hh6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hh7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Va1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Va5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb8": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc2": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc8": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vd1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vd3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vd4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vd5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vd6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vd7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve2": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve8": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vf1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vf3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vf4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vf5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vf6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vf7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg2": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg8": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vh1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vh3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vh4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vh5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vh6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vh7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        }
+      }
+    },
+    "Va8/c8": {
+      "total_replies": 103,
+      "verified_wins": 102,
+      "unresolved": [
+        "Hb8"
+      ],
+      "max_half_turns_after_reply": 1,
+      "methods": {
+        "immediate goal": 102
+      },
+      "proofs": {
+        "g4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "i4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "h3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "h5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ha1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ha5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ha6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ha7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hb1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hb3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hb4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hb5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hb6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hb7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hc1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hc3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hc4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hc5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hc6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hc7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hd1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hd3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hd4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hd5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hd6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hd7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "He1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "He3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "He4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "He5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "He6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "He7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hf1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hf3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hf4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hf5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hf6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hf7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hg1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hg3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hg4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hg5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hg6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hg7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hh1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hh3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hh4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hh5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hh6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Hh7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Va1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Va5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Va6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vb8": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc2": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vc8": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vd1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vd3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vd4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vd5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vd6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vd7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve2": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Ve8": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vf1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vf3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vf4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vf5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vf6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vf7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg2": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vg8": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vh1": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vh3": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vh4": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vh5": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vh6": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        },
+        "Vh7": {
+          "mode": "immediate goal",
+          "half_turns": 1
+        }
+      }
+    },
+    "Vc7/d7": {
+      "total_replies": 102,
+      "verified_wins": 0,
+      "unresolved": [
+        "Ha1",
+        "Ha5",
+        "Ha6",
+        "Ha7",
+        "Ha8",
+        "Hb1",
+        "Hb3",
+        "Hb4",
+        "Hb5",
+        "Hb6",
+        "Hb7",
+        "Hb8",
+        "Hc1",
+        "Hc3",
+        "Hc4",
+        "Hc5",
+        "Hc6",
+        "Hd1",
+        "Hd3",
+        "Hd4",
+        "Hd5",
+        "Hd6",
+        "Hd7",
+        "He1",
+        "He3",
+        "He4",
+        "He5",
+        "He6",
+        "He7",
+        "Hf1",
+        "Hf3",
+        "Hf4",
+        "Hf5",
+        "Hf6",
+        "Hf7",
+        "Hg1",
+        "Hg3",
+        "Hg4",
+        "Hg5",
+        "Hg6",
+        "Hg7",
+        "Hh1",
+        "Hh3",
+        "Hh4",
+        "Hh5",
+        "Hh6",
+        "Hh7",
+        "Va1",
+        "Va5",
+        "Va6",
+        "Va7",
+        "Va8",
+        "Vb1",
+        "Vb3",
+        "Vb4",
+        "Vb5",
+        "Vb6",
+        "Vb7",
+        "Vb8",
+        "Vc1",
+        "Vc2",
+        "Vc3",
+        "Vc4",
+        "Vc5",
+        "Vd1",
+        "Vd3",
+        "Vd4",
+        "Vd5",
+        "Vd6",
+        "Vd7",
+        "Ve1",
+        "Ve2",
+        "Ve3",
+        "Ve4",
+        "Ve5",
+        "Ve6",
+        "Ve7",
+        "Ve8",
+        "Vf1",
+        "Vf3",
+        "Vf4",
+        "Vf5",
+        "Vf6",
+        "Vf7",
+        "Vg1",
+        "Vg2",
+        "Vg3",
+        "Vg4",
+        "Vg5",
+        "Vg6",
+        "Vg7",
+        "Vg8",
+        "Vh1",
+        "Vh3",
+        "Vh4",
+        "Vh5",
+        "Vh6",
+        "Vh7",
+        "g4",
+        "h3",
+        "h5",
+        "i4"
+      ],
+      "max_half_turns_after_reply": null,
+      "methods": {},
+      "proofs": {}
+    },
+    "Vc7/e8": {
+      "total_replies": 102,
+      "verified_wins": 0,
+      "unresolved": [
+        "Ha1",
+        "Ha5",
+        "Ha6",
+        "Ha7",
+        "Ha8",
+        "Hb1",
+        "Hb3",
+        "Hb4",
+        "Hb5",
+        "Hb6",
+        "Hb7",
+        "Hb8",
+        "Hc1",
+        "Hc3",
+        "Hc4",
+        "Hc5",
+        "Hc6",
+        "Hd1",
+        "Hd3",
+        "Hd4",
+        "Hd5",
+        "Hd6",
+        "Hd7",
+        "He1",
+        "He3",
+        "He4",
+        "He5",
+        "He6",
+        "He7",
+        "Hf1",
+        "Hf3",
+        "Hf4",
+        "Hf5",
+        "Hf6",
+        "Hf7",
+        "Hg1",
+        "Hg3",
+        "Hg4",
+        "Hg5",
+        "Hg6",
+        "Hg7",
+        "Hh1",
+        "Hh3",
+        "Hh4",
+        "Hh5",
+        "Hh6",
+        "Hh7",
+        "Va1",
+        "Va5",
+        "Va6",
+        "Va7",
+        "Va8",
+        "Vb1",
+        "Vb3",
+        "Vb4",
+        "Vb5",
+        "Vb6",
+        "Vb7",
+        "Vb8",
+        "Vc1",
+        "Vc2",
+        "Vc3",
+        "Vc4",
+        "Vc5",
+        "Vd1",
+        "Vd3",
+        "Vd4",
+        "Vd5",
+        "Vd6",
+        "Vd7",
+        "Ve1",
+        "Ve2",
+        "Ve3",
+        "Ve4",
+        "Ve5",
+        "Ve6",
+        "Ve7",
+        "Ve8",
+        "Vf1",
+        "Vf3",
+        "Vf4",
+        "Vf5",
+        "Vf6",
+        "Vf7",
+        "Vg1",
+        "Vg2",
+        "Vg3",
+        "Vg4",
+        "Vg5",
+        "Vg6",
+        "Vg7",
+        "Vg8",
+        "Vh1",
+        "Vh3",
+        "Vh4",
+        "Vh5",
+        "Vh6",
+        "Vh7",
+        "g4",
+        "h3",
+        "h5",
+        "i4"
+      ],
+      "max_half_turns_after_reply": null,
+      "methods": {},
+      "proofs": {}
+    }
+  },
+  "western_residual": [
+    {
+      "histories_after_d8": [
+        [
+          "Hb8",
+          "c8",
+          "Va7"
+        ],
+        [
+          "Va7",
+          "c8",
+          "Hb8"
+        ]
+      ],
+      "position": [
+        "c8",
+        "h4",
+        "A"
+      ],
+      "reserves": [
+        5,
+        5
+      ],
+      "walls": [
+        "Hb2",
+        "Hd2",
+        "Hf2",
+        "Hh2",
+        "Va3",
+        "Va7",
+        "Hb8",
+        "Hd8",
+        "Hf8",
+        "Hh8"
+      ]
+    },
+    {
+      "histories_after_d8": [
+        [
+          "Hb8",
+          "c8",
+          "Va8"
+        ],
+        [
+          "Va8",
+          "c8",
+          "Hb8"
+        ]
+      ],
+      "position": [
+        "c8",
+        "h4",
+        "A"
+      ],
+      "reserves": [
+        5,
+        5
+      ],
+      "walls": [
+        "Hb2",
+        "Hd2",
+        "Hf2",
+        "Hh2",
+        "Va3",
+        "Va8",
+        "Hb8",
+        "Hd8",
+        "Hf8",
+        "Hh8"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Vc7-d7-Hd6-Va5-g4-at-wall-cut",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 3,
+    "rows": 91,
+    "checked_edges": 179,
+    "checked_wall_edges": 85
+  },
+  {
+    "name": "Vc8-d7-Vc6-Va5-g4-at-wall-cut",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 3,
+    "rows": 93,
+    "checked_edges": 183,
+    "checked_wall_edges": 87
+  }
+]

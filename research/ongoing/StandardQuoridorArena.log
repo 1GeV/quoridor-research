@@ -1,0 +1,4 @@
+'Quoridor.Standard.standardPositionOutcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.Standard.move_preserves_wall_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.Standard.standardOpeningOutcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

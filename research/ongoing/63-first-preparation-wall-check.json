@@ -1,0 +1,9 @@
+{
+  "preparation_checkpoints": 8,
+  "legal_lower_wall_replies": 583,
+  "augmentation_breaks": 39,
+  "sprint_nodes_checked": 5942,
+  "repairs_using_new_candidates": 6,
+  "max_A_preparation_turns": 4,
+  "max_finishing_half_turn": 39
+}

@@ -1,0 +1,177 @@
+{
+  "stage_27": {
+    "half_turns_before_B_decision": 29,
+    "reserves_at_B_decision": [
+      0,
+      1
+    ],
+    "A_last_wall": [
+      "H",
+      8,
+      4
+    ],
+    "B_if_pivot": {
+      "pockets": [
+        "e3",
+        "e4",
+        "e6",
+        "e7"
+      ],
+      "route": [
+        "e5",
+        "d5",
+        "d4",
+        "d3",
+        "d2",
+        "d1"
+      ],
+      "mover_distance": 5,
+      "opponent_distance": 5,
+      "win_within_half_turns_from_pivot": 11,
+      "opponent_pawn_replies_by_turn": [
+        2,
+        3,
+        7,
+        17,
+        38
+      ]
+    },
+    "A_if_B_mirrors": {
+      "pockets": [
+        "e3",
+        "e4",
+        "e6",
+        "e7"
+      ],
+      "route": [
+        "e5",
+        "d5",
+        "d6",
+        "d7",
+        "d8",
+        "d9"
+      ],
+      "mover_distance": 5,
+      "opponent_distance": 5,
+      "win_within_half_turns_from_pivot": 11,
+      "opponent_pawn_replies_by_turn": [
+        2,
+        3,
+        7,
+        17,
+        38
+      ]
+    }
+  },
+  "modified_last_wall_pair": {
+    "half_turns_before_B_decision": 29,
+    "reserves_at_B_decision": [
+      0,
+      1
+    ],
+    "A_last_wall": [
+      "H",
+      3,
+      4
+    ],
+    "B_if_pivot": {
+      "pockets": [
+        "e3",
+        "e4",
+        "e6",
+        "e7"
+      ],
+      "route": [
+        "e5",
+        "f5",
+        "f4",
+        "f3",
+        "g3",
+        "g2",
+        "g1"
+      ],
+      "mover_distance": 6,
+      "opponent_distance": 5,
+      "win_within_half_turns_from_pivot": 13,
+      "opponent_pawn_replies_by_turn": [
+        2,
+        3,
+        7,
+        16,
+        33,
+        58
+      ]
+    },
+    "A_if_B_mirrors": {
+      "pockets": [
+        "e3",
+        "e4",
+        "e6",
+        "e7"
+      ],
+      "route": [
+        "e5",
+        "f5",
+        "f6",
+        "f7",
+        "g7",
+        "g8",
+        "g9"
+      ],
+      "mover_distance": 6,
+      "opponent_distance": 6,
+      "win_within_half_turns_from_pivot": 13,
+      "opponent_pawn_replies_by_turn": [
+        2,
+        3,
+        7,
+        15,
+        28,
+        46
+      ]
+    }
+  },
+  "early_switch": {
+    "half_turns_before_B_decision": 17,
+    "reserves_at_B_decision": [
+      6,
+      7
+    ],
+    "fixed_layout": {
+      "pockets": [
+        "e3",
+        "e4",
+        "e6",
+        "e7"
+      ],
+      "route": [
+        "e5",
+        "d5",
+        "d4",
+        "d3",
+        "d2",
+        "d1"
+      ],
+      "mover_distance": 5,
+      "opponent_distance": 5,
+      "win_within_half_turns_from_pivot": 11,
+      "opponent_pawn_replies_by_turn": [
+        2,
+        3,
+        7,
+        17,
+        38
+      ]
+    },
+    "legal_A_wall_immediately_after_B_pivot": [
+      "H",
+      3,
+      1
+    ],
+    "deleted_route_edge": [
+      "d2",
+      "d1"
+    ],
+    "mover_distance_after_A_wall": 6
+  }
+}

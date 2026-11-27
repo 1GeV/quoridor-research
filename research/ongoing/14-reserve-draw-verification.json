@@ -1,0 +1,28 @@
+{
+  "start": [
+    "f4",
+    "f2",
+    "A"
+  ],
+  "reserves": [
+    0,
+    1
+  ],
+  "old_walls": 19,
+  "pawn_moves_in_prefix": 19,
+  "A_safe": {
+    "covered_rows": 1411,
+    "checked_edges": 2566,
+    "policy_moves": 888,
+    "checked_wall_edges": 632,
+    "distinct_wall_exits": 64
+  },
+  "B_safe": {
+    "covered_rows": 1118,
+    "checked_edges": 1822,
+    "policy_moves": 684,
+    "checked_wall_edges": 19,
+    "distinct_wall_exits": 8
+  },
+  "certificate_sha256": "5640910ed45e027ba26853cd696a0ede2988afd9a3a540e4415ce4a3451d5464"
+}

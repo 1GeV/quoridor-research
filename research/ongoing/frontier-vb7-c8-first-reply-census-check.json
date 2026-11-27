@@ -1,0 +1,512 @@
+{
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vb7",
+    "c8",
+    "Hb8",
+    "Vc7"
+  ],
+  "first_replies": 92,
+  "fully_verified": 92,
+  "unresolved": [],
+  "preemptive_Vb5": {
+    "preparation": "Vc5",
+    "covered": 81,
+    "uncovered": []
+  },
+  "win_bound_from_after_Vb7": 95,
+  "certainty": {
+    "g4": {
+      "action": "c7",
+      "bound_after_B_reply": 91,
+      "source": "proof census and two-reply transpositions"
+    },
+    "i4": {
+      "action": "c7",
+      "bound_after_B_reply": 25,
+      "source": "proof census and two-reply transpositions"
+    },
+    "h3": {
+      "action": "c7",
+      "bound_after_B_reply": 25,
+      "source": "proof census and two-reply transpositions"
+    },
+    "h5": {
+      "action": "c7",
+      "bound_after_B_reply": 25,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Ha1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Ha5": {
+      "action": "c7",
+      "bound_after_B_reply": 15,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hb1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hb3": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hb4": {
+      "action": "c7",
+      "bound_after_B_reply": 21,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hb5": {
+      "action": "c7",
+      "bound_after_B_reply": 15,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hc1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hc3": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hd1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hd3": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hd4": {
+      "action": "c7",
+      "bound_after_B_reply": 74,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hd5": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hd6": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hd7": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "He1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "He3": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "He4": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "He5": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "He6": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "He7": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hf1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hf3": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hf4": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hf5": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hf6": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hf7": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hg1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hg3": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hg4": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hg5": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hg6": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hg7": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hh1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hh3": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hh4": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hh5": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hh6": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hh7": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Va1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Va5": {
+      "action": "c7",
+      "bound_after_B_reply": 23,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Va6": {
+      "action": "c7",
+      "bound_after_B_reply": 70,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Va7": {
+      "action": "c7",
+      "bound_after_B_reply": 23,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Va8": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vb1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vb3": {
+      "action": "c7",
+      "bound_after_B_reply": 21,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vb4": {
+      "action": "c7",
+      "bound_after_B_reply": 21,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vc1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vc2": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vc5": {
+      "action": "c7",
+      "bound_after_B_reply": 23,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vd1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vd3": {
+      "action": "c7",
+      "bound_after_B_reply": 25,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vd4": {
+      "action": "c7",
+      "bound_after_B_reply": 25,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vd5": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vd6": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vd7": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Ve1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Ve2": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Ve3": {
+      "action": "c7",
+      "bound_after_B_reply": 25,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Ve4": {
+      "action": "c7",
+      "bound_after_B_reply": 25,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Ve5": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Ve6": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Ve7": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Ve8": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vf1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vf3": {
+      "action": "c7",
+      "bound_after_B_reply": 25,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vf4": {
+      "action": "c7",
+      "bound_after_B_reply": 25,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vf5": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vf6": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vf7": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vg1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vg2": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vg3": {
+      "action": "c7",
+      "bound_after_B_reply": 25,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vg4": {
+      "action": "c7",
+      "bound_after_B_reply": 25,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vg5": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vg6": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vg7": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vg8": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vh1": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vh3": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vh4": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vh5": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vh6": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Vh7": {
+      "action": "c7",
+      "bound_after_B_reply": 85,
+      "source": "proof census and two-reply transpositions"
+    },
+    "Hc4": {
+      "action": "Hb5",
+      "bound_after_B_reply": 17,
+      "source": "frontier-vb7-c8-preemptive-Hc4-Hb5-check.json"
+    },
+    "Hc5": {
+      "action": "Vb4",
+      "bound_after_B_reply": 21,
+      "source": "frontier-vb7-c8-preemptive-Hc5-Vb4-check.json"
+    },
+    "Vc3": {
+      "action": "Ha5",
+      "bound_after_B_reply": 17,
+      "source": "frontier-vb7-c8-preemptive-Vc3-Ha5-check.json"
+    },
+    "Vc4": {
+      "action": "Ha5",
+      "bound_after_B_reply": 17,
+      "source": "frontier-vb7-c8-preemptive-Vc4-Ha5-check.json"
+    },
+    "Vb5": {
+      "action": "Vc5",
+      "bound_after_B_reply": 91,
+      "source": "c7 main and family replays"
+    }
+  }
+}

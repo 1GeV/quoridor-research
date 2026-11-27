@@ -1,0 +1,10 @@
+Six ordinary pawn moves in the legal prefix: True
+All four side-wall prefixes are geometrically compatible and preserve both paths: True
+Both wall pairs and the candidate pair are related by a half-turn: True
+All six walls fit geometrically: True
+Each candidate wall separately preserves paths for both pawns: True
+Both explicit paths and the rotated B path are open: True
+The pocket has exactly the two claimed boundary edges before the pair: True
+Both pawns are confined to exactly the pocket after the pair: True
+The first vertical wall of the reflection example is legal and its copy overlaps: True
+The specified 17-ply half-turn trace reaches the first terminal at f9: True

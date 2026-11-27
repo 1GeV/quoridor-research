@@ -1,0 +1,75 @@
+[
+  {
+    "witness": {
+      "dir": 1,
+      "pivots": [
+        2
+      ],
+      "guard": "Hd8",
+      "attackerFirst": true,
+      "labels": [
+        "Ve3",
+        "Vf4",
+        "Ve5",
+        "Vf6",
+        "Ve7",
+        "Vc8",
+        "Vf8"
+      ],
+      "history": [
+        "e2",
+        "Hd2",
+        "f2",
+        "Hd8",
+        "Ve3",
+        "d9",
+        "Vf4",
+        "e9",
+        "Ve5",
+        "d9",
+        "Vf6",
+        "e9",
+        "Ve7",
+        "d9",
+        "Vc8",
+        "e9",
+        "Vf8",
+        "d9",
+        "f3",
+        "e9",
+        "f4",
+        "d9",
+        "f5",
+        "e9",
+        "f6",
+        "d9",
+        "f7",
+        "e9",
+        "f8",
+        "d9",
+        "A-wins"
+      ]
+    },
+    "canonical_policy_replayed": true,
+    "distance_exit": {
+      "attacker_turn": 9,
+      "position": [
+        "f2",
+        "e9"
+      ],
+      "wall": "Hf2",
+      "distance": 9,
+      "remaining": 7
+    },
+    "earliest_distance_exit": {
+      "attacker_turn": 8,
+      "position": [
+        "f2",
+        "d9"
+      ],
+      "wall": "Hf2",
+      "distance": 9,
+      "remaining": 8
+    }
+  }
+]

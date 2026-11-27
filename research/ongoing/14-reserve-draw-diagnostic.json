@@ -1,0 +1,749 @@
+{
+  "zeroSolves": 3200,
+  "oneSolves": 52,
+  "limitReached": true,
+  "oneWallUp": [
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Vh2"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Hh1"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Hf8"
+      ],
+      "draws": 3,
+      "trace": [
+        [
+          "e1",
+          "e9",
+          "B"
+        ],
+        [
+          "e1",
+          "e8",
+          "A"
+        ],
+        [
+          "d1",
+          "e8",
+          "B"
+        ],
+        [
+          "d1",
+          "e7",
+          "A"
+        ],
+        [
+          "c1",
+          "e7",
+          "B"
+        ],
+        [
+          "c1",
+          "e6",
+          "A"
+        ],
+        [
+          "c2",
+          "e6",
+          "B"
+        ],
+        [
+          "c2",
+          "e5",
+          "A"
+        ],
+        [
+          "c3",
+          "e5",
+          "B"
+        ],
+        [
+          "c3",
+          "d5",
+          "A"
+        ],
+        [
+          "c4",
+          "d5",
+          "B"
+        ],
+        [
+          "c4",
+          "d4",
+          "A"
+        ],
+        [
+          "e4",
+          "d4",
+          "B"
+        ],
+        [
+          "e4",
+          "d3",
+          "A"
+        ],
+        [
+          "f4",
+          "d3",
+          "B"
+        ],
+        [
+          "f4",
+          "d2",
+          "A"
+        ],
+        [
+          "g4",
+          "d2",
+          "B"
+        ],
+        [
+          "g4",
+          "e2",
+          "A"
+        ],
+        [
+          "f4",
+          "e2",
+          "B"
+        ],
+        [
+          "f4",
+          "f2",
+          "A"
+        ]
+      ],
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Hc5"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Hf1"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Hd1"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Vh4"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Va2"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Va8"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Vf2"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Hb4"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Ve7"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Hh5"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Hc7"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Vf6"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "He4"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "Hh3",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Hh3"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Vc2",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Vc2"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "He2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "He2"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "Vb2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    },
+    {
+      "reserves": [
+        0,
+        1
+      ],
+      "removedWalls": [
+        "Vb2"
+      ],
+      "draws": 0,
+      "trace": null,
+      "layout": [
+        "He2",
+        "Vc2",
+        "Hh3",
+        "He4",
+        "Vf6",
+        "Hc7",
+        "Hh5",
+        "Ve7",
+        "Hb4",
+        "Vf2",
+        "Va8",
+        "Va2",
+        "Vh4",
+        "Hd1",
+        "Hf1",
+        "Hc5",
+        "Hf8",
+        "Hh1",
+        "Vh2"
+      ]
+    }
+  ],
+  "twoWallsUp": []
+}

@@ -1,0 +1,9 @@
+{
+  "environment": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+  "positions": 48,
+  "winningPolicies": 37,
+  "policyStatesReplayed": 6533,
+  "p50Ms": 1.0999999940395355,
+  "p95Ms": 4.699999988079071,
+  "maximumMs": 8.700000017881393
+}

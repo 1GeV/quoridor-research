@@ -1,0 +1,3 @@
+'Quoridor.ShuttleLowerBound.contact_move_ends_on_goal' depends on axioms: [propext, Quot.sound]
+'Quoridor.ShuttleLowerBound.route_from_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.ShuttleLowerBound.safe_switch' depends on axioms: [propext, Classical.choice, Quot.sound]

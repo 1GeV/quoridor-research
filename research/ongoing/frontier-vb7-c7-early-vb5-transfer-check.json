@@ -1,0 +1,64 @@
+{
+  "prefix": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vb7",
+    "c8",
+    "Hb8",
+    "Vc7",
+    "g4",
+    "c7",
+    "Vb5",
+    "Vc5"
+  ],
+  "stages": [
+    {
+      "destination": "c6",
+      "transitions": 81,
+      "unique_states": 81
+    },
+    {
+      "destination": "c5",
+      "transitions": 6443,
+      "unique_states": 3306
+    },
+    {
+      "destination": "c4",
+      "transitions": 251813,
+      "unique_states": 84176
+    }
+  ],
+  "shared_reference": 3306,
+  "new_arrivals": 80870
+}

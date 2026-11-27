@@ -1,0 +1,34 @@
+[
+  {
+    "gaps": [
+      1,
+      4
+    ],
+    "response_rows": 2679,
+    "all_A_actions": 2785,
+    "terminal_A_actions": 106,
+    "certificate_sha256": "369afa1135492dcfd73131a59a8c67220177a2a69e6848f74a3d0868a5d44dcf"
+  },
+  {
+    "gaps": [
+      1,
+      4,
+      7
+    ],
+    "response_rows": 58495,
+    "all_A_actions": 61075,
+    "terminal_A_actions": 2580,
+    "certificate_sha256": "47d44cf8e18d785292d7d226bb17d4b632710e5785cfba4d205553fd7367663f"
+  },
+  {
+    "gaps": [
+      1,
+      4,
+      8
+    ],
+    "response_rows": 58999,
+    "all_A_actions": 61594,
+    "terminal_A_actions": 2595,
+    "certificate_sha256": "f45800211c00b496552e23a3bd5fa535a70cee7bc4c8aa7bbf4ab4ad925a693c"
+  }
+]

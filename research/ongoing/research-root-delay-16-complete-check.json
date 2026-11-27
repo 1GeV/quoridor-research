@@ -1,0 +1,157 @@
+{
+  "complete": true,
+  "horizon": 16,
+  "coverage": {
+    "small": [
+      {
+        "stock": 0,
+        "layouts": 1,
+        "calls": 2
+      },
+      {
+        "stock": 1,
+        "layouts": 128,
+        "calls": 256
+      },
+      {
+        "stock": 2,
+        "layouts": 7952,
+        "calls": 15904
+      },
+      {
+        "stock": 3,
+        "layouts": 319520,
+        "calls": 639040
+      }
+    ],
+    "four": {
+      "compatible": 9336404,
+      "interiorReplayed": 166470,
+      "exactEdgeRepairs": {
+        "range": [
+          0,
+          125
+        ],
+        "original": false,
+        "instantAll": false,
+        "strict": true,
+        "depthLimit": 3,
+        "layouts": 30,
+        "sideLayouts": 30,
+        "rowSurvivors": 30,
+        "orders": 60,
+        "canonicalWins": 58,
+        "states": 63665,
+        "patchExits": 7691,
+        "witness": null
+      }
+    },
+    "five": {
+      "low": [
+        {
+          "verticals": 1,
+          "layouts": 10,
+          "calls": 20
+        },
+        {
+          "verticals": 2,
+          "layouts": 24272,
+          "calls": 48544
+        },
+        {
+          "verticals": 3,
+          "layouts": 179550,
+          "calls": 359100
+        }
+      ],
+      "oneLateral": [
+        {
+          "steps": 1,
+          "verticals": 4,
+          "traceGuards": 16,
+          "nodes": 22082,
+          "traceLayouts": 16464,
+          "globallyStopped": 16464,
+          "survivors": 0,
+          "calls": 0,
+          "visits": 0,
+          "wins": 0,
+          "witness": null
+        },
+        {
+          "steps": 1,
+          "verticals": 5,
+          "traceGuards": 16,
+          "nodes": 26045,
+          "traceLayouts": 17400,
+          "globallyStopped": 17400,
+          "survivors": 0,
+          "calls": 0,
+          "visits": 0,
+          "wins": 0,
+          "witness": null
+        }
+      ],
+      "sameRank": [
+        {
+          "steps": 3,
+          "verticals": 4,
+          "traceGuards": 80,
+          "nodes": 179902,
+          "traceLayouts": 6200454,
+          "globallyStopped": 6194780,
+          "survivors": 5674,
+          "calls": 11348,
+          "visits": 1679597,
+          "wins": 0,
+          "witness": null
+        },
+        {
+          "steps": 3,
+          "verticals": 5,
+          "traceGuards": 80,
+          "nodes": 144258,
+          "traceLayouts": 2048440,
+          "globallyStopped": 2044070,
+          "survivors": 4370,
+          "calls": 8740,
+          "visits": 1297098,
+          "wins": 0,
+          "witness": null
+        }
+      ],
+      "multirank": [
+        {
+          "verticals": 4,
+          "paths": [
+            "parallel-root16-five-v4-multirank-0-896.json"
+          ],
+          "checkedTraces": 896,
+          "counterexamples": [],
+          "exactCalls": 523,
+          "auditCalls": 0,
+          "repairCalls": 0
+        },
+        {
+          "verticals": 5,
+          "paths": [
+            "parallel-root16-five-v5-multirank-0-32.json",
+            "parallel-root16-five-v5-multirank-32-896.json"
+          ],
+          "checkedTraces": 896,
+          "counterexamples": [],
+          "exactCalls": 1304,
+          "auditCalls": 73828,
+          "repairCalls": 0
+        }
+      ]
+    },
+    "sixCalls": 2122398,
+    "sevenCalls": 2255030
+  },
+  "bothMoveOrders": true,
+  "forcedWinEarliestHalfTurn": {
+    "A": 33,
+    "B": 34
+  }
+}

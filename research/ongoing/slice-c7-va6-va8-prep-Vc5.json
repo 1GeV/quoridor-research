@@ -1,0 +1,88 @@
+{
+  "name": "slice-c7-va6-va8-prep-Vc5-seed",
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vb7",
+    "c8",
+    "Hb8",
+    "Vc7",
+    "Va6",
+    "c7",
+    "Va8",
+    "Vc5"
+  ],
+  "root": [
+    "c7",
+    "h4",
+    "B"
+  ],
+  "actualStocks": [
+    3,
+    3
+  ],
+  "analyzedStocks": [
+    0,
+    3
+  ],
+  "outcome": "A",
+  "counts": {
+    "A": 2068,
+    "A not winning": 7022
+  },
+  "elapsedMs": 32256,
+  "evaluator": "implicit reverse transitions, A attractor",
+  "levelStats": [
+    {
+      "added": 3,
+      "layouts": 90470,
+      "elapsedMs": 30529
+    },
+    {
+      "added": 2,
+      "layouts": 3468,
+      "elapsedMs": 1683
+    },
+    {
+      "added": 1,
+      "layouts": 85,
+      "elapsedMs": 39
+    },
+    {
+      "added": 0,
+      "layouts": 1,
+      "elapsedMs": 1
+    }
+  ]
+}

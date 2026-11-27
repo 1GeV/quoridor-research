@@ -1,0 +1,7764 @@
+{
+  "case": {
+    "name": "Vb7",
+    "initial": [
+      10,
+      10
+    ],
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vb7"
+    ],
+    "position": [
+      "d8",
+      "h4",
+      "A"
+    ],
+    "reserves": [
+      5,
+      6
+    ]
+  },
+  "startCount": 101,
+  "survivingStarts": {
+    "3": [],
+    "5": [],
+    "7": [],
+    "9": [],
+    "11": [],
+    "13": [
+      "Ha6",
+      "Ha7",
+      "Ha8"
+    ],
+    "15": [
+      "c8",
+      "d7",
+      "Ha6",
+      "Ha7",
+      "Ha8"
+    ]
+  },
+  "results": [
+    {
+      "start": "c8",
+      "deniedThrough": 13,
+      "witnesses": {
+        "3": {
+          "reply": "Hb8",
+          "distance": 7,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 7,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 7,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 7,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 7,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 102
+    },
+    {
+      "start": "e8",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 3,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "g4",
+          "distance": 3,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 9,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 9,
+          "maxEdges": 5
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 9,
+          "maxEdges": 7
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 102
+    },
+    {
+      "start": "d7",
+      "deniedThrough": 13,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 3,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "g4",
+          "distance": 3,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 7,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 7,
+          "maxEdges": 5
+        },
+        "11": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 102
+    },
+    {
+      "start": "Ha1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Ha5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Ha6",
+      "deniedThrough": 11,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Vc7",
+          "distance": 6,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Vc7",
+          "distance": 6,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Vc7",
+          "distance": 6,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Vc7",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 97
+    },
+    {
+      "start": "Ha7",
+      "deniedThrough": 11,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Vc7",
+          "distance": 6,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Vc7",
+          "distance": 6,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Vc7",
+          "distance": 6,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Vc7",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Ha8",
+      "deniedThrough": 11,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Vc7",
+          "distance": 6,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Vc7",
+          "distance": 6,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Vc7",
+          "distance": 6,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Vc7",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Hb1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hb3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Hb4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Hb5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hb6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Vc7",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Vc7",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Hb8",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 8,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "g4",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "g4",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "g4",
+          "distance": 8,
+          "maxEdges": 5
+        },
+        "11": {
+          "reply": "g4",
+          "distance": 8,
+          "maxEdges": 7
+        },
+        "13": {
+          "reply": "Hc6",
+          "distance": 10,
+          "maxEdges": 8
+        },
+        "15": {
+          "reply": "Vb5",
+          "distance": 12,
+          "maxEdges": 10
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hc1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hc3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hc4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hc5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hc6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 10,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 10,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 10,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 10,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "distance": 10,
+          "maxEdges": 8
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hc7",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 10,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 10,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 10,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 10,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "distance": 10,
+          "maxEdges": 8
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Hd1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hd3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hd4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hd5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hd6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Vc7",
+          "distance": 10,
+          "maxEdges": 8
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hd7",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Vc7",
+          "distance": 10,
+          "maxEdges": 8
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "He1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "He3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "He4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "He5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "He6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "He7",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hf1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hf3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hf4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hf5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hf6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hf7",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hg1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hg3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 97
+    },
+    {
+      "start": "Hg4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 97
+    },
+    {
+      "start": "Hg5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hg6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hg7",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hh1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Hh3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Hh4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 97
+    },
+    {
+      "start": "Hh5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Hh6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Hh7",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Va1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 100
+    },
+    {
+      "start": "Va5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Va6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Va7",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Va8",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Vb1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Vb3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Vb4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vb5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 12,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 12,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 12,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 12,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "distance": 12,
+          "maxEdges": 8
+        },
+        "15": {
+          "reply": "Hb8",
+          "distance": 12,
+          "maxEdges": 10
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Vc1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Vc2",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Vc3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vc4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vc5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Vc7",
+          "distance": 10,
+          "maxEdges": 8
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vc6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Vc8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vc7",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 6,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "g4",
+          "distance": 6,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "g4",
+          "distance": 6,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "g4",
+          "distance": 6,
+          "maxEdges": 5
+        },
+        "11": {
+          "reply": "Hb6",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hc6",
+          "distance": 9,
+          "maxEdges": 8
+        },
+        "15": {
+          "reply": "Hc6",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vc8",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 4,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "g4",
+          "distance": 4,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "g4",
+          "distance": 4,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hc7",
+          "distance": 9,
+          "maxEdges": 8
+        },
+        "15": {
+          "reply": "Hc7",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 100
+    },
+    {
+      "start": "Vd1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 100
+    },
+    {
+      "start": "Vd3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Vd4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vd5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vd6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vd7",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Ve1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Ve2",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Ve3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Ve4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Ve5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Ve6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Ve7",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Ve8",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 100
+    },
+    {
+      "start": "Vf1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 100
+    },
+    {
+      "start": "Vf3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Vf4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vf5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vf6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vf7",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Vg1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Vg2",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    },
+    {
+      "start": "Vg3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "i4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 96
+    },
+    {
+      "start": "Vg4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "i4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 97
+    },
+    {
+      "start": "Vg5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vg6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vg7",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vg8",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 100
+    },
+    {
+      "start": "Vh1",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 100
+    },
+    {
+      "start": "Vh3",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vh4",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 97
+    },
+    {
+      "start": "Vh5",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vh6",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 98
+    },
+    {
+      "start": "Vh7",
+      "deniedThrough": 15,
+      "witnesses": {
+        "3": {
+          "reply": "g4",
+          "distance": 2,
+          "maxEdges": 1
+        },
+        "5": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 2
+        },
+        "7": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 3
+        },
+        "9": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 4
+        },
+        "11": {
+          "reply": "Hb8",
+          "distance": 8,
+          "maxEdges": 6
+        },
+        "13": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        },
+        "15": {
+          "reply": "Hb8",
+          "relaxedTraceExhausted": true
+        }
+      },
+      "defenderRepliesExamined": 99
+    }
+  ],
+  "expandedHorizons": {
+    "13": [
+      {
+        "start": "Ha6",
+        "defenderFirst": "Vc7",
+        "defenderPolicy": {
+          "e8": {
+            "reply": "i4",
+            "distance": 7,
+            "maxEdges": 6
+          },
+          "d7": {
+            "reply": "Hd6",
+            "distance": 9,
+            "maxEdges": 7
+          },
+          "Ha1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ha5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ha7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ha8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hb1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hb3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hb4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hb5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hc1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hc3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hc4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hc5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd6": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 7
+          },
+          "Hd7": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 7
+          },
+          "He1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He6": {
+            "reply": "Hd7",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf6": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 6
+          },
+          "Hf7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Va1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Va7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Va8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vb1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vb3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vb4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vb5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc5": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 7
+          },
+          "Vd1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vd3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vd4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vd5": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 6
+          },
+          "Vd6": {
+            "reply": "Hd7",
+            "distance": 12,
+            "maxEdges": 6
+          },
+          "Vd7": {
+            "reply": "Vc5",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve5": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 6
+          },
+          "Ve6": {
+            "reply": "Hd6",
+            "distance": 12,
+            "maxEdges": 6
+          },
+          "Ve7": {
+            "reply": "Vc5",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          }
+        },
+        "uncoveredAttackerContinuations": [],
+        "relaxedReachabilityCalls": 0
+      },
+      {
+        "start": "Ha7",
+        "defenderFirst": "Vc7",
+        "defenderPolicy": {
+          "e8": {
+            "reply": "i4",
+            "distance": 7,
+            "maxEdges": 6
+          },
+          "d7": {
+            "reply": "Hd6",
+            "distance": 9,
+            "maxEdges": 7
+          },
+          "Ha1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ha5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ha6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ha8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hb1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hb3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hb4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hb5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hc1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hc3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hc4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hc5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd6": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 7
+          },
+          "Hd7": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 7
+          },
+          "He1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He6": {
+            "reply": "Hd7",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf6": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 6
+          },
+          "Hf7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Va1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Va5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Va6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Va8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vb1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vb3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vb4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vb5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc5": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 7
+          },
+          "Vd1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vd3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vd4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vd5": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 6
+          },
+          "Vd6": {
+            "reply": "Hd7",
+            "distance": 12,
+            "maxEdges": 6
+          },
+          "Vd7": {
+            "reply": "Vc5",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve5": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 6
+          },
+          "Ve6": {
+            "reply": "Hd6",
+            "distance": 12,
+            "maxEdges": 6
+          },
+          "Ve7": {
+            "reply": "Vc5",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          }
+        },
+        "uncoveredAttackerContinuations": [],
+        "relaxedReachabilityCalls": 0
+      },
+      {
+        "start": "Ha8",
+        "defenderFirst": "Vc7",
+        "defenderPolicy": {
+          "e8": {
+            "reply": "i4",
+            "distance": 7,
+            "maxEdges": 6
+          },
+          "d7": {
+            "reply": "Hd6",
+            "distance": 9,
+            "maxEdges": 7
+          },
+          "Ha1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ha5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ha6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ha7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hb1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hb3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hb4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hb5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hc1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hc3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hc4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hc5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hd6": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 7
+          },
+          "Hd7": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 7
+          },
+          "He1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He6": {
+            "reply": "Hd7",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "He7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hf6": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 6
+          },
+          "Hf7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hg7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Hh7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Va1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Va5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Va6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Va7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vb1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vb3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vb4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vb5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vc5": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 7
+          },
+          "Vd1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vd3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vd4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vd5": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 6
+          },
+          "Vd6": {
+            "reply": "Hd7",
+            "distance": 12,
+            "maxEdges": 6
+          },
+          "Vd7": {
+            "reply": "Vc5",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve5": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 6
+          },
+          "Ve6": {
+            "reply": "Hd6",
+            "distance": 12,
+            "maxEdges": 6
+          },
+          "Ve7": {
+            "reply": "Vc5",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Ve8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vf7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vg8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          },
+          "Vh7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 6
+          }
+        },
+        "uncoveredAttackerContinuations": [],
+        "relaxedReachabilityCalls": 0
+      }
+    ],
+    "15": [
+      {
+        "start": "c8",
+        "defenderFirst": "Hb8",
+        "defenderPolicy": {
+          "d8": {
+            "reply": "Hc6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "c7": {
+            "reply": "Hc6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ha1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Ha5": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hb1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hb3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hb4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hb5": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hb6": {
+            "reply": "g4",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hc1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hc3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hc4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hc5": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hc6": {
+            "reply": "g4",
+            "distance": 11,
+            "maxEdges": 8
+          },
+          "Hc7": {
+            "reply": "g4",
+            "distance": 11,
+            "maxEdges": 8
+          },
+          "Hd1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hd3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hd4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hd5": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hd6": {
+            "reply": "Hb6",
+            "distance": 13,
+            "maxEdges": 8
+          },
+          "Hd7": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "He1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "He3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "He4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "He5": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "He6": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "He7": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hf1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hf3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hf4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hf5": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hf6": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hf7": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hg1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hg3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hg4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hg5": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hg6": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hg7": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hh1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hh3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hh4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hh5": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hh6": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hh7": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Va1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Va5": {
+            "reply": "Hc6",
+            "distance": 11,
+            "maxEdges": 8
+          },
+          "Va6": {
+            "reply": "Hb6",
+            "distance": 11,
+            "maxEdges": 8
+          },
+          "Va7": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Va8": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vb1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vb3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vb4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vb5": {
+            "reply": "g4",
+            "distance": 11,
+            "maxEdges": 8
+          },
+          "Vc1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vc2": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vc3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vc4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vc5": {
+            "reply": "Hb6",
+            "distance": 13,
+            "maxEdges": 8
+          },
+          "Vc6": {
+            "reply": "Hb6",
+            "distance": 11,
+            "maxEdges": 8
+          },
+          "Vc7": {
+            "reply": "Vb5",
+            "distance": 11,
+            "maxEdges": 8
+          },
+          "Vc8": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vd1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vd3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vd4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vd5": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vd6": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vd7": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Ve1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Ve2": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Ve3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Ve4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Ve5": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Ve6": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Ve7": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Ve8": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vf1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vf3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vf4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vf5": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vf6": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vf7": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vg1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vg2": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vg3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vg4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vg5": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vg6": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vg7": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vg8": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vh1": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vh3": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vh4": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vh5": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vh6": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vh7": {
+            "reply": "Hb6",
+            "distance": 9,
+            "maxEdges": 8
+          }
+        },
+        "uncoveredAttackerContinuations": [],
+        "relaxedReachabilityCalls": 0
+      },
+      {
+        "start": "d7",
+        "defenderFirst": "Vc7",
+        "defenderPolicy": {
+          "e7": {
+            "reply": "Vc5",
+            "distance": 10,
+            "maxEdges": 9
+          },
+          "d6": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "d8": {
+            "reply": "Hc6",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Ha1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Ha5": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Ha6": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Ha7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Ha8": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hb1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hb3": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hb4": {
+            "reply": "Hd6",
+            "relaxedTraceExhausted": true
+          },
+          "Hb5": {
+            "reply": "Vc5",
+            "distance": 11,
+            "maxEdges": 9
+          },
+          "Hb6": {
+            "reply": "Hd6",
+            "distance": 11,
+            "maxEdges": 9
+          },
+          "Hb8": {
+            "reply": "Hd6",
+            "distance": 11,
+            "maxEdges": 9
+          },
+          "Hc1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hc3": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hc4": {
+            "reply": "Vc5",
+            "distance": 12,
+            "maxEdges": 9
+          },
+          "Hc5": {
+            "reply": "Hd6",
+            "relaxedTraceExhausted": true
+          },
+          "Hc6": {
+            "reply": "He6",
+            "distance": 12,
+            "maxEdges": 9
+          },
+          "Hd1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hd3": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hd4": {
+            "reply": "Vc5",
+            "distance": 13,
+            "maxEdges": 9
+          },
+          "Hd5": {
+            "reply": "Vc5",
+            "distance": 13,
+            "maxEdges": 9
+          },
+          "Hd6": {
+            "reply": "i4",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Hd7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "He1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "He3": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "He4": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "He5": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "He6": {
+            "reply": "Hc6",
+            "distance": 12,
+            "maxEdges": 9
+          },
+          "He7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hf1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hf3": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hf4": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hf5": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hf6": {
+            "reply": "Hd6",
+            "distance": 13,
+            "maxEdges": 9
+          },
+          "Hf7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hg1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hg3": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hg4": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hg5": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hg6": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hg7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hh1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hh3": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hh4": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hh5": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hh6": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Hh7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Va1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Va5": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Va6": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Va7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Va8": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vb1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vb3": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vb4": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vb5": {
+            "reply": "Hb6",
+            "distance": 11,
+            "maxEdges": 9
+          },
+          "Vc1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vc2": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vc3": {
+            "reply": "Hd6",
+            "relaxedTraceExhausted": true
+          },
+          "Vc4": {
+            "reply": "Hd6",
+            "relaxedTraceExhausted": true
+          },
+          "Vc5": {
+            "reply": "i4",
+            "distance": 9,
+            "maxEdges": 8
+          },
+          "Vd1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vd3": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vd4": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vd5": {
+            "reply": "Hc6",
+            "distance": 12,
+            "maxEdges": 9
+          },
+          "Vd6": {
+            "reply": "Hc6",
+            "distance": 12,
+            "maxEdges": 9
+          },
+          "Vd7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Ve1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Ve2": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Ve3": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Ve4": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Ve5": {
+            "reply": "Hd6",
+            "distance": 13,
+            "maxEdges": 9
+          },
+          "Ve6": {
+            "reply": "Hd6",
+            "distance": 13,
+            "maxEdges": 9
+          },
+          "Ve7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Ve8": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vf1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vf3": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vf4": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vf5": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vf6": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vf7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vg1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vg2": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vg3": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vg4": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vg5": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vg6": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vg7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vg8": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vh1": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vh3": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vh4": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vh5": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vh6": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Vh7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          }
+        },
+        "uncoveredAttackerContinuations": [],
+        "relaxedReachabilityCalls": 79
+      },
+      {
+        "start": "Ha6",
+        "defenderFirst": "Vc7",
+        "defenderPolicy": {
+          "e8": {
+            "reply": "Vc5",
+            "distance": 11,
+            "maxEdges": 9
+          },
+          "d7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Ha1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ha5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ha7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ha8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hb1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hb3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hb4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hb5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hc1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hc3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hc4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hc5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd6": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 9
+          },
+          "Hd7": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 9
+          },
+          "He1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He6": {
+            "reply": "Hd7",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf6": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 8
+          },
+          "Hf7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Va1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Va7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Va8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vb1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vb3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vb4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vb5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc5": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 9
+          },
+          "Vd1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vd3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vd4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vd5": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 8
+          },
+          "Vd6": {
+            "reply": "Hd7",
+            "distance": 12,
+            "maxEdges": 8
+          },
+          "Vd7": {
+            "reply": "Vc5",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve5": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 8
+          },
+          "Ve6": {
+            "reply": "Hd6",
+            "distance": 12,
+            "maxEdges": 8
+          },
+          "Ve7": {
+            "reply": "Vc5",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          }
+        },
+        "uncoveredAttackerContinuations": [],
+        "relaxedReachabilityCalls": 1
+      },
+      {
+        "start": "Ha7",
+        "defenderFirst": "Vc7",
+        "defenderPolicy": {
+          "e8": {
+            "reply": "Vc5",
+            "distance": 11,
+            "maxEdges": 9
+          },
+          "d7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Ha1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ha5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ha6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ha8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hb1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hb3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hb4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hb5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hc1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hc3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hc4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hc5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd6": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 9
+          },
+          "Hd7": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 9
+          },
+          "He1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He6": {
+            "reply": "Hd7",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf6": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 8
+          },
+          "Hf7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Va1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Va5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Va6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Va8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vb1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vb3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vb4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vb5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc5": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 9
+          },
+          "Vd1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vd3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vd4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vd5": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 8
+          },
+          "Vd6": {
+            "reply": "Hd7",
+            "distance": 12,
+            "maxEdges": 8
+          },
+          "Vd7": {
+            "reply": "Vc5",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve5": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 8
+          },
+          "Ve6": {
+            "reply": "Hd6",
+            "distance": 12,
+            "maxEdges": 8
+          },
+          "Ve7": {
+            "reply": "Vc5",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          }
+        },
+        "uncoveredAttackerContinuations": [],
+        "relaxedReachabilityCalls": 1
+      },
+      {
+        "start": "Ha8",
+        "defenderFirst": "Vc7",
+        "defenderPolicy": {
+          "e8": {
+            "reply": "Vc5",
+            "distance": 11,
+            "maxEdges": 9
+          },
+          "d7": {
+            "reply": "Vc5",
+            "relaxedTraceExhausted": true
+          },
+          "Ha1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ha5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ha6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ha7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hb1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hb3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hb4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hb5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hc1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hc3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hc4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hc5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hd6": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 9
+          },
+          "Hd7": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 9
+          },
+          "He1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He6": {
+            "reply": "Hd7",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "He7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hf6": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 8
+          },
+          "Hf7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hg7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Hh7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Va1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Va5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Va6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Va7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vb1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vb3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vb4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vb5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vc5": {
+            "reply": "g4",
+            "distance": 10,
+            "maxEdges": 9
+          },
+          "Vd1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vd3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vd4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vd5": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 8
+          },
+          "Vd6": {
+            "reply": "Hd7",
+            "distance": 12,
+            "maxEdges": 8
+          },
+          "Vd7": {
+            "reply": "Vc5",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve5": {
+            "reply": "Hd6",
+            "distance": 14,
+            "maxEdges": 8
+          },
+          "Ve6": {
+            "reply": "Hd6",
+            "distance": 12,
+            "maxEdges": 8
+          },
+          "Ve7": {
+            "reply": "Vc5",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Ve8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vf7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg2": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vg8": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh1": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh3": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh4": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh5": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh6": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          },
+          "Vh7": {
+            "reply": "Hd6",
+            "distance": 10,
+            "maxEdges": 8
+          }
+        },
+        "uncoveredAttackerContinuations": [],
+        "relaxedReachabilityCalls": 1
+      }
+    ]
+  }
+}

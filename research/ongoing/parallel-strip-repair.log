@@ -1,0 +1,2 @@
+'Quoridor.StripRepair.reachabilityOfStripRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.StripRepair.routeOfStripRepair' does not depend on any axioms

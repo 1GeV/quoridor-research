@@ -1,0 +1,26 @@
+[
+  {
+    "stock": 1,
+    "wall_sets": 8,
+    "expanded": 33784,
+    "valid_wins": []
+  },
+  {
+    "stock": 2,
+    "wall_sets": 712,
+    "expanded": 2759867,
+    "valid_wins": []
+  },
+  {
+    "stock": 3,
+    "wall_sets": 608,
+    "expanded": 1993295,
+    "valid_wins": []
+  },
+  {
+    "stock": 4,
+    "wall_sets": 3561,
+    "expanded": 8433070,
+    "valid_wins": []
+  }
+]

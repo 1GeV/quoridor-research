@@ -1,0 +1,444 @@
+[
+  {
+    "name": "c4 contact",
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vb7",
+      "c8",
+      "Hb8",
+      "Vc7",
+      "g4",
+      "c7",
+      "f4",
+      "c6",
+      "Vb5",
+      "Vc5",
+      "e4",
+      "c5",
+      "d4",
+      "c4"
+    ],
+    "position": [
+      "c4",
+      "d4",
+      "B"
+    ],
+    "actualStock": [
+      3,
+      4
+    ],
+    "solved": [
+      {
+        "stock": [
+          0,
+          0
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 4831,
+          "B": 5411,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          1,
+          0
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 6269,
+          "B": 3973,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          0,
+          1
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 3861,
+          "B": 6381,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          1,
+          1
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 5567,
+          "B": 4675,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          2,
+          0
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 7046,
+          "B": 3196,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          0,
+          2
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 2962,
+          "B": 7280,
+          "draw": 0
+        }
+      }
+    ],
+    "stats": {
+      "layoutSlices": 3904,
+      "callsByStock": {
+        "0,0": 3725,
+        "1,0": 88,
+        "0,1": 88,
+        "1,1": 1,
+        "2,0": 1,
+        "0,2": 1
+      },
+      "cacheHits": 11172,
+      "modeledExitStates": 64045618
+    }
+  },
+  {
+    "name": "c4 contact after B:b4",
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vb7",
+      "c8",
+      "Hb8",
+      "Vc7",
+      "g4",
+      "c7",
+      "f4",
+      "c6",
+      "Vb5",
+      "Vc5",
+      "e4",
+      "c5",
+      "d4",
+      "c4",
+      "b4"
+    ],
+    "position": [
+      "c4",
+      "b4",
+      "A"
+    ],
+    "actualStock": [
+      3,
+      4
+    ],
+    "solved": [
+      {
+        "stock": [
+          0,
+          0
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 4831,
+          "B": 5411,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          1,
+          0
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 6269,
+          "B": 3973,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          0,
+          1
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 3861,
+          "B": 6381,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          1,
+          1
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 5567,
+          "B": 4675,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          2,
+          0
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 7046,
+          "B": 3196,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          0,
+          2
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 2962,
+          "B": 7280,
+          "draw": 0
+        }
+      }
+    ],
+    "stats": {
+      "layoutSlices": 3904,
+      "callsByStock": {
+        "0,0": 3725,
+        "1,0": 88,
+        "0,1": 88,
+        "1,1": 1,
+        "2,0": 1,
+        "0,2": 1
+      },
+      "cacheHits": 11172,
+      "modeledExitStates": 64045618
+    }
+  },
+  {
+    "name": "c6 double cut",
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vb7",
+      "c8",
+      "Hb8",
+      "Vc7",
+      "g4",
+      "c7",
+      "f4",
+      "c6",
+      "Vb5",
+      "Vc4",
+      "Hc5"
+    ],
+    "position": [
+      "c6",
+      "f4",
+      "A"
+    ],
+    "actualStock": [
+      3,
+      3
+    ],
+    "solved": [
+      {
+        "stock": [
+          0,
+          0
+        ],
+        "outcome": "B",
+        "counts": {
+          "A": 5038,
+          "B": 5204,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          1,
+          0
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 6246,
+          "B": 3996,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          0,
+          1
+        ],
+        "outcome": "B",
+        "counts": {
+          "A": 3638,
+          "B": 6604,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          1,
+          1
+        ],
+        "outcome": "B",
+        "counts": {
+          "A": 5250,
+          "B": 4992,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          2,
+          0
+        ],
+        "outcome": "A",
+        "counts": {
+          "A": 6872,
+          "B": 3370,
+          "draw": 0
+        }
+      },
+      {
+        "stock": [
+          0,
+          2
+        ],
+        "outcome": "B",
+        "counts": {
+          "A": 2954,
+          "B": 7288,
+          "draw": 0
+        }
+      }
+    ],
+    "stats": {
+      "layoutSlices": 3646,
+      "callsByStock": {
+        "0,0": 3473,
+        "1,0": 85,
+        "0,1": 85,
+        "1,1": 1,
+        "2,0": 1,
+        "0,2": 1
+      },
+      "cacheHits": 10416,
+      "modeledExitStates": 58069608
+    }
+  }
+]

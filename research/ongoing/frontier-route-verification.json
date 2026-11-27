@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Protected final step from legal community opening",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 2,
+    "projected_positions": 6,
+    "grouped_entry_walls": 122
+  }
+]

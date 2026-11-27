@@ -1,0 +1,2 @@
+'Quoridor.ParallelLastWall.laneEquivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.ParallelLastWall.wallCoverage' depends on axioms: [propext, Classical.choice, Quot.sound]

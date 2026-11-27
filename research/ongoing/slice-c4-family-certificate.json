@@ -1,0 +1,101 @@
+{
+  "name": "c4 contact after B:b4",
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vb7",
+    "c8",
+    "Hb8",
+    "Vc7",
+    "g4",
+    "c7",
+    "f4",
+    "c6",
+    "Vb5",
+    "Vc5",
+    "e4",
+    "c5",
+    "d4",
+    "c4",
+    "b4"
+  ],
+  "root": [
+    "c4",
+    "b4",
+    "A"
+  ],
+  "actualStocks": [
+    3,
+    4
+  ],
+  "analyzedStocks": [
+    0,
+    4
+  ],
+  "outcome": "A",
+  "counts": {
+    "A": 2562,
+    "B": 7680,
+    "draw": 0
+  },
+  "elapsedMs": 748825,
+  "evaluator": "implicit reverse pawn transitions",
+  "levelStats": [
+    {
+      "added": 4,
+      "layouts": 1873514,
+      "elapsedMs": 708137
+    },
+    {
+      "added": 3,
+      "layouts": 97322,
+      "elapsedMs": 39158
+    },
+    {
+      "added": 2,
+      "layouts": 3637,
+      "elapsedMs": 1490
+    },
+    {
+      "added": 1,
+      "layouts": 87,
+      "elapsedMs": 37
+    },
+    {
+      "added": 0,
+      "layouts": 1,
+      "elapsedMs": 2
+    }
+  ]
+}

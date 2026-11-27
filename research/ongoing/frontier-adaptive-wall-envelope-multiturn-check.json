@@ -1,0 +1,16 @@
+{
+  "verified": [
+    {
+      "name": "Full-stock protected three-step race, defender to move",
+      "winner": "A",
+      "bound": 6,
+      "rows": 12461,
+      "visibleWallReplies": 30787,
+      "hiddenTurns": 904,
+      "pawnReplies": 13369,
+      "verifiedPrefix": true
+    }
+  ],
+  "negativeChecks": 2,
+  "straightTestInFootprint": true
+}

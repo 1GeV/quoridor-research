@@ -1,0 +1,157 @@
+{
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vc8",
+    "d7",
+    "Vc6",
+    "Va5",
+    "g4",
+    "d6",
+    "Vc4",
+    "d5"
+  ],
+  "B_remaining": 0,
+  "rank_cap": 17,
+  "cases": {
+    "Hc5/with_Hc3": {
+      "route_tree": {
+        "": {
+          "route": "b5 b6 b7 a7 a8 a9",
+          "early_cutters": [
+            "Ha7",
+            "Ha8",
+            "Va7"
+          ]
+        },
+        "Ha7": {
+          "route": "b5 b6 b7 c7 c8 c9",
+          "early_cutters": [
+            "Hb8",
+            "Vb7"
+          ]
+        },
+        "Ha7/Hb8": {
+          "route": "b5 b6 b7 c7 c8 b8 a8 a9",
+          "early_cutters": []
+        },
+        "Ha7/Vb7": {
+          "route": "b5 b6 c6 c7 c8 c9",
+          "early_cutters": []
+        },
+        "Ha8": {
+          "route": "b5 b6 b7 a7 a8 b8 c8 c9",
+          "early_cutters": [
+            "Ha7",
+            "Vb7",
+            "Vb8"
+          ]
+        },
+        "Ha7/Ha8": {
+          "route": "b5 b6 b7 c7 c8 c9",
+          "early_cutters": []
+        },
+        "Ha8/Vb7": {
+          "route": "b5 b6 c6 c7 c8 c9",
+          "early_cutters": []
+        },
+        "Ha8/Vb8": {
+          "route": "b5 b6 b7 c7 c8 c9",
+          "early_cutters": []
+        },
+        "Va7": {
+          "route": "b5 b6 b7 b8 b9",
+          "early_cutters": []
+        }
+      },
+      "reference_nodes": 9,
+      "bounded_pawn_states": 0,
+      "deadline": 69
+    },
+    "Hd5/with_Hc3": {
+      "route_tree": {
+        "": {
+          "route": "b5 b6 b7 a7 a8 a9",
+          "early_cutters": [
+            "Ha7",
+            "Ha8",
+            "Va7"
+          ]
+        },
+        "Ha7": {
+          "route": "b5 b4 c4 c5 c6 c7 c8 c9",
+          "early_cutters": [
+            "Hb8",
+            "Vb4"
+          ]
+        },
+        "Ha7/Hb8": {
+          "route": "b5 b6 b7 c7 c8 b8 a8 a9",
+          "early_cutters": []
+        },
+        "Ha7/Vb4": {
+          "route": "b5 b6 b7 c7 c8 c9",
+          "early_cutters": []
+        },
+        "Ha8": {
+          "route": "b5 b4 c4 c5 c6 c7 c8 c9",
+          "early_cutters": [
+            "Hb7",
+            "Hc7",
+            "Vb4"
+          ]
+        },
+        "Ha8/Hb7": {
+          "route": "b5 b6 b7 a7 a8 b8 c8 c9",
+          "early_cutters": []
+        },
+        "Ha8/Hc7": {
+          "route": "b5 b6 b7 b8 c8 c9",
+          "early_cutters": []
+        },
+        "Ha8/Vb4": {
+          "route": "b5 b6 b7 b8 c8 c9",
+          "early_cutters": []
+        },
+        "Va7": {
+          "route": "b5 b6 b7 b8 b9",
+          "early_cutters": []
+        }
+      },
+      "reference_nodes": 9,
+      "bounded_pawn_states": 0,
+      "deadline": 69
+    }
+  }
+}

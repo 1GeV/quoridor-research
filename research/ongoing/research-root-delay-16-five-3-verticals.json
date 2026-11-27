@@ -1,0 +1,15 @@
+{
+  "mode": "full replay",
+  "stock": 5,
+  "orientation": 3,
+  "verticalAnchorRange": [
+    0,
+    62
+  ],
+  "crossingTraces": 776,
+  "examinedVerticalSets": 38240,
+  "layouts": 179550,
+  "exactCalls": 359100,
+  "searchVisits": 136654567,
+  "witness": null
+}

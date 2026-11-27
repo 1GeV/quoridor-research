@@ -1,0 +1,9 @@
+{
+  "slow_entries": 5,
+  "base_finish": 43,
+  "later_preparation_checkpoints": 55,
+  "legal_first_later_wall_replies": 3262,
+  "repair_sprint_nodes": 76793,
+  "later_augmentation_breaks": 138,
+  "latest_finish_for_later_repairs": 47
+}

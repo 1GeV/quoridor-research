@@ -1,0 +1,100 @@
+{
+  "name": "b7/b5 with early Va8 replacing Ha1",
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vb7",
+    "c8",
+    "Hb8",
+    "Vc7",
+    "g4",
+    "c7",
+    "f4",
+    "c6",
+    "Vb5",
+    "Vc5",
+    "e4",
+    "c5",
+    "d4",
+    "c4",
+    "b4",
+    "b5",
+    "Va8",
+    "b6",
+    "b5",
+    "b7",
+    "Va6"
+  ],
+  "root": [
+    "b7",
+    "b5",
+    "A"
+  ],
+  "actualStocks": [
+    3,
+    2
+  ],
+  "analyzedStocks": [
+    1,
+    2
+  ],
+  "restrictedAPlacements": [
+    "Hb4"
+  ],
+  "outcome": "B",
+  "counts": {
+    "A": 2409,
+    "B": 6681,
+    "draw": 0
+  },
+  "elapsedMs": 892,
+  "evaluator": "implicit reverse pawn transitions",
+  "levelStats": [
+    {
+      "added": 2,
+      "layouts": 3224,
+      "elapsedMs": 867
+    },
+    {
+      "added": 1,
+      "layouts": 82,
+      "elapsedMs": 23
+    },
+    {
+      "added": 0,
+      "layouts": 1,
+      "elapsedMs": 1
+    }
+  ]
+}

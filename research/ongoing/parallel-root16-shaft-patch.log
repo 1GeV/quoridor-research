@@ -1,0 +1,10 @@
+recorded approach a { t: 10, safe: [ 'Ha8', 7 ] }
+recorded approach h { t: 10, safe: [ 'Hh8', 7 ] }
+{"side":"a","first":true,"minTurn":7,"visits":902,"exits":66,"answer":null}
+{"side":"a","first":false,"minTurn":7,"visits":761,"exits":66,"answer":null}
+{"side":"h","first":true,"minTurn":7,"visits":882,"exits":80,"answer":null}
+{"side":"h","first":false,"minTurn":7,"visits":761,"exits":65,"answer":null}
+{"side":"a","first":true,"minTurn":8,"visits":374,"exits":11,"answer":["d1","Hd8","c1","d9","b1","e9","a1","d9","Va1","e9","Va3","d9","Va5","e9","Va7","d9","a2","e9","a3","d9","a4","e9","a5","d9","a6","e9","a7","d9","a8","e9","A-wins"]}
+{"side":"a","first":false,"minTurn":8,"visits":374,"exits":11,"answer":["d1","d9","c1","e9","b1","d9","a1","e9","Va1","d9","Va3","e9","Va5","d9","Va7","e9","a2","d9","a3","e9","a4","d9","a5","e9","a6","d9","a7","e9","a8","d9","A-wins"]}
+{"side":"h","first":true,"minTurn":8,"visits":22,"exits":11,"answer":["f1","Hd8","g1","d9","h1","e9","i1","d9","Vh1","e9","Vh3","d9","Vh5","e9","Vh7","d9","i2","e9","i3","d9","i4","e9","i5","d9","i6","e9","i7","d9","i8","e9","A-wins"]}
+{"side":"h","first":false,"minTurn":8,"visits":22,"exits":11,"answer":["f1","d9","g1","e9","h1","d9","i1","e9","Vh1","d9","Vh3","e9","Vh5","d9","Vh7","e9","i2","d9","i3","e9","i4","d9","i5","e9","i6","d9","i7","e9","i8","d9","A-wins"]}

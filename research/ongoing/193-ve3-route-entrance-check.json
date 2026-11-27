@@ -1,0 +1,6343 @@
+{
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vc8",
+    "d7",
+    "Vc6",
+    "Va5",
+    "g4",
+    "d6",
+    "Vc4",
+    "d5",
+    "Hc3",
+    "Ve3"
+  ],
+  "replies": 80,
+  "counts": {
+    "wall": 75,
+    "protected_entrance": 5,
+    "pawn": 4
+  },
+  "test_results": {
+    "Ha1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Ha7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Ha8": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hb1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hb7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hb8": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hc1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hc5": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "arrival": "b5",
+        "half_turn": 59,
+        "defenders": [
+          "c3",
+          "d3",
+          "d4",
+          "d5",
+          "d6",
+          "d7",
+          "d8",
+          "e3",
+          "e4",
+          "e5",
+          "e6",
+          "e7",
+          "e8",
+          "f3",
+          "f4",
+          "f5",
+          "f6",
+          "f7",
+          "f8",
+          "g3",
+          "g4",
+          "g5",
+          "g6",
+          "g7",
+          "g8",
+          "h3",
+          "h4",
+          "h5",
+          "h6",
+          "h7",
+          "h8",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7",
+          "i8"
+        ],
+        "remaining_B_upper_bound": 2
+      },
+      "d5 d6 e6 e5": {
+        "reason": "closed edge",
+        "step": 0,
+        "edge": [
+          "d5",
+          "d6"
+        ]
+      }
+    },
+    "Hc7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hd1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hd5": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "arrival": "b5",
+        "half_turn": 59,
+        "defenders": [
+          "c3",
+          "d3",
+          "d4",
+          "d5",
+          "d6",
+          "d7",
+          "d8",
+          "e3",
+          "e4",
+          "e5",
+          "e6",
+          "e7",
+          "e8",
+          "f3",
+          "f4",
+          "f5",
+          "f6",
+          "f7",
+          "f8",
+          "g3",
+          "g4",
+          "g5",
+          "g6",
+          "g7",
+          "g8",
+          "h3",
+          "h4",
+          "h5",
+          "h6",
+          "h7",
+          "h8",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7",
+          "i8"
+        ],
+        "remaining_B_upper_bound": 2
+      },
+      "d5 d6 e6 e5": {
+        "reason": "closed edge",
+        "step": 0,
+        "edge": [
+          "d5",
+          "d6"
+        ]
+      }
+    },
+    "Hd6": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5"
+        ]
+      }
+    },
+    "Hd7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "He1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "He4": {
+      "d5 e5": {
+        "reason": "closed edge",
+        "step": 1,
+        "edge": [
+          "e5",
+          "e4"
+        ]
+      },
+      "d5 d4": {
+        "arrival": "b5",
+        "half_turn": 59,
+        "defenders": [
+          "d4",
+          "d5",
+          "d6",
+          "d7",
+          "d8",
+          "e3",
+          "e4",
+          "e5",
+          "e6",
+          "e7",
+          "e8",
+          "f3",
+          "f4",
+          "f5",
+          "f6",
+          "f7",
+          "f8",
+          "g3",
+          "g4",
+          "g5",
+          "g6",
+          "g7",
+          "g8",
+          "h3",
+          "h4",
+          "h5",
+          "h6",
+          "h7",
+          "h8",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7",
+          "i8"
+        ],
+        "remaining_B_upper_bound": 2
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "He5": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "He6": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "He7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hf1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hf3": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hf4": {
+      "d5 e5": {
+        "arrival": "b5",
+        "half_turn": 59,
+        "defenders": [
+          "d4",
+          "d5",
+          "d6",
+          "e3",
+          "e4",
+          "e5",
+          "e6",
+          "e7",
+          "f3",
+          "f4",
+          "f5",
+          "f6",
+          "f7",
+          "f8",
+          "g3",
+          "g4",
+          "g5",
+          "g6",
+          "g7",
+          "g8",
+          "h3",
+          "h4",
+          "h5",
+          "h6",
+          "h7",
+          "h8",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7",
+          "i8"
+        ],
+        "remaining_B_upper_bound": 2
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hf5": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hf6": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hf7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hg1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hg3": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hg4": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hg5": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hg6": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hg7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hh1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hh3": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hh4": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hh5": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hh6": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Hh7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Va1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Va7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Va8": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vb1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vb4": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vb5": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vb6": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vb7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vb8": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vc1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vd1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vd5": {
+      "d5 e5": {
+        "reason": "closed edge",
+        "step": 0,
+        "edge": [
+          "d5",
+          "e5"
+        ]
+      },
+      "d5 d4": {
+        "arrival": "b5",
+        "half_turn": 59,
+        "defenders": [
+          "c3",
+          "d3",
+          "d4",
+          "d5",
+          "d6",
+          "d7",
+          "d8",
+          "e3",
+          "e4",
+          "e5",
+          "e6",
+          "e7",
+          "e8",
+          "f3",
+          "f4",
+          "f5",
+          "f6",
+          "f7",
+          "f8",
+          "g3",
+          "g4",
+          "g5",
+          "g6",
+          "g7",
+          "g8",
+          "h3",
+          "h4",
+          "h5",
+          "h6",
+          "h7",
+          "h8",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7",
+          "i8"
+        ],
+        "remaining_B_upper_bound": 2
+      },
+      "d5 d6 e6 e5": {
+        "reason": "closed edge",
+        "step": 1,
+        "edge": [
+          "d6",
+          "e6"
+        ]
+      }
+    },
+    "Vd6": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "closed edge",
+        "step": 1,
+        "edge": [
+          "d6",
+          "e6"
+        ]
+      }
+    },
+    "Vd7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5"
+        ]
+      }
+    },
+    "Ve1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Ve5": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Ve6": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Ve7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Ve8": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vf1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vf3": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vf4": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vf5": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vf6": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vf7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vg1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vg2": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vg3": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vg4": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vg5": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vg6": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vg7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vg8": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vh1": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vh3": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vh4": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vh5": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vh6": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "Vh7": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "f4": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "g3": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "g5": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    },
+    "h4": {
+      "d5 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "He4"
+        ]
+      },
+      "d5 d4": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Vd4"
+        ]
+      },
+      "d5 d6 e6 e5": {
+        "reason": "cut test",
+        "step": 1,
+        "walls": [
+          "Hd5",
+          "He4",
+          "He5",
+          "Vd5",
+          "Vd6"
+        ]
+      }
+    }
+  },
+  "delayed_Vd4_transpositions": {
+    "Ha1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Ha1",
+      "d6",
+      "Vd4"
+    ],
+    "Ha7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Ha7",
+      "d6",
+      "Vd4"
+    ],
+    "Ha8": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Ha8",
+      "d6",
+      "Vd4"
+    ],
+    "Hb1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hb1",
+      "d6",
+      "Vd4"
+    ],
+    "Hb7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hb7",
+      "d6",
+      "Vd4"
+    ],
+    "Hb8": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hb8",
+      "d6",
+      "Vd4"
+    ],
+    "Hc1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hc1",
+      "d6",
+      "Vd4"
+    ],
+    "Hc7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hc7",
+      "d6",
+      "Vd4"
+    ],
+    "Hd1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hd1",
+      "d6",
+      "Vd4"
+    ],
+    "Hd6": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hd6",
+      "d6",
+      "Vd4"
+    ],
+    "Hd7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hd7",
+      "d6",
+      "Vd4"
+    ],
+    "He1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "He1",
+      "d6",
+      "Vd4"
+    ],
+    "He5": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "He5",
+      "d6",
+      "Vd4"
+    ],
+    "He6": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "He6",
+      "d6",
+      "Vd4"
+    ],
+    "He7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "He7",
+      "d6",
+      "Vd4"
+    ],
+    "Hf1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hf1",
+      "d6",
+      "Vd4"
+    ],
+    "Hf3": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hf3",
+      "d6",
+      "Vd4"
+    ],
+    "Hf4": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hf4",
+      "d6",
+      "Vd4"
+    ],
+    "Hf5": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hf5",
+      "d6",
+      "Vd4"
+    ],
+    "Hf6": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hf6",
+      "d6",
+      "Vd4"
+    ],
+    "Hf7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hf7",
+      "d6",
+      "Vd4"
+    ],
+    "Hg1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hg1",
+      "d6",
+      "Vd4"
+    ],
+    "Hg3": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hg3",
+      "d6",
+      "Vd4"
+    ],
+    "Hg4": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hg4",
+      "d6",
+      "Vd4"
+    ],
+    "Hg5": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hg5",
+      "d6",
+      "Vd4"
+    ],
+    "Hg6": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hg6",
+      "d6",
+      "Vd4"
+    ],
+    "Hg7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hg7",
+      "d6",
+      "Vd4"
+    ],
+    "Hh1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hh1",
+      "d6",
+      "Vd4"
+    ],
+    "Hh3": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hh3",
+      "d6",
+      "Vd4"
+    ],
+    "Hh4": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hh4",
+      "d6",
+      "Vd4"
+    ],
+    "Hh5": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hh5",
+      "d6",
+      "Vd4"
+    ],
+    "Hh6": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hh6",
+      "d6",
+      "Vd4"
+    ],
+    "Hh7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Hh7",
+      "d6",
+      "Vd4"
+    ],
+    "Va1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Va1",
+      "d6",
+      "Vd4"
+    ],
+    "Va7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Va7",
+      "d6",
+      "Vd4"
+    ],
+    "Va8": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Va8",
+      "d6",
+      "Vd4"
+    ],
+    "Vb1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vb1",
+      "d6",
+      "Vd4"
+    ],
+    "Vb4": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vb4",
+      "d6",
+      "Vd4"
+    ],
+    "Vb5": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vb5",
+      "d6",
+      "Vd4"
+    ],
+    "Vb6": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vb6",
+      "d6",
+      "Vd4"
+    ],
+    "Vb7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vb7",
+      "d6",
+      "Vd4"
+    ],
+    "Vb8": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vb8",
+      "d6",
+      "Vd4"
+    ],
+    "Vc1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vc1",
+      "d6",
+      "Vd4"
+    ],
+    "Vd1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vd1",
+      "d6",
+      "Vd4"
+    ],
+    "Vd6": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vd6",
+      "d6",
+      "Vd4"
+    ],
+    "Vd7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vd7",
+      "d6",
+      "Vd4"
+    ],
+    "Ve1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Ve1",
+      "d6",
+      "Vd4"
+    ],
+    "Ve5": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Ve5",
+      "d6",
+      "Vd4"
+    ],
+    "Ve6": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Ve6",
+      "d6",
+      "Vd4"
+    ],
+    "Ve7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Ve7",
+      "d6",
+      "Vd4"
+    ],
+    "Ve8": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Ve8",
+      "d6",
+      "Vd4"
+    ],
+    "Vf1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vf1",
+      "d6",
+      "Vd4"
+    ],
+    "Vf3": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vf3",
+      "d6",
+      "Vd4"
+    ],
+    "Vf4": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vf4",
+      "d6",
+      "Vd4"
+    ],
+    "Vf5": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vf5",
+      "d6",
+      "Vd4"
+    ],
+    "Vf6": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vf6",
+      "d6",
+      "Vd4"
+    ],
+    "Vf7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vf7",
+      "d6",
+      "Vd4"
+    ],
+    "Vg1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vg1",
+      "d6",
+      "Vd4"
+    ],
+    "Vg2": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vg2",
+      "d6",
+      "Vd4"
+    ],
+    "Vg3": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vg3",
+      "d6",
+      "Vd4"
+    ],
+    "Vg4": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vg4",
+      "d6",
+      "Vd4"
+    ],
+    "Vg5": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vg5",
+      "d6",
+      "Vd4"
+    ],
+    "Vg6": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vg6",
+      "d6",
+      "Vd4"
+    ],
+    "Vg7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vg7",
+      "d6",
+      "Vd4"
+    ],
+    "Vg8": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vg8",
+      "d6",
+      "Vd4"
+    ],
+    "Vh1": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vh1",
+      "d6",
+      "Vd4"
+    ],
+    "Vh3": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vh3",
+      "d6",
+      "Vd4"
+    ],
+    "Vh4": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vh4",
+      "d6",
+      "Vd4"
+    ],
+    "Vh5": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vh5",
+      "d6",
+      "Vd4"
+    ],
+    "Vh6": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vh6",
+      "d6",
+      "Vd4"
+    ],
+    "Vh7": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "Vh7",
+      "d6",
+      "Vd4"
+    ],
+    "f4": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "f4",
+      "d6",
+      "Vd4"
+    ],
+    "g3": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "g3",
+      "d6",
+      "Vd4"
+    ],
+    "g5": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "g5",
+      "d6",
+      "Vd4"
+    ],
+    "h4": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vc8",
+      "d7",
+      "Vc6",
+      "Va5",
+      "g4",
+      "d6",
+      "Vc4",
+      "d5",
+      "Hc3",
+      "Ve3",
+      "h4",
+      "d6",
+      "Vd4"
+    ]
+  },
+  "exact_immediate_blocks_of_two_approaches": {
+    "g3": {
+      "via_e5": [
+        "e2",
+        "e8",
+        "e3",
+        "e7",
+        "e4",
+        "e6",
+        "e5",
+        "e4",
+        "e6",
+        "e3",
+        "Hd2",
+        "d3",
+        "e7",
+        "Hd8",
+        "f7",
+        "Hf8",
+        "g7",
+        "Hh8",
+        "Hb2",
+        "d4",
+        "Hf2",
+        "d3",
+        "Va3",
+        "e3",
+        "Hh2",
+        "f3",
+        "g8",
+        "g3",
+        "f8",
+        "h3",
+        "e8",
+        "h4",
+        "d8",
+        "Vc8",
+        "d7",
+        "Vc6",
+        "Va5",
+        "g4",
+        "d6",
+        "Vc4",
+        "d5",
+        "Hc3",
+        "Ve3",
+        "g3",
+        "e5",
+        "He4"
+      ],
+      "via_d4": [
+        "e2",
+        "e8",
+        "e3",
+        "e7",
+        "e4",
+        "e6",
+        "e5",
+        "e4",
+        "e6",
+        "e3",
+        "Hd2",
+        "d3",
+        "e7",
+        "Hd8",
+        "f7",
+        "Hf8",
+        "g7",
+        "Hh8",
+        "Hb2",
+        "d4",
+        "Hf2",
+        "d3",
+        "Va3",
+        "e3",
+        "Hh2",
+        "f3",
+        "g8",
+        "g3",
+        "f8",
+        "h3",
+        "e8",
+        "h4",
+        "d8",
+        "Vc8",
+        "d7",
+        "Vc6",
+        "Va5",
+        "g4",
+        "d6",
+        "Vc4",
+        "d5",
+        "Hc3",
+        "Ve3",
+        "g3",
+        "d4",
+        "Vd4"
+      ]
+    },
+    "f4": {
+      "via_e5": [
+        "e2",
+        "e8",
+        "e3",
+        "e7",
+        "e4",
+        "e6",
+        "e5",
+        "e4",
+        "e6",
+        "e3",
+        "Hd2",
+        "d3",
+        "e7",
+        "Hd8",
+        "f7",
+        "Hf8",
+        "g7",
+        "Hh8",
+        "Hb2",
+        "d4",
+        "Hf2",
+        "d3",
+        "Va3",
+        "e3",
+        "Hh2",
+        "f3",
+        "g8",
+        "g3",
+        "f8",
+        "h3",
+        "e8",
+        "h4",
+        "d8",
+        "Vc8",
+        "d7",
+        "Vc6",
+        "Va5",
+        "g4",
+        "d6",
+        "Vc4",
+        "d5",
+        "Hc3",
+        "Ve3",
+        "f4",
+        "e5",
+        "He4"
+      ],
+      "via_d4": [
+        "e2",
+        "e8",
+        "e3",
+        "e7",
+        "e4",
+        "e6",
+        "e5",
+        "e4",
+        "e6",
+        "e3",
+        "Hd2",
+        "d3",
+        "e7",
+        "Hd8",
+        "f7",
+        "Hf8",
+        "g7",
+        "Hh8",
+        "Hb2",
+        "d4",
+        "Hf2",
+        "d3",
+        "Va3",
+        "e3",
+        "Hh2",
+        "f3",
+        "g8",
+        "g3",
+        "f8",
+        "h3",
+        "e8",
+        "h4",
+        "d8",
+        "Vc8",
+        "d7",
+        "Vc6",
+        "Va5",
+        "g4",
+        "d6",
+        "Vc4",
+        "d5",
+        "Hc3",
+        "Ve3",
+        "f4",
+        "d4",
+        "Vd4"
+      ]
+    },
+    "h4": {
+      "via_e5": [
+        "e2",
+        "e8",
+        "e3",
+        "e7",
+        "e4",
+        "e6",
+        "e5",
+        "e4",
+        "e6",
+        "e3",
+        "Hd2",
+        "d3",
+        "e7",
+        "Hd8",
+        "f7",
+        "Hf8",
+        "g7",
+        "Hh8",
+        "Hb2",
+        "d4",
+        "Hf2",
+        "d3",
+        "Va3",
+        "e3",
+        "Hh2",
+        "f3",
+        "g8",
+        "g3",
+        "f8",
+        "h3",
+        "e8",
+        "h4",
+        "d8",
+        "Vc8",
+        "d7",
+        "Vc6",
+        "Va5",
+        "g4",
+        "d6",
+        "Vc4",
+        "d5",
+        "Hc3",
+        "Ve3",
+        "h4",
+        "e5",
+        "He4"
+      ],
+      "via_d4": [
+        "e2",
+        "e8",
+        "e3",
+        "e7",
+        "e4",
+        "e6",
+        "e5",
+        "e4",
+        "e6",
+        "e3",
+        "Hd2",
+        "d3",
+        "e7",
+        "Hd8",
+        "f7",
+        "Hf8",
+        "g7",
+        "Hh8",
+        "Hb2",
+        "d4",
+        "Hf2",
+        "d3",
+        "Va3",
+        "e3",
+        "Hh2",
+        "f3",
+        "g8",
+        "g3",
+        "f8",
+        "h3",
+        "e8",
+        "h4",
+        "d8",
+        "Vc8",
+        "d7",
+        "Vc6",
+        "Va5",
+        "g4",
+        "d6",
+        "Vc4",
+        "d5",
+        "Hc3",
+        "Ve3",
+        "h4",
+        "d4",
+        "Vd4"
+      ]
+    },
+    "g5": {
+      "via_e5": [
+        "e2",
+        "e8",
+        "e3",
+        "e7",
+        "e4",
+        "e6",
+        "e5",
+        "e4",
+        "e6",
+        "e3",
+        "Hd2",
+        "d3",
+        "e7",
+        "Hd8",
+        "f7",
+        "Hf8",
+        "g7",
+        "Hh8",
+        "Hb2",
+        "d4",
+        "Hf2",
+        "d3",
+        "Va3",
+        "e3",
+        "Hh2",
+        "f3",
+        "g8",
+        "g3",
+        "f8",
+        "h3",
+        "e8",
+        "h4",
+        "d8",
+        "Vc8",
+        "d7",
+        "Vc6",
+        "Va5",
+        "g4",
+        "d6",
+        "Vc4",
+        "d5",
+        "Hc3",
+        "Ve3",
+        "g5",
+        "e5",
+        "He4"
+      ],
+      "via_d4": [
+        "e2",
+        "e8",
+        "e3",
+        "e7",
+        "e4",
+        "e6",
+        "e5",
+        "e4",
+        "e6",
+        "e3",
+        "Hd2",
+        "d3",
+        "e7",
+        "Hd8",
+        "f7",
+        "Hf8",
+        "g7",
+        "Hh8",
+        "Hb2",
+        "d4",
+        "Hf2",
+        "d3",
+        "Va3",
+        "e3",
+        "Hh2",
+        "f3",
+        "g8",
+        "g3",
+        "f8",
+        "h3",
+        "e8",
+        "h4",
+        "d8",
+        "Vc8",
+        "d7",
+        "Vc6",
+        "Va5",
+        "g4",
+        "d6",
+        "Vc4",
+        "d5",
+        "Hc3",
+        "Ve3",
+        "g5",
+        "d4",
+        "Vd4"
+      ]
+    }
+  }
+}

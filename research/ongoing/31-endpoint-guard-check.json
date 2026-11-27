@@ -1,0 +1,1235 @@
+{
+  "firstASlots": 126,
+  "secondLayouts": 54648,
+  "fails": [],
+  "policy": [
+    {
+      "firstA": "Ha1",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Va1",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hb1",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1"
+      ]
+    },
+    {
+      "firstA": "Vb1",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hc1",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vc1",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1"
+      ]
+    },
+    {
+      "firstA": "Vd1",
+      "chosenFirstReply": "Hc1",
+      "viableFirstReplies": [
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ve1",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hf1",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1"
+      ]
+    },
+    {
+      "firstA": "Vf1",
+      "chosenFirstReply": "Ve1",
+      "viableFirstReplies": [
+        "Ve1"
+      ]
+    },
+    {
+      "firstA": "Hg1",
+      "chosenFirstReply": "Ve1",
+      "viableFirstReplies": [
+        "Ve1"
+      ]
+    },
+    {
+      "firstA": "Vg1",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hh1",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vh1",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ha2",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Va2",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hb2",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vb2",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hc2",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1"
+      ]
+    },
+    {
+      "firstA": "Vc2",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hd2",
+      "chosenFirstReply": "Hc1",
+      "viableFirstReplies": [
+        "Hc1"
+      ]
+    },
+    {
+      "firstA": "Vd2",
+      "chosenFirstReply": "Hc1",
+      "viableFirstReplies": [
+        "Hc1"
+      ]
+    },
+    {
+      "firstA": "He2",
+      "chosenFirstReply": "Hf1",
+      "viableFirstReplies": [
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ve2",
+      "chosenFirstReply": "Hf1",
+      "viableFirstReplies": [
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hf2",
+      "chosenFirstReply": "Ve1",
+      "viableFirstReplies": [
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vf2",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hg2",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vg2",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hh2",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vh2",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ha3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Va3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hb3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vb3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hc3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vc3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hd3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vd3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "He3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ve3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hf3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vf3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hg3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vg3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hh3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vh3",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ha4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Va4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hb4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vb4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hc4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vc4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hd4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vd4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "He4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ve4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hf4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vf4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hg4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vg4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hh4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vh4",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ha5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Va5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hb5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vb5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hc5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vc5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hd5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vd5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "He5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ve5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hf5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vf5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hg5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vg5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hh5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vh5",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ha6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Va6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hb6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vb6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hc6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vc6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hd6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vd6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "He6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ve6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hf6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vf6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hg6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vg6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hh6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vh6",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ha7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Va7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hb7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vb7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hc7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vc7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hd7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vd7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "He7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ve7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hf7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vf7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hg7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vg7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hh7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vh7",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ha8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Va8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hb8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vb8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hc8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vc8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hd8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vd8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "He8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Ve8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hf8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vf8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hg8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vg8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Hh8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    },
+    {
+      "firstA": "Vh8",
+      "chosenFirstReply": "Vd1",
+      "viableFirstReplies": [
+        "Vd1",
+        "Hc1",
+        "Ve1",
+        "Hf1"
+      ]
+    }
+  ]
+}

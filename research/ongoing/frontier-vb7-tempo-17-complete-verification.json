@@ -1,0 +1,13 @@
+{
+  "horizon": 17,
+  "attackerStarts": 101,
+  "oneReplyPolicies": 0,
+  "twoReplyPolicies": 101,
+  "concreteDefenderReplies": 9287,
+  "relaxedLeaves": 9186,
+  "continuations": 206,
+  "continuationRows": 1690,
+  "continuationMoves": 1484,
+  "groupedAttackerWalls": 16263,
+  "unresolved": {}
+}

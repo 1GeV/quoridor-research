@@ -1,0 +1,50 @@
+[
+  {
+    "suffix": [
+      "c8"
+    ],
+    "horizon": 20,
+    "status": "capped",
+    "nodes": 3500
+  },
+  {
+    "suffix": [
+      "e8"
+    ],
+    "horizon": 20,
+    "status": "capped",
+    "nodes": 3500
+  },
+  {
+    "suffix": [
+      "Ha1"
+    ],
+    "horizon": 20,
+    "status": "capped",
+    "nodes": 3500
+  },
+  {
+    "suffix": [
+      "d7"
+    ],
+    "horizon": 20,
+    "status": "capped",
+    "nodes": 3500
+  },
+  {
+    "suffix": [
+      "Vc6"
+    ],
+    "horizon": 20,
+    "status": "capped",
+    "nodes": 3500
+  },
+  {
+    "suffix": [
+      "Vd6"
+    ],
+    "horizon": 20,
+    "status": "capped",
+    "nodes": 3500
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "Standard-reachable protected e-file race with live defender wall": {
+    "winner": "A",
+    "bound": 8,
+    "states": 2608,
+    "transitions": 6043,
+    "winningTerminals": 1170,
+    "hiddenConcreteWallReplies": 105,
+    "attackerWallRepliesAfterHidden": 5
+  }
+}

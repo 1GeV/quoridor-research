@@ -1,0 +1,34 @@
+{
+  "half_turns_before_B_preempts": 29,
+  "preemption_state": [
+    "e4",
+    "e6",
+    "B"
+  ],
+  "walls_in_place": 19,
+  "reserves": [
+    0,
+    1
+  ],
+  "reflected_wall_loses": true,
+  "B_winning_move": "e5",
+  "A_responses": [
+    "e3",
+    "e6"
+  ],
+  "B_route": [
+    "d5",
+    "d4",
+    "d3",
+    "d2",
+    "d1"
+  ],
+  "A_edges_checked_after_each_B_route_move": [
+    3,
+    7,
+    17,
+    38,
+    0
+  ],
+  "B_win_within_half_turns": 11
+}

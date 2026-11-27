@@ -1,0 +1,7 @@
+{
+  "eligibleHiddenSlots": 59,
+  "distinctWallTriples": 28843,
+  "distinctPlacementOrders": 173058,
+  "projectedHistory": "hidden,e7,hidden,e8,hidden,goal",
+  "count": "lower bound for this projected history"
+}

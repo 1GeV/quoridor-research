@@ -1,0 +1,15 @@
+/.lake/
+/lake-manifest.json
+/.release-downloads/
+__pycache__/
+*.olean
+*.exe
+*.part
+*.tmp
+*.proof.jsonl
+!/research/ongoing/slice-c4-bottom-up-mixed-regression.json.proof.jsonl
+!/research/ongoing/slice-c4-bottom-up-partition-regression.json.proof.jsonl
+!/research/ongoing/slice-c4-bottom-up-proof-a-2.json.proof.jsonl
+!/research/ongoing/slice-c4-bottom-up-proof-b-1.json.proof.jsonl
+!/research/ongoing/slice-c4-packed-proof-regression.json.proof.jsonl
+!/research/ongoing/slice-vb5-ranked-attractor-regression.json.proof.jsonl

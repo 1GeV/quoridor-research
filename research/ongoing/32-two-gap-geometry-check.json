@@ -1,0 +1,4412 @@
+{
+  "targets": [
+    [
+      "Hd1",
+      [
+        "Hc1",
+        "Vd1"
+      ]
+    ],
+    [
+      "He1",
+      [
+        "Ve1",
+        "Hf1"
+      ]
+    ],
+    [
+      "Hd2",
+      [
+        "Hc2",
+        "Vd2"
+      ]
+    ],
+    [
+      "He2",
+      [
+        "Ve2",
+        "Hf2"
+      ]
+    ]
+  ],
+  "best": [
+    {
+      "firstA": "Hb1",
+      "escapes": [],
+      "cover": [
+        {
+          "firstB": "Va1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd1",
+          "wall": "Hb2",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd2",
+          "wall": null,
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve2",
+          "wall": "Vf1",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd3",
+          "wall": "Hb2",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        }
+      ]
+    },
+    {
+      "firstA": "Vc1",
+      "escapes": [],
+      "cover": [
+        {
+          "firstB": "Ha1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd1",
+          "wall": "Hb2",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd2",
+          "wall": null,
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve2",
+          "wall": "Vf1",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh2",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd3",
+          "wall": "Hb2",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh3",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh4",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh5",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh6",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh7",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ha8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Va8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hb8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hc8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vc8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hf8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vf8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hg8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vg8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Hh8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vh8",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        }
+      ]
+    },
+    {
+      "firstA": "Vf1",
+      "escapes": [],
+      "cover": [
+        {
+          "firstB": "Ha1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd1",
+          "wall": "Hb2",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve1",
+          "wall": "Hg2",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vg1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd2",
+          "wall": "Hb1",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve2",
+          "wall": null,
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vb3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vd3",
+          "wall": "Hb2",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve3",
+          "wall": "Hg2",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vg3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vb4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vd4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ve4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vg4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vb5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vd5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ve5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vg5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vb6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vd6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ve6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vg6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vb7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vd7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ve7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vg7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vb8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vd8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ve8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vg8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh8",
+          "wall": "Ve2",
+          "attack": "He1"
+        }
+      ]
+    },
+    {
+      "firstA": "Hg1",
+      "escapes": [],
+      "cover": [
+        {
+          "firstB": "Ha1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vb1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc1",
+          "wall": "Vd2",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Vd1",
+          "wall": "Hb2",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve1",
+          "wall": "Vf2",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vf1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh1",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd2",
+          "wall": "Hb1",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve2",
+          "wall": null,
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh2",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vb3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vd3",
+          "wall": "Hb2",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve3",
+          "wall": "Vf2",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vg3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh3",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vb4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vd4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ve4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vg4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh4",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vb5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vd5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ve5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vg5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh5",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vb6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vd6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ve6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vg6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh6",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vb7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vd7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ve7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vg7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh7",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ha8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Va8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hb8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vb8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hc8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vc8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vd8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Ve8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hf8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vg8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hh8",
+          "wall": "Ve2",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vh8",
+          "wall": "Ve2",
+          "attack": "He1"
+        }
+      ]
+    },
+    {
+      "firstA": "Hb2",
+      "escapes": [],
+      "cover": [
+        {
+          "firstB": "Ha1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vc1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd1",
+          "wall": null,
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vc2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd2",
+          "wall": "Hb1",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ha3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vc3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd3",
+          "wall": null,
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ha4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vc4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ha5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vc5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ha6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vc6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ha7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vc7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ha8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vc8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        }
+      ]
+    },
+    {
+      "firstA": "Vc2",
+      "escapes": [],
+      "cover": [
+        {
+          "firstB": "Ha1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd1",
+          "wall": null,
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh1",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ha2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd2",
+          "wall": "Hb1",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ha3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd3",
+          "wall": null,
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh3",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ha4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vc4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh4",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ha5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vc5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh5",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ha6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vc6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh6",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ha7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vc7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh7",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ha8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Va8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hb8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hc8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vc8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Ve8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hf8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vf8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hg8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vg8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Hh8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vh8",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        }
+      ]
+    },
+    {
+      "firstA": "Vf2",
+      "escapes": [],
+      "cover": [
+        {
+          "firstB": "Ha1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve1",
+          "wall": null,
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd2",
+          "wall": "Hb1",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve2",
+          "wall": "Hg1",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Hg2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve3",
+          "wall": null,
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vf4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vf5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vf6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vf7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vf8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh8",
+          "wall": "Ve1",
+          "attack": "He2"
+        }
+      ]
+    },
+    {
+      "firstA": "Hg2",
+      "escapes": [],
+      "cover": [
+        {
+          "firstB": "Ha1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve1",
+          "wall": null,
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vf1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh1",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vb2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc2",
+          "wall": "Vd1",
+          "attack": "Hd2"
+        },
+        {
+          "firstB": "Vd2",
+          "wall": "Hb1",
+          "attack": "Hd1"
+        },
+        {
+          "firstB": "Ve2",
+          "wall": "Vf1",
+          "attack": "He1"
+        },
+        {
+          "firstB": "Vf2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh2",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve3",
+          "wall": null,
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vf3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh3",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vf4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh4",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vf5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh5",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vf6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh6",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vf7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh7",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ha8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Va8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hb8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vb8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hc8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vc8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vd8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Ve8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hf8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vf8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hg8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vg8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Hh8",
+          "wall": "Ve1",
+          "attack": "He2"
+        },
+        {
+          "firstB": "Vh8",
+          "wall": "Ve1",
+          "attack": "He2"
+        }
+      ]
+    }
+  ]
+}

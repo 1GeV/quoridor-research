@@ -1,0 +1,59 @@
+{
+  "reports": [
+    {
+      "name": "Vc8-first-cut-Hc5",
+      "verified_full_stock_prefix": true,
+      "restricted_subgame": "both players pawn moves only; fixed walls",
+      "winner": "A",
+      "half_turn_bound": 17,
+      "positions": 231,
+      "checked_edges": 484
+    },
+    {
+      "name": "Vc8-first-cut-Hd5",
+      "verified_full_stock_prefix": true,
+      "restricted_subgame": "both players pawn moves only; fixed walls",
+      "winner": "A",
+      "half_turn_bound": 21,
+      "positions": 619,
+      "checked_edges": 1254
+    },
+    {
+      "name": "Vc8-first-cut-Vc4",
+      "verified_full_stock_prefix": true,
+      "restricted_subgame": "both players pawn moves only; fixed walls",
+      "winner": "A",
+      "half_turn_bound": 19,
+      "positions": 265,
+      "checked_edges": 555
+    },
+    {
+      "name": "Vc8-first-cut-Hb7",
+      "verified_full_stock_prefix": true,
+      "restricted_subgame": "both players pawn moves only; fixed walls",
+      "winner": "A",
+      "half_turn_bound": 15,
+      "positions": 189,
+      "checked_edges": 398
+    },
+    {
+      "name": "Vc8-first-cut-Hc7",
+      "verified_full_stock_prefix": true,
+      "restricted_subgame": "both players pawn moves only; fixed walls",
+      "winner": "A",
+      "half_turn_bound": 13,
+      "positions": 144,
+      "checked_edges": 301
+    },
+    {
+      "name": "Vc8-first-cut-Hb8",
+      "verified_full_stock_prefix": true,
+      "restricted_subgame": "both players pawn moves only; fixed walls",
+      "winner": "A",
+      "half_turn_bound": 15,
+      "positions": 189,
+      "checked_edges": 398
+    }
+  ],
+  "warning": "These certificates do not cover any further wall placement. In the actual position both players still have four walls."
+}

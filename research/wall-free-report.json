@@ -1,0 +1,19 @@
+{
+  "variant": "9x9, no placed walls, no reserve walls, no repetition adjudication",
+  "moveTableSha256": "d4e198624c1b43fe7cd10d6607b06234e36ae92f283b6313f0bf7f54ee1a3db0",
+  "nonterminalStates": 10242,
+  "redWin": 5121,
+  "blueWin": 5121,
+  "draw": 0,
+  "opening": {
+    "winner": "blue",
+    "plies": 16
+  },
+  "maxWinPlies": 16,
+  "maxWinExample": {
+    "red": "a9",
+    "blue": "a1",
+    "next": "red"
+  },
+  "drawExample": null
+}

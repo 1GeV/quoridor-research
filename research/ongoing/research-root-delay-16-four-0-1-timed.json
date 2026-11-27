@@ -1,0 +1,17 @@
+{
+  "firstWallRange": [
+    0,
+    1
+  ],
+  "timed": true,
+  "countOnly": false,
+  "compatible": 297027,
+  "horizontalOnly": 34626,
+  "insufficientTouchedGaps": 12660,
+  "stripRejected": 197805,
+  "timedRejected": 19446,
+  "replayed": 32490,
+  "visits": 18879973,
+  "witness": null,
+  "elapsedSeconds": 56.496
+}

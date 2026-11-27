@@ -1,0 +1,13 @@
+{
+  "mode": "high-rank",
+  "groupLimit": 256,
+  "tested": {
+    "groups": 256,
+    "postWallTables": 19806,
+    "legalEdges": 1230110,
+    "aWins": 1230110,
+    "bWins": 0,
+    "draws": 0
+  },
+  "witnesses": []
+}

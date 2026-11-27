@@ -1,0 +1,4 @@
+Lean (version 4.32.0, x86_64-w64-windows-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+Source SHA-256: E4E6BE3DC4E2F0060399D4FFB7D73473E4F993E1A4B41FF87F54BA0DBE9C2A6E
+Exit code: 0
+'Quoridor.noVictoryInTen' depends on axioms: [propext, Quot.sound]

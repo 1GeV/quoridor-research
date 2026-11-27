@@ -1,0 +1,226 @@
+{
+  "stock": 8,
+  "attackerVerticals": 8,
+  "traceRange": [
+    0,
+    16
+  ],
+  "traces": [
+    {
+      "dir": -1,
+      "pivots": [
+        1
+      ],
+      "coverVisits": 10019,
+      "inspected": 6830696,
+      "prunedByGuard": 6069760,
+      "prunedByStrip": 693225,
+      "exactCalls": 2316,
+      "visits": 1207384,
+      "prunedByGlobalStop": 65395,
+      "auditedGlobalStopCalls": 128,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        2
+      ],
+      "coverVisits": 3379,
+      "inspected": 19358204,
+      "prunedByGuard": 17275265,
+      "prunedByStrip": 1794980,
+      "exactCalls": 13124,
+      "visits": 3206420,
+      "prunedByGlobalStop": 274835,
+      "auditedGlobalStopCalls": 128,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        3
+      ],
+      "coverVisits": 14151,
+      "inspected": 5667431,
+      "prunedByGuard": 4930051,
+      "prunedByStrip": 691056,
+      "exactCalls": 1557,
+      "visits": 415382,
+      "prunedByGlobalStop": 44767,
+      "auditedGlobalStopCalls": 128,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        4
+      ],
+      "coverVisits": 9611,
+      "inspected": 8017136,
+      "prunedByGuard": 7192588,
+      "prunedByStrip": 758674,
+      "exactCalls": 2282,
+      "visits": 639968,
+      "prunedByGlobalStop": 63592,
+      "auditedGlobalStopCalls": 128,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        5
+      ],
+      "coverVisits": 10223,
+      "inspected": 12968677,
+      "prunedByGuard": 11734793,
+      "prunedByStrip": 1126386,
+      "exactCalls": 4869,
+      "visits": 1102420,
+      "prunedByGlobalStop": 102629,
+      "auditedGlobalStopCalls": 128,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        6
+      ],
+      "coverVisits": 11303,
+      "inspected": 6060596,
+      "prunedByGuard": 4898156,
+      "prunedByStrip": 1069206,
+      "exactCalls": 3348,
+      "visits": 899104,
+      "prunedByGlobalStop": 89886,
+      "auditedGlobalStopCalls": 128,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        7
+      ],
+      "coverVisits": 16968,
+      "inspected": 9248893,
+      "prunedByGuard": 8655699,
+      "prunedByStrip": 538211,
+      "exactCalls": 1828,
+      "visits": 496246,
+      "prunedByGlobalStop": 53155,
+      "auditedGlobalStopCalls": 128,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": -1,
+      "pivots": [
+        8
+      ],
+      "coverVisits": 5203,
+      "inspected": 10860571,
+      "prunedByGuard": 10107791,
+      "prunedByStrip": 704855,
+      "exactCalls": 0,
+      "visits": 0,
+      "prunedByGlobalStop": 47925,
+      "auditedGlobalStopCalls": 128,
+      "distanceRepairCalls": 0,
+      "distanceRepairVisits": 0
+    },
+    {
+      "dir": 1,
+      "pivots": [
+        1
+      ],
+      "coverVisits": 10019,
+      "inspected": 6830696,
+      "prunedByGuard": 0,
+      "prunedByStrip": 6383500,
+      "exactCalls": 4636,
+      "visits": 8295612,
+      "prunedByGlobalStop": 444878,
+      "auditedGlobalStopCalls": 256,
+      "distanceRepairCalls": 4,
+      "distanceRepairVisits": 20388
+    },
+    {
+      "dir": 1,
+      "pivots": [
+        2
+      ],
+      "coverVisits": 270,
+      "inspected": 5560025,
+      "prunedByGuard": 0,
+      "prunedByStrip": 4663526,
+      "exactCalls": 14065,
+      "visits": 27958393,
+      "prunedByGlobalStop": 889466,
+      "auditedGlobalStopCalls": 256,
+      "distanceRepairCalls": 1,
+      "distanceRepairVisits": 4198
+    }
+  ],
+  "witnesses": [
+    {
+      "dir": 1,
+      "pivots": [
+        2
+      ],
+      "guard": "Hd8",
+      "attackerFirst": true,
+      "labels": [
+        "Vc1",
+        "Vf1",
+        "Ve3",
+        "Vf3",
+        "Ve5",
+        "Vf5",
+        "Ve7",
+        "Vf7"
+      ],
+      "history": [
+        "e2",
+        "Hd2",
+        "Vf1",
+        "Hd8",
+        "Ve3",
+        "d9",
+        "Vf3",
+        "e9",
+        "Ve5",
+        "d9",
+        "Vf5",
+        "e9",
+        "Ve7",
+        "d9",
+        "Vf7",
+        "e9",
+        "Vc1",
+        "d9",
+        "f2",
+        "e9",
+        "f3",
+        "d9",
+        "f4",
+        "e9",
+        "f5",
+        "d9",
+        "f6",
+        "e9",
+        "f7",
+        "d9",
+        "f8",
+        "e9",
+        "A-wins"
+      ]
+    }
+  ],
+  "checkedGuardBoards": 246
+}

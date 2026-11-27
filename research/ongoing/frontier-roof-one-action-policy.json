@@ -1,0 +1,78 @@
+{
+  "case": "Vc7",
+  "policyFound": false,
+  "bestCandidates": [
+    {
+      "first": "e8",
+      "protectedReplies": 0,
+      "total": 102,
+      "examples": {}
+    },
+    {
+      "first": "d7",
+      "protectedReplies": 0,
+      "total": 102,
+      "examples": {}
+    },
+    {
+      "first": "Vh7",
+      "protectedReplies": 0,
+      "total": 99,
+      "examples": {}
+    },
+    {
+      "first": "Vh6",
+      "protectedReplies": 0,
+      "total": 98,
+      "examples": {}
+    },
+    {
+      "first": "Vh5",
+      "protectedReplies": 0,
+      "total": 98,
+      "examples": {}
+    },
+    {
+      "first": "Vh4",
+      "protectedReplies": 0,
+      "total": 97,
+      "examples": {}
+    },
+    {
+      "first": "Vh3",
+      "protectedReplies": 0,
+      "total": 98,
+      "examples": {}
+    },
+    {
+      "first": "Vh1",
+      "protectedReplies": 0,
+      "total": 100,
+      "examples": {}
+    },
+    {
+      "first": "Vg8",
+      "protectedReplies": 0,
+      "total": 100,
+      "examples": {}
+    },
+    {
+      "first": "Vg7",
+      "protectedReplies": 0,
+      "total": 98,
+      "examples": {}
+    },
+    {
+      "first": "Vg6",
+      "protectedReplies": 0,
+      "total": 98,
+      "examples": {}
+    },
+    {
+      "first": "Vg5",
+      "protectedReplies": 0,
+      "total": 98,
+      "examples": {}
+    }
+  ]
+}

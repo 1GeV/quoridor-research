@@ -1,0 +1,84 @@
+[
+  {
+    "name": "Stage 17 contact regression with pawn-only B and one defender wall",
+    "initial": [
+      4,
+      3
+    ],
+    "history": [
+      "Hc1",
+      "Hf1",
+      "Hc2",
+      "Hf2",
+      "Hc3",
+      "Hf3",
+      "d1",
+      "e8",
+      "e1",
+      "e7",
+      "d1",
+      "e6",
+      "e1",
+      "e5",
+      "e2",
+      "e4",
+      "e3"
+    ],
+    "expected": "B",
+    "rank": 3
+  },
+  {
+    "name": "Stage 44 latest cut without correction with pawn-only B and one defender wall",
+    "initial": [
+      9,
+      0
+    ],
+    "history": [
+      "Ha1",
+      "e8",
+      "Ha2",
+      "e7",
+      "Ha3",
+      "e6",
+      "Ha4",
+      "e5",
+      "Ha5",
+      "e4",
+      "Ha6",
+      "e3",
+      "Ha7",
+      "e2",
+      "Hd1"
+    ],
+    "expected": "B",
+    "rank": 7
+  },
+  {
+    "name": "Stage 44 latest cut after correction with pawn-only B and one defender wall",
+    "initial": [
+      6,
+      1
+    ],
+    "history": [
+      "Ha8",
+      "e8",
+      "e2",
+      "e7",
+      "e3",
+      "e6",
+      "e4",
+      "Hd7",
+      "Ha7",
+      "e5",
+      "d4",
+      "e4",
+      "Ha6",
+      "e3",
+      "Ha5",
+      "e2",
+      "Hd1"
+    ],
+    "expected": "B",
+    "rank": 7
+  }
+]

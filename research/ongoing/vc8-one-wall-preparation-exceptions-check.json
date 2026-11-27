@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Hc3",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 7,
+    "rows": 95,
+    "checked_edges": 184,
+    "checked_wall_edges": 72
+  },
+  {
+    "name": "Vb3",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 7,
+    "rows": 95,
+    "checked_edges": 184,
+    "checked_wall_edges": 72
+  },
+  {
+    "name": "Vb4",
+    "verified_prefix": true,
+    "outcome": "A",
+    "half_turn_bound": 7,
+    "rows": 96,
+    "checked_edges": 186,
+    "checked_wall_edges": 73
+  }
+]

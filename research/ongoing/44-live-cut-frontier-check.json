@@ -1,0 +1,40 @@
+{
+  "correction_geometry_by_gap": {
+    "7": 110,
+    "8": 2
+  },
+  "no_correction": {
+    "cut_half_turn": 15,
+    "pawns": [
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "remaining_walls": [
+      2,
+      10
+    ]
+  },
+  "after_correction": {
+    "cut_half_turn": 17,
+    "pawns": [
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "remaining_walls": [
+      5,
+      9
+    ]
+  }
+}

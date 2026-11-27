@@ -1,0 +1,119 @@
+{
+  "batches": [
+    {
+      "file": "vc8-one-wall-g4-complete-1.json",
+      "layouts": [
+        "Hb7",
+        "Hc7"
+      ],
+      "shared_visits": 454
+    },
+    {
+      "file": "vc8-one-wall-g4-complete-2.json",
+      "layouts": [
+        "Ha1",
+        "Ha7",
+        "Ha8",
+        "Hb1",
+        "Hc1",
+        "Hd1",
+        "Hd3",
+        "Hd6",
+        "Hd7",
+        "He1",
+        "He3",
+        "He4"
+      ],
+      "shared_visits": 149
+    },
+    {
+      "file": "vc8-one-wall-g4-complete-3.json",
+      "layouts": [
+        "Hb8",
+        "He6",
+        "He7",
+        "Hf1",
+        "Hf3",
+        "Hf4",
+        "Hf5",
+        "Hf6",
+        "Hf7",
+        "Hg1",
+        "Hg3",
+        "Hg4"
+      ],
+      "shared_visits": 348
+    },
+    {
+      "file": "vc8-one-wall-g4-complete-4.json",
+      "layouts": [
+        "Hg5",
+        "Hg6",
+        "Hg7",
+        "Hh1",
+        "Hh3",
+        "Hh4",
+        "Hh5",
+        "Hh6",
+        "Hh7",
+        "Va1",
+        "Va7",
+        "Va8"
+      ],
+      "shared_visits": 277
+    },
+    {
+      "file": "vc8-one-wall-g4-complete-5.json",
+      "layouts": [
+        "Vb1",
+        "Vb8",
+        "Vc1",
+        "Vd1",
+        "Vd6",
+        "Vd7",
+        "Ve1",
+        "Ve2",
+        "Ve3",
+        "Ve4",
+        "Ve5",
+        "Ve6"
+      ],
+      "shared_visits": 17
+    },
+    {
+      "file": "vc8-one-wall-g4-complete-6.json",
+      "layouts": [
+        "Ve7",
+        "Ve8",
+        "Vf1",
+        "Vf3",
+        "Vf4",
+        "Vf5",
+        "Vf6",
+        "Vf7",
+        "Vg1",
+        "Vg2",
+        "Vg3",
+        "Vg4"
+      ],
+      "shared_visits": 401
+    },
+    {
+      "file": "vc8-one-wall-g4-complete-7.json",
+      "layouts": [
+        "Vg5",
+        "Vg6",
+        "Vg7",
+        "Vg8",
+        "Vh1",
+        "Vh3",
+        "Vh4",
+        "Vh5",
+        "Vh6",
+        "Vh7"
+      ],
+      "shared_visits": 401
+    }
+  ],
+  "screened": 72
+}

@@ -1,0 +1,2 @@
+'Quoridor.reaches_by_phase_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.Standard.opening_win_within_phase_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

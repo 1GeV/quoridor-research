@@ -1,0 +1,26 @@
+{
+  "stock": 7,
+  "attackerVerticals": 5,
+  "traceRange": [
+    9,
+    10
+  ],
+  "traces": [
+    {
+      "dir": 1,
+      "pivots": [
+        2
+      ],
+      "coverVisits": 32909,
+      "inspected": 7387062,
+      "prunedByGuard": 0,
+      "prunedByStrip": 7086963,
+      "exactCalls": 30,
+      "visits": 30562,
+      "prunedByGlobalStop": 300084,
+      "auditedGlobalStopCalls": 256
+    }
+  ],
+  "witnesses": [],
+  "checkedGuardBoards": 246
+}

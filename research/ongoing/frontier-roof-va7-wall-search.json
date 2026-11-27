@@ -1,0 +1,789 @@
+{
+  "cases": [
+    {
+      "name": "Ha1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3207,
+      "hidden": 10,
+      "edges": 101
+    },
+    {
+      "name": "Ha5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3087,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Ha6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3201,
+      "hidden": 10,
+      "edges": 101
+    },
+    {
+      "name": "Ha8",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3141,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hb1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3145,
+      "hidden": 10,
+      "edges": 102
+    },
+    {
+      "name": "Hb3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3229,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hb4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3087,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hb5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3148,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hb6",
+      "win": false,
+      "nodes": 855,
+      "layers": 165,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hb7",
+      "win": false,
+      "nodes": 517,
+      "layers": 83,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hb8",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3222,
+      "hidden": 10,
+      "edges": 100
+    },
+    {
+      "name": "Hc1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3141,
+      "hidden": 9,
+      "edges": 104
+    },
+    {
+      "name": "Hc3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3229,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hc4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3233,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hc5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3147,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hc6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hc7",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hd1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3134,
+      "hidden": 7,
+      "edges": 105
+    },
+    {
+      "name": "Hd3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hd4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3148,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hd5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3154,
+      "hidden": 12,
+      "edges": 100
+    },
+    {
+      "name": "Hd6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3154,
+      "hidden": 12,
+      "edges": 100
+    },
+    {
+      "name": "Hd7",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3152,
+      "hidden": 12,
+      "edges": 100
+    },
+    {
+      "name": "He1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3130,
+      "hidden": 6,
+      "edges": 105
+    },
+    {
+      "name": "He3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "He4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "He5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "He6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "He7",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hf1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3130,
+      "hidden": 6,
+      "edges": 105
+    },
+    {
+      "name": "Hf3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3147,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hf4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3147,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hf5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hf6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hf7",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hg1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3130,
+      "hidden": 6,
+      "edges": 105
+    },
+    {
+      "name": "Hg3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3147,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hg4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3147,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hg5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hg6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hg7",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hh1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3130,
+      "hidden": 7,
+      "edges": 105
+    },
+    {
+      "name": "Hh3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3141,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hh4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3142,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hh5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3142,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hh6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3141,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Hh7",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3140,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Va1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3153,
+      "hidden": 14,
+      "edges": 98
+    },
+    {
+      "name": "Va5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3078,
+      "hidden": 16,
+      "edges": 88
+    },
+    {
+      "name": "Vb1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3213,
+      "hidden": 12,
+      "edges": 101
+    },
+    {
+      "name": "Vb3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3233,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vb4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3062,
+      "hidden": 14,
+      "edges": 97
+    },
+    {
+      "name": "Vb5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3153,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vb6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vb7",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3142,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vb8",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3092,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vc1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3140,
+      "hidden": 10,
+      "edges": 104
+    },
+    {
+      "name": "Vc2",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3144,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vc3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3145,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vc4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3063,
+      "hidden": 14,
+      "edges": 97
+    },
+    {
+      "name": "Vc5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3148,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vc6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vc7",
+      "win": false,
+      "nodes": 496,
+      "layers": 166,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vc8",
+      "win": false,
+      "nodes": 784,
+      "layers": 170,
+      "hidden": 10,
+      "edges": 102
+    },
+    {
+      "name": "Vd1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3131,
+      "hidden": 8,
+      "edges": 105
+    },
+    {
+      "name": "Vd3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3139,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vd4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3062,
+      "hidden": 14,
+      "edges": 97
+    },
+    {
+      "name": "Vd5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vd6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vd7",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3141,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Ve1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3134,
+      "hidden": 8,
+      "edges": 105
+    },
+    {
+      "name": "Ve2",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3138,
+      "hidden": 9,
+      "edges": 104
+    },
+    {
+      "name": "Ve3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3143,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Ve4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3063,
+      "hidden": 14,
+      "edges": 97
+    },
+    {
+      "name": "Ve5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Ve6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Ve7",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Ve8",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3138,
+      "hidden": 10,
+      "edges": 104
+    },
+    {
+      "name": "Vf1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3130,
+      "hidden": 8,
+      "edges": 105
+    },
+    {
+      "name": "Vf3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3140,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vf4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3062,
+      "hidden": 14,
+      "edges": 97
+    },
+    {
+      "name": "Vf5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vf6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vf7",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3141,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vg1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3134,
+      "hidden": 8,
+      "edges": 105
+    },
+    {
+      "name": "Vg2",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3138,
+      "hidden": 9,
+      "edges": 104
+    },
+    {
+      "name": "Vg3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3143,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vg4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3063,
+      "hidden": 14,
+      "edges": 97
+    },
+    {
+      "name": "Vg5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vg6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vg7",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vg8",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3138,
+      "hidden": 10,
+      "edges": 104
+    },
+    {
+      "name": "Vh1",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3130,
+      "hidden": 8,
+      "edges": 105
+    },
+    {
+      "name": "Vh3",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3141,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vh4",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vh5",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vh6",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3146,
+      "hidden": 10,
+      "edges": 103
+    },
+    {
+      "name": "Vh7",
+      "win": null,
+      "nodes": 3500,
+      "layers": 3141,
+      "hidden": 10,
+      "edges": 103
+    }
+  ],
+  "wins": []
+}

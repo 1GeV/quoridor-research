@@ -1,0 +1,187 @@
+diff --git a/alphabeta-worker.js b/alphabeta-worker.js
+index cc596d6..b31c21d 100644
+--- a/alphabeta-worker.js
++++ b/alphabeta-worker.js
+@@ -1,16 +1,25 @@
+ import { State } from "./rules.js";
+ import { DetourAgent } from "./detour.js";
++import { provePawnOnlyWin } from "./proof-only.js";
+ 
+-self.onmessage = ({ data: { position, depth, ms, policy, policyWeight, seen } }) => {
++self.onmessage = ({ data: { position, depth, ms, policy, policyWeight, seen, proofOnly, deadline } }) => {
+   try {
+     const { pos, walls, hw, vw, turn, ply, winner } = position;
+     const state = new State(pos, walls, hw, vw, turn, ply, winner);
++    if (proofOnly) {
++      const started = performance.now();
++      const proof = provePawnOnlyWin(state);
++      self.postMessage({ proof, proofWorkerMs: performance.now() - started });
++      return;
++    }
+     const baseDepth = depth * 2 + 4;
+     // Guided search can use the full preset time when it reaches the old cap early.
+     const maxDepth = policy && depth >= 6 ? Math.max(24, baseDepth) : baseDepth;
+-    const agent = new DetourAgent({ maxDepth, ms });
++    const budget = deadline === undefined ? ms
++      : Math.max(1, Math.min(ms, deadline - (performance.timeOrigin + performance.now())));
++    const agent = new DetourAgent({ maxDepth, ms: budget });
+     const action = agent.choose(state, { policy, policyWeight, seen: seen ? new Map(seen) : undefined });
+-    self.postMessage({ action, stats: agent.stats });
++    self.postMessage({ action, stats: agent.stats, budget });
+   } catch (error) {
+     self.postMessage({ error: String(error) });
+   }
+diff --git a/app.js b/app.js
+index 5b976e0..036c1ae 100644
+--- a/app.js
++++ b/app.js
+@@ -137,6 +137,7 @@ const PREF_KEY = "quoridor.prefs.v1";
+ const SAVE_KEY = "quoridor.savedGames.v1";
+ const MAX_SAVED = 80;
+ const DEFAULT_ENGINE = "champion:6:1200";
++const ENABLE_PAWN_ENDGAME_TEST = new URLSearchParams(location.search).get("pawn-endgame-test") === "1";
+ const GAME_FILE = "quoridor-game";
+ const MAX_GAME_FILE_BYTES = 64 * 1024;
+ 
+@@ -948,7 +949,7 @@ function sigmaAgentFor(side, cfg) {
+   }
+   return ag;
+ }
+-function searchAlphaBeta(position, { depth, ms, policy, policyWeight }) {
++function searchAlphaBeta(position, { depth, ms, policy, policyWeight, proofOnly, deadline }) {
+   return new Promise((resolve, reject) => {
+     const worker = alphaWorker ??= new Worker(new URL("./alphabeta-worker.js", import.meta.url), { type: "module" });
+     const fail = (error) => {
+@@ -970,7 +971,7 @@ function searchAlphaBeta(position, { depth, ms, policy, policyWeight }) {
+       const key = positionKey(previous);
+       seen.set(key, (seen.get(key) ?? 0) + 1);
+     }
+-    worker.postMessage({ position: { pos, walls, hw, vw, turn, ply, winner }, depth, ms, policy, policyWeight, seen: [...seen] });
++    worker.postMessage({ position: { pos, walls, hw, vw, turn, ply, winner }, depth, ms, policy, policyWeight, seen: [...seen], proofOnly, deadline });
+   });
+ }
+ function resetAgents() {
+@@ -1381,7 +1382,7 @@ async function completeChat({ seat, question, controller }) {
+   }
+ }
+ 
+-async function chooseFor(side, position, epoch) {
++async function chooseFor(side, position, epoch, turnStarted) {
+   const seat = engineSeat(side);
+   const cfg = parseEngine(engineCfg[seat]);
+   if (position.walls[0] + position.walls[1] <= 1) {
+@@ -1431,27 +1432,51 @@ async function chooseFor(side, position, epoch) {
+   }
+   if (cfg.kind === "guided" || cfg.kind === "champion") {
+     const champion = cfg.kind === "champion";
+-    const search = sigmaQueue.then(() => searchGuided(position, {
+-      ms: cfg.ms,
+-      loadNet: champion ? ensureChampion : ensureSigma,
+-      search: (options) => searchAlphaBeta(position, { depth: cfg.depth, policyWeight: champion ? 220 : 170, ...options }),
+-      cancelled: () => epoch !== aiEpoch,
+-      onModelError: (error) => {
+-        lastAiMetrics = { ...lastAiMetrics, modelError: error.message };
+-        console.warn("Guided policy unavailable; using Detour", error);
+-      },
+-      onStage: (stage) => {
+-        if (epoch !== aiEpoch) return;
+-        const ready = champion ? championReady : !!sigmaNet;
+-        status(`${engineName(side)} is thinking`, stage === "loading" && !ready ? "Loading AI files · first use may take longer"
+-          : stage === "inference" ? "Evaluating this position" : "Searching moves on this device");
+-      },
+-    }));
++    const search = sigmaQueue.then(async () => {
++      let deadline;
++      if (champion && ENABLE_PAWN_ENDGAME_TEST &&
++          position.walls[side] >= 2 && position.walls[1 - side] === 0) {
++        // Start the shared clock at AI turn dispatch. Leave 24 ms for the
++        // worker's final polling interval, returning the move, and rendering.
++        deadline = performance.timeOrigin + turnStarted + cfg.ms - 24;
++        const probeStarted = performance.now();
++        const { proof, proofWorkerMs } = await searchAlphaBeta(position, { proofOnly: true });
++        if (epoch !== aiEpoch) return null;
++        const probeMs = performance.now() - probeStarted;
++        lastAiMetrics = { pawnCutoff: proof ? "hit" : "miss", probeMs, proofWorkerMs };
++        if (proof) {
++          lastAiMetrics = { ...lastAiMetrics, proofDistance: proof.distance, inferenceMs: 0,
++            searchMs: 0, loadMs: 0, guided: false };
++          return { proof, action: proof.action };
++        }
++      }
++      return searchGuided(position, {
++        ms: cfg.ms,
++        deadline,
++        loadNet: champion ? ensureChampion : ensureSigma,
++        search: (options) => searchAlphaBeta(position, { depth: cfg.depth, policyWeight: champion ? 220 : 170, ...options }),
++        cancelled: () => epoch !== aiEpoch,
++        onModelError: (error) => {
++          lastAiMetrics = { ...lastAiMetrics, modelError: error.message };
++          console.warn("Guided policy unavailable; using Detour", error);
++        },
++        onStage: (stage) => {
++          if (epoch !== aiEpoch) return;
++          const ready = champion ? championReady : !!sigmaNet;
++          status(`${engineName(side)} is thinking`, stage === "loading" && !ready ? "Loading AI files · first use may take longer"
++            : stage === "inference" ? "Evaluating this position" : "Searching moves on this device");
++        },
++      });
++    });
+     sigmaQueue = search.catch(() => {});
+     const result = await search;
+     if (!result || epoch !== aiEpoch) return null;
++    if (result.proof) {
++      lastInfo = `Proved pawn endgame · ${Math.round(lastAiMetrics.probeMs)} ms`;
++      return result.action;
++    }
+     const label = result.guided ? searchName(cfg.kind) : "Alpha-beta";
+-    lastAiMetrics = { ...lastAiMetrics, loadMs: result.loadMs, inferenceMs: result.inferenceMs, searchMs: result.stats.ms, guided: result.guided };
++    lastAiMetrics = { ...lastAiMetrics, loadMs: result.loadMs, inferenceMs: result.inferenceMs, searchMs: result.stats.ms, guided: result.guided, workerBudgetMs: result.budget };
+     lastInfo = result.stats.endgame ? `Solved endgame · ${result.ms} ms` : `${label} · depth ${result.stats.depth} · ${result.ms} ms`;
+     return result.action;
+   }
+@@ -1540,7 +1565,7 @@ async function aiTurn() {
+       external = await requestExternalMove(position, side, seat, epoch);
+       a = external?.action;
+     } else {
+-      a = await chooseFor(side, position, epoch);
++      a = await chooseFor(side, position, epoch, turnStarted);
+     }
+   } catch (err) {
+     if (epoch !== aiEpoch) return;
+diff --git a/guided.js b/guided.js
+index 70f1a86..b34cb7b 100644
+--- a/guided.js
++++ b/guided.js
+@@ -1,7 +1,7 @@
+ import { winningMove } from "./rules.js";
+ 
+ export async function searchGuided(state, {
+-  ms, loadNet, search, cancelled = () => false, onModelError = () => {},
++  ms, deadline, loadNet, search, cancelled = () => false, onModelError = () => {},
+   onStage = () => {},
+ }) {
+   if (state.terminal || cancelled()) return null;
+@@ -26,7 +26,9 @@ export async function searchGuided(state, {
+   if (cancelled()) return null;
+   const inferenceMs = Math.round(performance.now() - started);
+   onStage("search");
+-  const result = await search({ policy, ms: Math.max(1, ms - (performance.now() - started)) });
++  const remaining = deadline === undefined ? ms - (performance.now() - started)
++    : deadline - (performance.timeOrigin + performance.now());
++  const result = await search({ policy, ms: Math.max(1, remaining), deadline });
+   if (cancelled()) return null;
+   return { ...result, guided: !!policy, loadMs, inferenceMs, ms: Math.round(performance.now() - started) };
+ }
+diff --git a/tools/build-site.mjs b/tools/build-site.mjs
+index 290e4ff..329235a 100644
+--- a/tools/build-site.mjs
++++ b/tools/build-site.mjs
+@@ -10,7 +10,7 @@ const marker = ".quoridor-site-build.json";
+ const entries = [
+   ".nojekyll", "index.html", "guide.html", "robots.txt", "sitemap.xml", "assets", "board.css", "app.js", "rules.js", "sigma.js", "sigma-gpu.js", "sigma-gpu-worker.js", "startup.js", "isolation-sw.js",
+   "alphabeta.js", "alphabeta-worker.js", "claustrophobia.js", "detour.js",
+-  "endgame.js", "external-ai.js", "guided.js", "heuristic.js", "ai-assets.js", "room-relay.js",
++  "endgame.js", "proof-only.js", "external-ai.js", "guided.js", "heuristic.js", "ai-assets.js", "room-relay.js",
+   "room-crypto.js", "room-config.js", "room-websocket.js", "room-ws-protocol.js",
+   "privacy.html", "terms.html", "legal.css", "LICENSE", "NOTICE.md", "models", "vendor",
+ ];

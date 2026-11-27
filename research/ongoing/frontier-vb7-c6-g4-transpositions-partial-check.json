@@ -1,0 +1,317 @@
+{
+  "parent_history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vb7",
+    "c8",
+    "Hb8",
+    "Vc7",
+    "g4",
+    "c7"
+  ],
+  "expected_c6_arrivals": 92,
+  "c6_arrivals": 22,
+  "fully_covered": 6,
+  "transpositions_used": 11,
+  "remaining_defenses": {
+    "Va8": 1,
+    "Vb5": 15
+  },
+  "verified_source_policies": 1969,
+  "arrivals_by_parent_reply": {
+    "f4": {
+      "legal_defenses": 94,
+      "covered": 93,
+      "transfers": {},
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 20,
+      "route_leaves_with_multiplicity": 14384
+    },
+    "g3": {
+      "legal_defenses": 93,
+      "covered": 93,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7371
+    },
+    "h4": {
+      "legal_defenses": 94,
+      "covered": 94,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7539
+    },
+    "g5": {
+      "legal_defenses": 94,
+      "covered": 94,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7543
+    },
+    "Ha1": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Ha1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6866
+    },
+    "Ha5": {
+      "legal_defenses": 90,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 12,
+      "route_leaves_with_multiplicity": 90
+    },
+    "Hb1": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hb1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6874
+    },
+    "Hb3": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    },
+    "Hb4": {
+      "legal_defenses": 89,
+      "covered": 89,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 16,
+      "route_leaves_with_multiplicity": 260
+    },
+    "Hb5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {},
+      "unresolved": [
+        "Va8"
+      ],
+      "bound_over_covered": 12,
+      "route_leaves_with_multiplicity": 89
+    },
+    "Hc1": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hc1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6872
+    },
+    "Hc3": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hc3"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6879
+    },
+    "Hc4": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {},
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 18,
+      "route_leaves_with_multiplicity": 6474
+    },
+    "Hc5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {},
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 16,
+      "route_leaves_with_multiplicity": 7192
+    },
+    "Hd1": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hd1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6874
+    },
+    "Hd3": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hd3"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6877
+    },
+    "Hd4": {
+      "legal_defenses": 90,
+      "covered": 90,
+      "transfers": {},
+      "unresolved": [],
+      "bound_over_covered": 20,
+      "route_leaves_with_multiplicity": 6872
+    },
+    "Hd5": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hd5"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6867
+    },
+    "Hd6": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hd6"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6872
+    },
+    "Hd7": {
+      "legal_defenses": 91,
+      "covered": 90,
+      "transfers": {
+        "f4": [
+          "f4",
+          "Hd7"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 7039
+    },
+    "He1": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "He1"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6876
+    },
+    "He3": {
+      "legal_defenses": 90,
+      "covered": 89,
+      "transfers": {
+        "f4": [
+          "f4",
+          "He3"
+        ]
+      },
+      "unresolved": [
+        "Vb5"
+      ],
+      "bound_over_covered": 22,
+      "route_leaves_with_multiplicity": 6877
+    }
+  }
+}

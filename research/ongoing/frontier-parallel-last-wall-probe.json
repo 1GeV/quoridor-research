@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Stage 17 contact regression with pawn-only A and one defender wall",
+    "rank": null,
+    "boundedThrough": 20,
+    "capped": false,
+    "nodes": 9311,
+    "layouts": 104
+  },
+  {
+    "name": "Stage 17 contact regression with pawn-only B and one defender wall",
+    "rank": 3,
+    "boundedThrough": 1,
+    "capped": false,
+    "nodes": 14,
+    "layouts": 104
+  },
+  {
+    "name": "Stage 44 latest cut without correction with pawn-only A and one defender wall",
+    "rank": null,
+    "boundedThrough": 20,
+    "capped": false,
+    "nodes": 937,
+    "layouts": 103
+  },
+  {
+    "name": "Stage 44 latest cut without correction with pawn-only B and one defender wall",
+    "rank": 7,
+    "boundedThrough": 5,
+    "capped": false,
+    "nodes": 126,
+    "layouts": 103
+  },
+  {
+    "name": "Stage 44 latest cut after correction with pawn-only A and one defender wall",
+    "rank": null,
+    "boundedThrough": 20,
+    "capped": false,
+    "nodes": 1480,
+    "layouts": 108
+  },
+  {
+    "name": "Stage 44 latest cut after correction with pawn-only B and one defender wall",
+    "rank": 7,
+    "boundedThrough": 5,
+    "capped": false,
+    "nodes": 212,
+    "layouts": 108
+  },
+  {
+    "name": "Stage 45 e6/e3 cut with pawn-only A and one defender wall",
+    "rank": null,
+    "boundedThrough": 18,
+    "capped": true,
+    "nodes": 12000,
+    "layouts": 124
+  },
+  {
+    "name": "Stage 45 e6/e3 cut with pawn-only B and one defender wall",
+    "rank": null,
+    "boundedThrough": 13,
+    "capped": true,
+    "nodes": 12000,
+    "layouts": 124
+  },
+  {
+    "name": "Stage 45 e7/e2 cut with pawn-only A and one defender wall",
+    "rank": null,
+    "boundedThrough": 20,
+    "capped": false,
+    "nodes": 8963,
+    "layouts": 124
+  },
+  {
+    "name": "Stage 45 e7/e2 cut with pawn-only B and one defender wall",
+    "rank": null,
+    "boundedThrough": 15,
+    "capped": true,
+    "nodes": 12000,
+    "layouts": 124
+  },
+  {
+    "name": "Stage 48 e6/e3 farther cut with pawn-only A and one defender wall",
+    "rank": null,
+    "boundedThrough": 18,
+    "capped": true,
+    "nodes": 12000,
+    "layouts": 124
+  },
+  {
+    "name": "Stage 48 e6/e3 farther cut with pawn-only B and one defender wall",
+    "rank": null,
+    "boundedThrough": 15,
+    "capped": true,
+    "nodes": 12000,
+    "layouts": 124
+  },
+  {
+    "name": "Stage 49 two-wall obstruction, full stocks with pawn-only A and one defender wall",
+    "rank": null,
+    "boundedThrough": 19,
+    "capped": false,
+    "nodes": 8122,
+    "layouts": 117
+  },
+  {
+    "name": "Stage 49 two-wall obstruction, full stocks with pawn-only B and one defender wall",
+    "rank": null,
+    "boundedThrough": 16,
+    "capped": true,
+    "nodes": 12000,
+    "layouts": 117
+  }
+]

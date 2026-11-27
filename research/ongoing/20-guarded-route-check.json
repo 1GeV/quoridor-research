@@ -1,0 +1,57 @@
+{
+  "both_steps_guarded": {
+    "reserves": [
+      8,
+      8
+    ],
+    "both_edges_checked": [
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "first_edge_exempt": [
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ]
+    ]
+  },
+  "first_step_exemption": {
+    "reserves": [
+      9,
+      9
+    ],
+    "both_edges_checked": null,
+    "first_edge_exempt": [
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ]
+    ]
+  }
+}

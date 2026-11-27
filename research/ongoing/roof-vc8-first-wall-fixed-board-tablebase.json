@@ -1,0 +1,137 @@
+{
+  "scope": "Exact pawn-only game on each fixed post-wall graph; all wall actions disabled for both players.",
+  "results": [
+    {
+      "name": "Vc8-first-cut-Hc5",
+      "A": "d6",
+      "B": "g4",
+      "layout": [
+        "Hb2",
+        "Hd2",
+        "Hf2",
+        "Hh2",
+        "Va3",
+        "Va5",
+        "Hc5",
+        "Vc6",
+        "Vc8",
+        "Hd8",
+        "Hf8",
+        "Hh8"
+      ],
+      "outcome": "A",
+      "rank": 17,
+      "validStates": 9378
+    },
+    {
+      "name": "Vc8-first-cut-Hd5",
+      "A": "d6",
+      "B": "g4",
+      "layout": [
+        "Hb2",
+        "Hd2",
+        "Hf2",
+        "Hh2",
+        "Va3",
+        "Va5",
+        "Hd5",
+        "Vc6",
+        "Vc8",
+        "Hd8",
+        "Hf8",
+        "Hh8"
+      ],
+      "outcome": "A",
+      "rank": 21,
+      "validStates": 9378
+    },
+    {
+      "name": "Vc8-first-cut-Vc4",
+      "A": "d6",
+      "B": "g4",
+      "layout": [
+        "Hb2",
+        "Hd2",
+        "Hf2",
+        "Hh2",
+        "Va3",
+        "Vc4",
+        "Va5",
+        "Vc6",
+        "Vc8",
+        "Hd8",
+        "Hf8",
+        "Hh8"
+      ],
+      "outcome": "A",
+      "rank": 19,
+      "validStates": 9378
+    },
+    {
+      "name": "Vc8-first-cut-Hb7",
+      "A": "d6",
+      "B": "g4",
+      "layout": [
+        "Hb2",
+        "Hd2",
+        "Hf2",
+        "Hh2",
+        "Va3",
+        "Va5",
+        "Vc6",
+        "Hb7",
+        "Vc8",
+        "Hd8",
+        "Hf8",
+        "Hh8"
+      ],
+      "outcome": "A",
+      "rank": 15,
+      "validStates": 9378
+    },
+    {
+      "name": "Vc8-first-cut-Hc7",
+      "A": "d6",
+      "B": "g4",
+      "layout": [
+        "Hb2",
+        "Hd2",
+        "Hf2",
+        "Hh2",
+        "Va3",
+        "Va5",
+        "Vc6",
+        "Hc7",
+        "Vc8",
+        "Hd8",
+        "Hf8",
+        "Hh8"
+      ],
+      "outcome": "A",
+      "rank": 13,
+      "validStates": 9378
+    },
+    {
+      "name": "Vc8-first-cut-Hb8",
+      "A": "d6",
+      "B": "g4",
+      "layout": [
+        "Hb2",
+        "Hd2",
+        "Hf2",
+        "Hh2",
+        "Va3",
+        "Va5",
+        "Vc6",
+        "Hb8",
+        "Vc8",
+        "Hd8",
+        "Hf8",
+        "Hh8"
+      ],
+      "outcome": "A",
+      "rank": 15,
+      "validStates": 9378
+    }
+  ]
+}

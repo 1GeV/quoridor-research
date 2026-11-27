@@ -1,0 +1,11 @@
+{
+  "entry": "Hb7",
+  "firstMove": "c8",
+  "allReplies": 102,
+  "cut": "Hb8",
+  "repairs": [
+    "Vc7",
+    "Vc8"
+  ],
+  "bound": 9
+}

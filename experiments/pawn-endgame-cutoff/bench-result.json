@@ -1,0 +1,9 @@
+{
+  "environment": "24.19.0",
+  "positions": 48,
+  "winningPolicies": 37,
+  "policyStatesReplayed": 6533,
+  "p50Ms": 1.4451999999999998,
+  "p95Ms": 3.295199999999994,
+  "maximumMs": 7.278999999999996
+}

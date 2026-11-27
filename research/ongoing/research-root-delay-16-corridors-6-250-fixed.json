@@ -1,0 +1,800 @@
+{
+  "stock": 6,
+  "maximumPerTrace": 250,
+  "fixedTrace": true,
+  "traces": [
+    {
+      "direction": -1,
+      "pivots": [
+        1,
+        1
+      ],
+      "candidates": 250,
+      "leaves": 56277,
+      "searchVisits": 286720,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        1,
+        2
+      ],
+      "candidates": 250,
+      "leaves": 24729,
+      "searchVisits": 153630,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        1,
+        3
+      ],
+      "candidates": 250,
+      "leaves": 28516,
+      "searchVisits": 127268,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        1,
+        4
+      ],
+      "candidates": 250,
+      "leaves": 44675,
+      "searchVisits": 160552,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        1,
+        5
+      ],
+      "candidates": 250,
+      "leaves": 15106,
+      "searchVisits": 194286,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        1,
+        6
+      ],
+      "candidates": 250,
+      "leaves": 90926,
+      "searchVisits": 113575,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        1,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 36014,
+      "searchVisits": 131072,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        1,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 3509,
+      "searchVisits": 203212,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        2,
+        2
+      ],
+      "candidates": 250,
+      "leaves": 24729,
+      "searchVisits": 226648,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        2,
+        3
+      ],
+      "candidates": 250,
+      "leaves": 8725,
+      "searchVisits": 144076,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        2,
+        4
+      ],
+      "candidates": 250,
+      "leaves": 5467,
+      "searchVisits": 128324,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        2,
+        5
+      ],
+      "candidates": 250,
+      "leaves": 16225,
+      "searchVisits": 77440,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        2,
+        6
+      ],
+      "candidates": 250,
+      "leaves": 30924,
+      "searchVisits": 85545,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        2,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 12005,
+      "searchVisits": 64768,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        2,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 1547,
+      "searchVisits": 104465,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        3,
+        3
+      ],
+      "candidates": 250,
+      "leaves": 28974,
+      "searchVisits": 86916,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        3,
+        4
+      ],
+      "candidates": 250,
+      "leaves": 5377,
+      "searchVisits": 69616,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        3,
+        5
+      ],
+      "candidates": 250,
+      "leaves": 16058,
+      "searchVisits": 43487,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        3,
+        6
+      ],
+      "candidates": 250,
+      "leaves": 31410,
+      "searchVisits": 42361,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        3,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 72940,
+      "searchVisits": 82144,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        3,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 7035,
+      "searchVisits": 65796,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        4,
+        4
+      ],
+      "candidates": 250,
+      "leaves": 38071,
+      "searchVisits": 90532,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        4,
+        5
+      ],
+      "candidates": 250,
+      "leaves": 16087,
+      "searchVisits": 68092,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        4,
+        6
+      ],
+      "candidates": 250,
+      "leaves": 38298,
+      "searchVisits": 30625,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        4,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 22181,
+      "searchVisits": 85984,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        4,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 1561,
+      "searchVisits": 127406,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        5,
+        5
+      ],
+      "candidates": 250,
+      "leaves": 15134,
+      "searchVisits": 109414,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        5,
+        6
+      ],
+      "candidates": 250,
+      "leaves": 26607,
+      "searchVisits": 93971,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        5,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 20292,
+      "searchVisits": 71275,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        5,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 7964,
+      "searchVisits": 81146,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        6,
+        6
+      ],
+      "candidates": 250,
+      "leaves": 53418,
+      "searchVisits": 72366,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        6,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 12119,
+      "searchVisits": 74660,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        6,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 4087,
+      "searchVisits": 84244,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        7,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 35990,
+      "searchVisits": 76968,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        7,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 1553,
+      "searchVisits": 118992,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": -1,
+      "pivots": [
+        8,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 3509,
+      "searchVisits": 111806,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        1,
+        1
+      ],
+      "candidates": 250,
+      "leaves": 30245,
+      "searchVisits": 217436,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        1,
+        2
+      ],
+      "candidates": 250,
+      "leaves": 17120,
+      "searchVisits": 215957,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        1,
+        3
+      ],
+      "candidates": 250,
+      "leaves": 16593,
+      "searchVisits": 148366,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        1,
+        4
+      ],
+      "candidates": 250,
+      "leaves": 29289,
+      "searchVisits": 153163,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        1,
+        5
+      ],
+      "candidates": 250,
+      "leaves": 30330,
+      "searchVisits": 137608,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        1,
+        6
+      ],
+      "candidates": 250,
+      "leaves": 28339,
+      "searchVisits": 154102,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        1,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 35998,
+      "searchVisits": 125528,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        1,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 3509,
+      "searchVisits": 204888,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        2,
+        2
+      ],
+      "candidates": 250,
+      "leaves": 17120,
+      "searchVisits": 172774,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        2,
+        3
+      ],
+      "candidates": 250,
+      "leaves": 6049,
+      "searchVisits": 227046,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        2,
+        4
+      ],
+      "candidates": 250,
+      "leaves": 13962,
+      "searchVisits": 152746,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        2,
+        5
+      ],
+      "candidates": 250,
+      "leaves": 20873,
+      "searchVisits": 178726,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        2,
+        6
+      ],
+      "candidates": 250,
+      "leaves": 18471,
+      "searchVisits": 154920,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        2,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 12014,
+      "searchVisits": 78184,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        2,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 1547,
+      "searchVisits": 114544,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        3,
+        3
+      ],
+      "candidates": 250,
+      "leaves": 12486,
+      "searchVisits": 95671,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        3,
+        4
+      ],
+      "candidates": 250,
+      "leaves": 5113,
+      "searchVisits": 72796,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        3,
+        5
+      ],
+      "candidates": 250,
+      "leaves": 37991,
+      "searchVisits": 61400,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        3,
+        6
+      ],
+      "candidates": 250,
+      "leaves": 33229,
+      "searchVisits": 73088,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        3,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 72937,
+      "searchVisits": 80636,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        3,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 7030,
+      "searchVisits": 71460,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        4,
+        4
+      ],
+      "candidates": 250,
+      "leaves": 18209,
+      "searchVisits": 110204,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        4,
+        5
+      ],
+      "candidates": 250,
+      "leaves": 17189,
+      "searchVisits": 66852,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        4,
+        6
+      ],
+      "candidates": 250,
+      "leaves": 126595,
+      "searchVisits": 73615,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        4,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 22404,
+      "searchVisits": 89368,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        4,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 1701,
+      "searchVisits": 128032,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        5,
+        5
+      ],
+      "candidates": 250,
+      "leaves": 16814,
+      "searchVisits": 108562,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        5,
+        6
+      ],
+      "candidates": 250,
+      "leaves": 24918,
+      "searchVisits": 91014,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        5,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 18054,
+      "searchVisits": 68664,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        5,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 7829,
+      "searchVisits": 87492,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        6,
+        6
+      ],
+      "candidates": 250,
+      "leaves": 38431,
+      "searchVisits": 71970,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        6,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 12121,
+      "searchVisits": 74660,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        6,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 4125,
+      "searchVisits": 87796,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        7,
+        7
+      ],
+      "candidates": 250,
+      "leaves": 35992,
+      "searchVisits": 76968,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        7,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 1553,
+      "searchVisits": 118992,
+      "coveredExhaustively": false
+    },
+    {
+      "direction": 1,
+      "pivots": [
+        8,
+        8
+      ],
+      "candidates": 250,
+      "leaves": 3509,
+      "searchVisits": 111806,
+      "coveredExhaustively": false
+    }
+  ],
+  "witnesses": []
+}

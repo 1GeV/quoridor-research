@@ -1,0 +1,3 @@
+'Quoridor.Standard.reaches_under_stock_advantage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.Standard.finiteWin_under_stock_advantage' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

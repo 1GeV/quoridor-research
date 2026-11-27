@@ -1,0 +1,6 @@
+'Quoridor.TurnSixteen.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.TurnSixteen.six_at_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.TurnSixteen.five_at_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.TurnSeventeen.seven_stock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.TurnSeventeen.six_at_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.TurnSeventeen.high_stock' depends on axioms: [propext, Classical.choice, Quot.sound]

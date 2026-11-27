@@ -1,0 +1,43 @@
+{
+  "exact_history_half_turns": 34,
+  "at_start": [
+    "d8",
+    "h4"
+  ],
+  "remaining_stocks": [
+    5,
+    6
+  ],
+  "all_legal_B_replies_allowed": true,
+  "A_uses_only_ordinary_moves": true,
+  "worst_A_actions": 4,
+  "finish_by_half_turn": 41,
+  "B_initial_ordinary_goal_distance": 12,
+  "unique_direct_exit_attack": [
+    "H",
+    2,
+    8
+  ],
+  "detour_bridge_components": [
+    [
+      "c8",
+      "b8",
+      70
+    ],
+    [
+      "b8",
+      "a8",
+      71
+    ],
+    [
+      "a8",
+      "a9",
+      72
+    ]
+  ],
+  "A_first_moves_and_distance_after_counterattack": {
+    "c8": 3,
+    "d7": 5,
+    "e8": 5
+  }
+}

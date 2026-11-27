@@ -1,0 +1,20 @@
+{
+  "walls_placed": 20,
+  "pawn_moves_after_walls": 14,
+  "position": [
+    "e4",
+    "d2",
+    "A"
+  ],
+  "verified_A_safety": {
+    "rows": 195,
+    "checked_transitions": 317,
+    "chosen_moves": 121
+  },
+  "verified_B_safety": {
+    "rows": 234,
+    "checked_transitions": 392,
+    "chosen_moves": 146
+  },
+  "certificate_sha256": "19433b205580510605b46b150fd90cd52b1fd246c53736b544ae867ce6eb7b91"
+}

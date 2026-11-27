@@ -1,0 +1,69 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "stock": 0,
+      "checkedWallSets": 1,
+      "expanded": 1410,
+      "witnesses": []
+    },
+    {
+      "stock": 1,
+      "checkedWallSets": 72,
+      "expanded": 154710,
+      "witnesses": []
+    },
+    {
+      "stock": 2,
+      "checkedWallSets": 2746,
+      "expanded": 6322673,
+      "witnesses": []
+    },
+    {
+      "stock": 3,
+      "checkedWallSets": 71948,
+      "expanded": 218691402,
+      "witnesses": []
+    },
+    {
+      "stock": 4,
+      "checkedWallSets": 322169,
+      "expanded": 743649297,
+      "witnesses": []
+    },
+    {
+      "stock": 5,
+      "checkedWallSets": 1400830,
+      "expanded": 425457596,
+      "witnesses": []
+    },
+    {
+      "stock": 6,
+      "availableWallSets": 361868,
+      "startIndex": 0,
+      "checkedWallSets": 361868,
+      "expanded": 134517582,
+      "witnesses": []
+    }
+  ],
+  "verifiedSets": 2159634,
+  "searchedNodes": 1528794670,
+  "uncoveredFiveWallSets": 0,
+  "batches": [
+    "research-root-delay-15-js-5-crossings-0-100000.json",
+    "research-root-delay-15-js-5-crossings-100000-100000.json",
+    "research-root-delay-15-js-5-crossings-200000-100000.json",
+    "research-root-delay-15-js-5-crossings-300000-100000.json",
+    "research-root-delay-15-js-5-crossings-400000-100000.json",
+    "research-root-delay-15-js-5-crossings-500000-100000.json",
+    "research-root-delay-15-js-5-crossings-600000-100000.json",
+    "research-root-delay-15-js-5-crossings-700000-100000.json",
+    "research-root-delay-15-js-5-crossings-800000-100000.json",
+    "research-root-delay-15-js-5-crossings-900000-100000.json",
+    "research-root-delay-15-js-5-crossings-1000000-100000.json",
+    "research-root-delay-15-js-5-crossings-1100000-100000.json",
+    "research-root-delay-15-js-5-crossings-1200000-100000.json",
+    "research-root-delay-15-js-5-crossings-1300000-100000.json",
+    "research-root-delay-15-js-5-crossings-1400000-100000.json"
+  ]
+}

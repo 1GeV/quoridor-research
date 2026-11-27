@@ -1,0 +1,3 @@
+'Quoridor.Strip.preserve_goal_routes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Quoridor.Strip.progress_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_EXIT=0

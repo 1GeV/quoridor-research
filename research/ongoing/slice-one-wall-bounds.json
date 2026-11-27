@@ -1,0 +1,1408 @@
+[
+  {
+    "case": "c6-reference",
+    "root": [
+      "c6",
+      "f4",
+      "B"
+    ],
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vb7",
+      "c8",
+      "Hb8",
+      "Vc7",
+      "g4",
+      "c7",
+      "f4",
+      "c6"
+    ],
+    "fullStocks": [
+      4,
+      5
+    ],
+    "modeledStocks": [
+      1,
+      0
+    ],
+    "validPositions": 10242,
+    "compatibleWalls": 93,
+    "numberOfExits": 455100,
+    "zeroWallRoot": "A",
+    "reports": [
+      {
+        "solvedLayouts": 0,
+        "A": 5178,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 4424,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 1,
+        "A": 5931,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 3671,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 4,
+        "A": 5931,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 3671,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 8,
+        "A": 5933,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 3669,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 16,
+        "A": 5951,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 3651,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 32,
+        "A": 6017,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 3585,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 48,
+        "A": 6891,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 2711,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 64,
+        "A": 6902,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 2700,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 93,
+        "A": 6902,
+        "B": 3340,
+        "draw": 0,
+        "unresolved": 0,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      }
+    ]
+  },
+  {
+    "case": "c6-reference",
+    "root": [
+      "c6",
+      "f4",
+      "B"
+    ],
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vb7",
+      "c8",
+      "Hb8",
+      "Vc7",
+      "g4",
+      "c7",
+      "f4",
+      "c6"
+    ],
+    "fullStocks": [
+      4,
+      5
+    ],
+    "modeledStocks": [
+      0,
+      1
+    ],
+    "validPositions": 10242,
+    "compatibleWalls": 93,
+    "numberOfExits": 455100,
+    "zeroWallRoot": "A",
+    "reports": [
+      {
+        "solvedLayouts": 0,
+        "A": 73,
+        "B": 5064,
+        "draw": 0,
+        "unresolved": 5105,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 1,
+        "A": 73,
+        "B": 5085,
+        "draw": 0,
+        "unresolved": 5084,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 4,
+        "A": 73,
+        "B": 5288,
+        "draw": 0,
+        "unresolved": 4881,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 8,
+        "A": 73,
+        "B": 5288,
+        "draw": 0,
+        "unresolved": 4881,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 16,
+        "A": 73,
+        "B": 5356,
+        "draw": 0,
+        "unresolved": 4813,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 32,
+        "A": 73,
+        "B": 5521,
+        "draw": 0,
+        "unresolved": 4648,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 48,
+        "A": 73,
+        "B": 6863,
+        "draw": 0,
+        "unresolved": 3306,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 64,
+        "A": 73,
+        "B": 6872,
+        "draw": 0,
+        "unresolved": 3297,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 93,
+        "A": 3365,
+        "B": 6877,
+        "draw": 0,
+        "unresolved": 0,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      }
+    ]
+  },
+  {
+    "case": "c4-d4-contact",
+    "root": [
+      "c4",
+      "d4",
+      "B"
+    ],
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vb7",
+      "c8",
+      "Hb8",
+      "Vc7",
+      "g4",
+      "c7",
+      "f4",
+      "c6",
+      "Vb5",
+      "Vc5",
+      "e4",
+      "c5",
+      "d4",
+      "c4"
+    ],
+    "fullStocks": [
+      3,
+      4
+    ],
+    "modeledStocks": [
+      1,
+      0
+    ],
+    "validPositions": 10242,
+    "compatibleWalls": 87,
+    "numberOfExits": 406105,
+    "zeroWallRoot": "A",
+    "reports": [
+      {
+        "solvedLayouts": 0,
+        "A": 4831,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 4771,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 1,
+        "A": 5419,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 4183,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 4,
+        "A": 5419,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 4183,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 8,
+        "A": 5421,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 4181,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 16,
+        "A": 5492,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 4110,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 32,
+        "A": 5740,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 3862,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 48,
+        "A": 6269,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 3333,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 64,
+        "A": 6269,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 3333,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 87,
+        "A": 6269,
+        "B": 3973,
+        "draw": 0,
+        "unresolved": 0,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      }
+    ]
+  },
+  {
+    "case": "c4-d4-contact",
+    "root": [
+      "c4",
+      "d4",
+      "B"
+    ],
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vb7",
+      "c8",
+      "Hb8",
+      "Vc7",
+      "g4",
+      "c7",
+      "f4",
+      "c6",
+      "Vb5",
+      "Vc5",
+      "e4",
+      "c5",
+      "d4",
+      "c4"
+    ],
+    "fullStocks": [
+      3,
+      4
+    ],
+    "modeledStocks": [
+      0,
+      1
+    ],
+    "validPositions": 10242,
+    "compatibleWalls": 87,
+    "numberOfExits": 406105,
+    "zeroWallRoot": "A",
+    "reports": [
+      {
+        "solvedLayouts": 0,
+        "A": 73,
+        "B": 5411,
+        "draw": 0,
+        "unresolved": 4758,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 1,
+        "A": 73,
+        "B": 5427,
+        "draw": 0,
+        "unresolved": 4742,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 4,
+        "A": 73,
+        "B": 5626,
+        "draw": 0,
+        "unresolved": 4543,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 8,
+        "A": 73,
+        "B": 5626,
+        "draw": 0,
+        "unresolved": 4543,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 16,
+        "A": 73,
+        "B": 6061,
+        "draw": 0,
+        "unresolved": 4108,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 32,
+        "A": 73,
+        "B": 6376,
+        "draw": 0,
+        "unresolved": 3793,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 48,
+        "A": 73,
+        "B": 6376,
+        "draw": 0,
+        "unresolved": 3793,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 64,
+        "A": 73,
+        "B": 6381,
+        "draw": 0,
+        "unresolved": 3788,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 87,
+        "A": 3861,
+        "B": 6381,
+        "draw": 0,
+        "unresolved": 0,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      }
+    ]
+  },
+  {
+    "case": "c4-f4-completed-fixture",
+    "root": [
+      "c4",
+      "f4",
+      "B"
+    ],
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vb7",
+      "c8",
+      "Hb8",
+      "Vc7",
+      "g4",
+      "c7",
+      "f4",
+      "c6",
+      "Vb5",
+      "Vc5",
+      "Ha1",
+      "c5",
+      "Hf6",
+      "c4"
+    ],
+    "fullStocks": [
+      3,
+      2
+    ],
+    "modeledStocks": [
+      1,
+      0
+    ],
+    "validPositions": 10242,
+    "compatibleWalls": 80,
+    "numberOfExits": 367674,
+    "zeroWallRoot": "A",
+    "reports": [
+      {
+        "solvedLayouts": 0,
+        "A": 5848,
+        "B": 497,
+        "draw": 0,
+        "unresolved": 3897,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 1,
+        "A": 6691,
+        "B": 497,
+        "draw": 0,
+        "unresolved": 3054,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 4,
+        "A": 6691,
+        "B": 497,
+        "draw": 0,
+        "unresolved": 3054,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 8,
+        "A": 6693,
+        "B": 497,
+        "draw": 0,
+        "unresolved": 3052,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 16,
+        "A": 6707,
+        "B": 497,
+        "draw": 0,
+        "unresolved": 3038,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 32,
+        "A": 7250,
+        "B": 497,
+        "draw": 0,
+        "unresolved": 2495,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 48,
+        "A": 7254,
+        "B": 497,
+        "draw": 0,
+        "unresolved": 2491,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 64,
+        "A": 7254,
+        "B": 497,
+        "draw": 0,
+        "unresolved": 2491,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 80,
+        "A": 7254,
+        "B": 2988,
+        "draw": 0,
+        "unresolved": 0,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      }
+    ]
+  },
+  {
+    "case": "c4-f4-completed-fixture",
+    "root": [
+      "c4",
+      "f4",
+      "B"
+    ],
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vb7",
+      "c8",
+      "Hb8",
+      "Vc7",
+      "g4",
+      "c7",
+      "f4",
+      "c6",
+      "Vb5",
+      "Vc5",
+      "Ha1",
+      "c5",
+      "Hf6",
+      "c4"
+    ],
+    "fullStocks": [
+      3,
+      2
+    ],
+    "modeledStocks": [
+      0,
+      1
+    ],
+    "validPositions": 10242,
+    "compatibleWalls": 80,
+    "numberOfExits": 367674,
+    "zeroWallRoot": "A",
+    "reports": [
+      {
+        "solvedLayouts": 0,
+        "A": 73,
+        "B": 4394,
+        "draw": 0,
+        "unresolved": 5775,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 1,
+        "A": 73,
+        "B": 4458,
+        "draw": 0,
+        "unresolved": 5711,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 4,
+        "A": 73,
+        "B": 4619,
+        "draw": 0,
+        "unresolved": 5550,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 8,
+        "A": 73,
+        "B": 4760,
+        "draw": 0,
+        "unresolved": 5409,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 16,
+        "A": 73,
+        "B": 4901,
+        "draw": 0,
+        "unresolved": 5268,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 32,
+        "A": 73,
+        "B": 5258,
+        "draw": 0,
+        "unresolved": 4911,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 48,
+        "A": 73,
+        "B": 5452,
+        "draw": 0,
+        "unresolved": 4717,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 64,
+        "A": 73,
+        "B": 5459,
+        "draw": 0,
+        "unresolved": 4710,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 80,
+        "A": 4783,
+        "B": 5459,
+        "draw": 0,
+        "unresolved": 0,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      }
+    ]
+  },
+  {
+    "case": "c6-double-cut-exit",
+    "root": [
+      "c6",
+      "f4",
+      "A"
+    ],
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vb7",
+      "c8",
+      "Hb8",
+      "Vc7",
+      "g4",
+      "c7",
+      "f4",
+      "c6",
+      "Vb5",
+      "Vc4",
+      "Hc5"
+    ],
+    "fullStocks": [
+      3,
+      3
+    ],
+    "modeledStocks": [
+      1,
+      0
+    ],
+    "validPositions": 10242,
+    "compatibleWalls": 84,
+    "numberOfExits": 386912,
+    "zeroWallRoot": "B",
+    "reports": [
+      {
+        "solvedLayouts": 0,
+        "A": 5038,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 4564,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 1,
+        "A": 5421,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 4181,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 4,
+        "A": 5421,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 4181,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 8,
+        "A": 5423,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 4179,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 16,
+        "A": 6066,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 3536,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 32,
+        "A": 6246,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 3356,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 48,
+        "A": 6246,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 3356,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 64,
+        "A": 6246,
+        "B": 640,
+        "draw": 0,
+        "unresolved": 3356,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 84,
+        "A": 6246,
+        "B": 3996,
+        "draw": 0,
+        "unresolved": 0,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      }
+    ]
+  },
+  {
+    "case": "c6-double-cut-exit",
+    "root": [
+      "c6",
+      "f4",
+      "A"
+    ],
+    "history": [
+      "e2",
+      "e8",
+      "e3",
+      "e7",
+      "e4",
+      "e6",
+      "e5",
+      "e4",
+      "e6",
+      "e3",
+      "Hd2",
+      "d3",
+      "e7",
+      "Hd8",
+      "f7",
+      "Hf8",
+      "g7",
+      "Hh8",
+      "Hb2",
+      "d4",
+      "Hf2",
+      "d3",
+      "Va3",
+      "e3",
+      "Hh2",
+      "f3",
+      "g8",
+      "g3",
+      "f8",
+      "h3",
+      "e8",
+      "h4",
+      "d8",
+      "Vb7",
+      "c8",
+      "Hb8",
+      "Vc7",
+      "g4",
+      "c7",
+      "f4",
+      "c6",
+      "Vb5",
+      "Vc4",
+      "Hc5"
+    ],
+    "fullStocks": [
+      3,
+      3
+    ],
+    "modeledStocks": [
+      0,
+      1
+    ],
+    "validPositions": 10242,
+    "compatibleWalls": 84,
+    "numberOfExits": 386912,
+    "zeroWallRoot": "B",
+    "reports": [
+      {
+        "solvedLayouts": 0,
+        "A": 73,
+        "B": 5204,
+        "draw": 0,
+        "unresolved": 4965,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 1,
+        "A": 73,
+        "B": 5213,
+        "draw": 0,
+        "unresolved": 4956,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 4,
+        "A": 73,
+        "B": 5376,
+        "draw": 0,
+        "unresolved": 4793,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 8,
+        "A": 73,
+        "B": 5376,
+        "draw": 0,
+        "unresolved": 4793,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 16,
+        "A": 73,
+        "B": 6592,
+        "draw": 0,
+        "unresolved": 3577,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 32,
+        "A": 73,
+        "B": 6592,
+        "draw": 0,
+        "unresolved": 3577,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 48,
+        "A": 73,
+        "B": 6595,
+        "draw": 0,
+        "unresolved": 3574,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 64,
+        "A": 73,
+        "B": 6600,
+        "draw": 0,
+        "unresolved": 3569,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 84,
+        "A": 3638,
+        "B": 6604,
+        "draw": 0,
+        "unresolved": 0,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      }
+    ]
+  },
+  {
+    "case": "standard-open-board",
+    "root": [
+      "e1",
+      "e9",
+      "A"
+    ],
+    "history": [],
+    "fullStocks": [
+      10,
+      10
+    ],
+    "modeledStocks": [
+      1,
+      0
+    ],
+    "validPositions": 10242,
+    "compatibleWalls": 128,
+    "numberOfExits": 655488,
+    "zeroWallRoot": "B",
+    "reports": [
+      {
+        "solvedLayouts": 0,
+        "A": 5121,
+        "B": 648,
+        "draw": 0,
+        "unresolved": 4473,
+        "rootAImpact": "A",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 1,
+        "A": 5302,
+        "B": 648,
+        "draw": 0,
+        "unresolved": 4292,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 4,
+        "A": 5302,
+        "B": 648,
+        "draw": 0,
+        "unresolved": 4292,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 8,
+        "A": 5302,
+        "B": 648,
+        "draw": 0,
+        "unresolved": 4292,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 16,
+        "A": 5420,
+        "B": 648,
+        "draw": 0,
+        "unresolved": 4174,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 32,
+        "A": 5420,
+        "B": 648,
+        "draw": 0,
+        "unresolved": 4174,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 48,
+        "A": 5420,
+        "B": 648,
+        "draw": 0,
+        "unresolved": 4174,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 64,
+        "A": 5544,
+        "B": 648,
+        "draw": 0,
+        "unresolved": 4050,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      },
+      {
+        "solvedLayouts": 128,
+        "A": 5544,
+        "B": 4698,
+        "draw": 0,
+        "unresolved": 0,
+        "rootAImpact": "A",
+        "rootBImpact": "A"
+      }
+    ]
+  },
+  {
+    "case": "standard-open-board",
+    "root": [
+      "e1",
+      "e9",
+      "A"
+    ],
+    "history": [],
+    "fullStocks": [
+      10,
+      10
+    ],
+    "modeledStocks": [
+      0,
+      1
+    ],
+    "validPositions": 10242,
+    "compatibleWalls": 128,
+    "numberOfExits": 655488,
+    "zeroWallRoot": "B",
+    "reports": [
+      {
+        "solvedLayouts": 0,
+        "A": 648,
+        "B": 5121,
+        "draw": 0,
+        "unresolved": 4473,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 1,
+        "A": 648,
+        "B": 5172,
+        "draw": 0,
+        "unresolved": 4422,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 4,
+        "A": 648,
+        "B": 5184,
+        "draw": 0,
+        "unresolved": 4410,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 8,
+        "A": 648,
+        "B": 5184,
+        "draw": 0,
+        "unresolved": 4410,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 16,
+        "A": 648,
+        "B": 5184,
+        "draw": 0,
+        "unresolved": 4410,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 32,
+        "A": 648,
+        "B": 5240,
+        "draw": 0,
+        "unresolved": 4354,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 48,
+        "A": 648,
+        "B": 5300,
+        "draw": 0,
+        "unresolved": 4294,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 64,
+        "A": 648,
+        "B": 5360,
+        "draw": 0,
+        "unresolved": 4234,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      },
+      {
+        "solvedLayouts": 128,
+        "A": 4698,
+        "B": 5544,
+        "draw": 0,
+        "unresolved": 0,
+        "rootAImpact": "B",
+        "rootBImpact": "B"
+      }
+    ]
+  }
+]

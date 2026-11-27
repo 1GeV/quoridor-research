@@ -1,0 +1,101 @@
+{
+  "distinct_critical_positions_by_turn_and_attacker_walls": [
+    {
+      "B_turn": 1,
+      "A_walls": 0,
+      "positions": 3
+    },
+    {
+      "B_turn": 1,
+      "A_walls": 1,
+      "positions": 128
+    },
+    {
+      "B_turn": 2,
+      "A_walls": 0,
+      "positions": 6
+    },
+    {
+      "B_turn": 2,
+      "A_walls": 1,
+      "positions": 384
+    },
+    {
+      "B_turn": 3,
+      "A_walls": 0,
+      "positions": 10
+    }
+  ],
+  "critical_defender_wall_sequences": [
+    [],
+    [
+      [
+        "H",
+        4,
+        5
+      ]
+    ],
+    [
+      [
+        "H",
+        4,
+        5
+      ],
+      [
+        "H",
+        6,
+        5
+      ]
+    ],
+    [
+      [
+        "H",
+        4,
+        5
+      ],
+      [
+        "H",
+        6,
+        5
+      ],
+      [
+        "H",
+        2,
+        5
+      ]
+    ],
+    [
+      [
+        "H",
+        4,
+        5
+      ],
+      [
+        "H",
+        6,
+        6
+      ]
+    ],
+    [
+      [
+        "H",
+        4,
+        6
+      ]
+    ],
+    [
+      [
+        "H",
+        4,
+        6
+      ],
+      [
+        "H",
+        6,
+        6
+      ]
+    ]
+  ],
+  "wait_templates": 24,
+  "maximum_templates_spoiled_by_one_wall": 3
+}

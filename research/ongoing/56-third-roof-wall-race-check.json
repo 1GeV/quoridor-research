@@ -1,0 +1,229 @@
+{
+  "preparation_decisions": 12,
+  "preparation_terminal_count": 27,
+  "max_preparation_moves": 4,
+  "min_terminal_distance": 6,
+  "terminal_histories": [
+    {
+      "B_destinations": [
+        "d4",
+        "d3",
+        "d4"
+      ],
+      "distance": 7
+    },
+    {
+      "B_destinations": [
+        "d4",
+        "d3",
+        "c3"
+      ],
+      "distance": 7
+    },
+    {
+      "B_destinations": [
+        "d4",
+        "d3",
+        "e3",
+        "d3"
+      ],
+      "distance": 9
+    },
+    {
+      "B_destinations": [
+        "d4",
+        "d3",
+        "e3",
+        "f3"
+      ],
+      "distance": 11
+    },
+    {
+      "B_destinations": [
+        "d4",
+        "d3",
+        "e3",
+        "e4"
+      ],
+      "distance": 9
+    },
+    {
+      "B_destinations": [
+        "d4",
+        "c4",
+        "c5"
+      ],
+      "distance": 6
+    },
+    {
+      "B_destinations": [
+        "d4",
+        "c4",
+        "c3"
+      ],
+      "distance": 7
+    },
+    {
+      "B_destinations": [
+        "d4",
+        "c4",
+        "b4"
+      ],
+      "distance": 6
+    },
+    {
+      "B_destinations": [
+        "d4",
+        "c4",
+        "d4"
+      ],
+      "distance": 7
+    },
+    {
+      "B_destinations": [
+        "d4",
+        "e4"
+      ],
+      "distance": 6
+    },
+    {
+      "B_destinations": [
+        "d4",
+        "d5"
+      ],
+      "distance": 7
+    },
+    {
+      "B_destinations": [
+        "c3",
+        "d3",
+        "d4"
+      ],
+      "distance": 7
+    },
+    {
+      "B_destinations": [
+        "c3",
+        "d3",
+        "c3"
+      ],
+      "distance": 7
+    },
+    {
+      "B_destinations": [
+        "c3",
+        "d3",
+        "e3",
+        "d3"
+      ],
+      "distance": 9
+    },
+    {
+      "B_destinations": [
+        "c3",
+        "d3",
+        "e3",
+        "f3"
+      ],
+      "distance": 11
+    },
+    {
+      "B_destinations": [
+        "c3",
+        "d3",
+        "e3",
+        "e4"
+      ],
+      "distance": 9
+    },
+    {
+      "B_destinations": [
+        "c3",
+        "c4"
+      ],
+      "distance": 6
+    },
+    {
+      "B_destinations": [
+        "c3",
+        "b3"
+      ],
+      "distance": 6
+    },
+    {
+      "B_destinations": [
+        "e3",
+        "d3",
+        "d4"
+      ],
+      "distance": 7
+    },
+    {
+      "B_destinations": [
+        "e3",
+        "d3",
+        "c3"
+      ],
+      "distance": 7
+    },
+    {
+      "B_destinations": [
+        "e3",
+        "d3",
+        "e3",
+        "d3"
+      ],
+      "distance": 9
+    },
+    {
+      "B_destinations": [
+        "e3",
+        "d3",
+        "e3",
+        "f3"
+      ],
+      "distance": 11
+    },
+    {
+      "B_destinations": [
+        "e3",
+        "d3",
+        "e3",
+        "e4"
+      ],
+      "distance": 9
+    },
+    {
+      "B_destinations": [
+        "e3",
+        "f3",
+        "g3"
+      ],
+      "distance": 8
+    },
+    {
+      "B_destinations": [
+        "e3",
+        "f3",
+        "f4"
+      ],
+      "distance": 8
+    },
+    {
+      "B_destinations": [
+        "e3",
+        "f3",
+        "e3"
+      ],
+      "distance": 6
+    },
+    {
+      "B_destinations": [
+        "e3",
+        "e4"
+      ],
+      "distance": 6
+    }
+  ],
+  "sprint_pawn_configurations_checked": 640
+}

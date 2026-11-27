@@ -1,0 +1,116 @@
+{
+  "attackerWalls": 7,
+  "attackerHorizon": 16,
+  "coversBothMoveOrders": true,
+  "policy": "canonical guard with a legal horizontal distance exit on any guarded defender turn",
+  "low": {
+    "minimumRequiredIncidences": 12,
+    "maximumSupplyWithZeroVerticals": 8,
+    "maximumSupplyWithOneVertical": 10,
+    "twoVerticalRecheck": {
+      "verticalPairsWithGuard": 296,
+      "filteredTraceLayouts": 24,
+      "fullBoardStops": 24,
+      "exactCalls": 48,
+      "visits": 35332
+    }
+  },
+  "mid": {
+    "verticals": 3,
+    "source": "research-root-delay-16-seven-3-verticals.json",
+    "exactCalls": 900
+  },
+  "high": [
+    {
+      "verticals": 4,
+      "segments": [
+        {
+          "source": "research-root-delay-16-seven-incidences-4.json",
+          "traceRange": [
+            0,
+            16
+          ],
+          "inspected": 16823232,
+          "exactCalls": 682240,
+          "visits": 299076432,
+          "prunedByGlobalStop": 0,
+          "auditedGlobalStopCalls": 0,
+          "distanceRepairCalls": 0,
+          "distanceRepairVisits": 0
+        }
+      ]
+    },
+    {
+      "verticals": 5,
+      "segments": [
+        {
+          "source": "research-root-delay-16-seven-incidences-5.json",
+          "traceRange": [
+            0,
+            16
+          ],
+          "inspected": 43933224,
+          "exactCalls": 1426030,
+          "visits": 1126502204,
+          "prunedByGlobalStop": 0,
+          "auditedGlobalStopCalls": 0,
+          "distanceRepairCalls": 0,
+          "distanceRepairVisits": 0
+        }
+      ]
+    },
+    {
+      "verticals": 6,
+      "segments": [
+        {
+          "source": "research-root-delay-16-seven-incidences-6.json",
+          "traceRange": [
+            0,
+            9
+          ],
+          "inspected": 21029590,
+          "exactCalls": 142574,
+          "visits": 86417974,
+          "prunedByGlobalStop": 0,
+          "auditedGlobalStopCalls": 0,
+          "distanceRepairCalls": 0,
+          "distanceRepairVisits": 0
+        },
+        {
+          "source": "research-root-delay-16-seven-incidences-6-9-16-suffix-global-stop-audit-distance-repair-any-horizontal.json",
+          "traceRange": [
+            9,
+            16
+          ],
+          "inspected": 18389880,
+          "exactCalls": 1110,
+          "visits": 747674,
+          "prunedByGlobalStop": 837384,
+          "auditedGlobalStopCalls": 1792,
+          "distanceRepairCalls": 2,
+          "distanceRepairVisits": 3919
+        }
+      ]
+    },
+    {
+      "verticals": 7,
+      "segments": [
+        {
+          "source": "research-root-delay-16-seven-incidences-7-suffix-global-stop-audit-distance-repair.json",
+          "traceRange": [
+            0,
+            16
+          ],
+          "inspected": 11512680,
+          "exactCalls": 2128,
+          "visits": 1049928,
+          "prunedByGlobalStop": 377815,
+          "auditedGlobalStopCalls": 3072,
+          "distanceRepairCalls": 1,
+          "distanceRepairVisits": 2432
+        }
+      ]
+    }
+  ],
+  "exactCalls": 2255030
+}

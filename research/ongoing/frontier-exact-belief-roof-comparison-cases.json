@@ -1,0 +1,268 @@
+{
+  "cases": [
+    {
+      "name": "Stage 17 contact regression",
+      "attacker": "B",
+      "entry": {
+        "position": [
+          "e3",
+          "e4",
+          "B"
+        ],
+        "stocks": [
+          7,
+          7
+        ],
+        "walls": [
+          "Hc1",
+          "Hf1",
+          "Hc2",
+          "Hf2",
+          "Hc3",
+          "Hf3"
+        ]
+      },
+      "horizon": 3,
+      "limits": {
+        "nodes": 12000,
+        "wallTests": 200000,
+        "belief": 3000
+      }
+    },
+    {
+      "name": "Protected final step from legal community opening",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "e8",
+          "e3",
+          "B"
+        ],
+        "stocks": [
+          9,
+          9
+        ],
+        "walls": [
+          "Vd8",
+          "Ve8"
+        ]
+      },
+      "horizon": 2,
+      "limits": {
+        "nodes": 12000,
+        "wallTests": 200000,
+        "belief": 3000
+      }
+    },
+    {
+      "name": "Vc8-first-cut-Hc5",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "d6",
+          "g4",
+          "A"
+        ],
+        "stocks": [
+          4,
+          4
+        ],
+        "walls": [
+          "Hb2",
+          "Hd2",
+          "Hf2",
+          "Hh2",
+          "Va3",
+          "Va5",
+          "Hc5",
+          "Vc6",
+          "Vc8",
+          "Hd8",
+          "Hf8",
+          "Hh8"
+        ]
+      },
+      "horizon": 17,
+      "limits": {
+        "nodes": 12000,
+        "wallTests": 200000,
+        "belief": 3000
+      }
+    },
+    {
+      "name": "Vc8-first-cut-Hd5",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "d6",
+          "g4",
+          "A"
+        ],
+        "stocks": [
+          4,
+          4
+        ],
+        "walls": [
+          "Hb2",
+          "Hd2",
+          "Hf2",
+          "Hh2",
+          "Va3",
+          "Va5",
+          "Hd5",
+          "Vc6",
+          "Vc8",
+          "Hd8",
+          "Hf8",
+          "Hh8"
+        ]
+      },
+      "horizon": 17,
+      "limits": {
+        "nodes": 12000,
+        "wallTests": 200000,
+        "belief": 3000
+      }
+    },
+    {
+      "name": "Vc8-first-cut-Vc4",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "d6",
+          "g4",
+          "A"
+        ],
+        "stocks": [
+          4,
+          4
+        ],
+        "walls": [
+          "Hb2",
+          "Hd2",
+          "Hf2",
+          "Hh2",
+          "Va3",
+          "Vc4",
+          "Va5",
+          "Vc6",
+          "Vc8",
+          "Hd8",
+          "Hf8",
+          "Hh8"
+        ]
+      },
+      "horizon": 17,
+      "limits": {
+        "nodes": 12000,
+        "wallTests": 200000,
+        "belief": 3000
+      }
+    },
+    {
+      "name": "Vc8-first-cut-Hb7",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "d6",
+          "g4",
+          "A"
+        ],
+        "stocks": [
+          4,
+          4
+        ],
+        "walls": [
+          "Hb2",
+          "Hd2",
+          "Hf2",
+          "Hh2",
+          "Va3",
+          "Va5",
+          "Vc6",
+          "Hb7",
+          "Vc8",
+          "Hd8",
+          "Hf8",
+          "Hh8"
+        ]
+      },
+      "horizon": 17,
+      "limits": {
+        "nodes": 12000,
+        "wallTests": 200000,
+        "belief": 3000
+      }
+    },
+    {
+      "name": "Vc8-first-cut-Hc7",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "d6",
+          "g4",
+          "A"
+        ],
+        "stocks": [
+          4,
+          4
+        ],
+        "walls": [
+          "Hb2",
+          "Hd2",
+          "Hf2",
+          "Hh2",
+          "Va3",
+          "Va5",
+          "Vc6",
+          "Hc7",
+          "Vc8",
+          "Hd8",
+          "Hf8",
+          "Hh8"
+        ]
+      },
+      "horizon": 17,
+      "limits": {
+        "nodes": 12000,
+        "wallTests": 200000,
+        "belief": 3000
+      }
+    },
+    {
+      "name": "Vc8-first-cut-Hb8",
+      "attacker": "A",
+      "entry": {
+        "position": [
+          "d6",
+          "g4",
+          "A"
+        ],
+        "stocks": [
+          4,
+          4
+        ],
+        "walls": [
+          "Hb2",
+          "Hd2",
+          "Hf2",
+          "Hh2",
+          "Va3",
+          "Va5",
+          "Vc6",
+          "Hb8",
+          "Vc8",
+          "Hd8",
+          "Hf8",
+          "Hh8"
+        ]
+      },
+      "horizon": 17,
+      "limits": {
+        "nodes": 12000,
+        "wallTests": 200000,
+        "belief": 3000
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "preflight": {
+    "oldOpeningEntries": 1128,
+    "developmentTraces": 257,
+    "developmentPositions": 16073,
+    "distinctExcludedPositions": 13235,
+    "openingCount": 6
+  },
+  "changedArchiveInputs": [],
+  "frozenOpenings": 6,
+  "pagesCommit": "24925b97e5e5473a06332aaa5d8642f03f830ac9",
+  "browser": "Edg/158.0.4370.33",
+  "elapsedMs": 221703,
+  "games": 6,
+  "counts": {
+    "pages": 4,
+    "cutoff": 2,
+    "unfinished": 0,
+    "error": 0
+  },
+  "pair": {
+    "28100": [
+      "cutoff",
+      "pages"
+    ],
+    "28101": [
+      "pages",
+      "cutoff"
+    ],
+    "28102": [
+      "pages",
+      "pages"
+    ]
+  },
+  "moveBudgetMs": 1200,
+  "latency": {
+    "pages": {
+      "totalMs": {
+        "count": 192,
+        "p50": 296.635009765625,
+        "p95": 1178.06494140625,
+        "max": 1179.114990234375
+      },
+      "inferenceMs": {
+        "count": 171,
+        "p50": 64,
+        "p95": 92,
+        "max": 208
+      },
+      "guidedTurns": 171,
+      "eligible": 6,
+      "proofHits": 0,
+      "proofMisses": 0
+    },
+    "cutoff": {
+      "totalMs": {
+        "count": 191,
+        "p50": 325.324951171875,
+        "p95": 1177.77001953125,
+        "max": 1179.93505859375
+      },
+      "inferenceMs": {
+        "count": 166,
+        "p50": 67,
+        "p95": 100,
+        "max": 118
+      },
+      "guidedTurns": 166,
+      "eligible": 13,
+      "proofHits": 6,
+      "proofMisses": 7
+    }
+  }
+}

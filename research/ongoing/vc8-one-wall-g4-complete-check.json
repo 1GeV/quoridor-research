@@ -1,0 +1,425 @@
+[
+  {
+    "file": "vc8-one-wall-g4-complete-1.json",
+    "result": {
+      "verified_variants": {
+        "Hb7": {
+          "states": 18691,
+          "transitions": 46083,
+          "spent_layouts": 72
+        },
+        "Hc7": {
+          "states": 18707,
+          "transitions": 45897,
+          "spent_layouts": 73
+        }
+      },
+      "shared_live_policy_rows": 348,
+      "win_by_half_turn": 83
+    }
+  },
+  {
+    "file": "vc8-one-wall-g4-complete-2.json",
+    "result": {
+      "verified_variants": {
+        "Ha1": {
+          "states": 2800,
+          "transitions": 7343,
+          "spent_layouts": 69
+        },
+        "Ha7": {
+          "states": 2549,
+          "transitions": 6849,
+          "spent_layouts": 70
+        },
+        "Ha8": {
+          "states": 3918,
+          "transitions": 10700,
+          "spent_layouts": 69
+        },
+        "Hb1": {
+          "states": 2800,
+          "transitions": 7343,
+          "spent_layouts": 69
+        },
+        "Hc1": {
+          "states": 2800,
+          "transitions": 7343,
+          "spent_layouts": 69
+        },
+        "Hd1": {
+          "states": 2800,
+          "transitions": 7343,
+          "spent_layouts": 69
+        },
+        "Hd3": {
+          "states": 2722,
+          "transitions": 7176,
+          "spent_layouts": 71
+        },
+        "Hd6": {
+          "states": 2829,
+          "transitions": 7410,
+          "spent_layouts": 70
+        },
+        "Hd7": {
+          "states": 2681,
+          "transitions": 7084,
+          "spent_layouts": 69
+        },
+        "He1": {
+          "states": 2800,
+          "transitions": 7343,
+          "spent_layouts": 69
+        },
+        "He3": {
+          "states": 2740,
+          "transitions": 7141,
+          "spent_layouts": 69
+        },
+        "He4": {
+          "states": 2777,
+          "transitions": 7245,
+          "spent_layouts": 70
+        }
+      },
+      "shared_live_policy_rows": 130,
+      "win_by_half_turn": 83
+    }
+  },
+  {
+    "file": "vc8-one-wall-g4-complete-3.json",
+    "result": {
+      "verified_variants": {
+        "Hb8": {
+          "states": 7929,
+          "transitions": 23752,
+          "spent_layouts": 72
+        },
+        "He6": {
+          "states": 5165,
+          "transitions": 15573,
+          "spent_layouts": 72
+        },
+        "He7": {
+          "states": 5165,
+          "transitions": 15579,
+          "spent_layouts": 72
+        },
+        "Hf1": {
+          "states": 5165,
+          "transitions": 15606,
+          "spent_layouts": 72
+        },
+        "Hf3": {
+          "states": 5153,
+          "transitions": 15339,
+          "spent_layouts": 72
+        },
+        "Hf4": {
+          "states": 5021,
+          "transitions": 14309,
+          "spent_layouts": 72
+        },
+        "Hf5": {
+          "states": 5072,
+          "transitions": 14670,
+          "spent_layouts": 73
+        },
+        "Hf6": {
+          "states": 5141,
+          "transitions": 15247,
+          "spent_layouts": 72
+        },
+        "Hf7": {
+          "states": 5153,
+          "transitions": 15419,
+          "spent_layouts": 72
+        },
+        "Hg1": {
+          "states": 5165,
+          "transitions": 15606,
+          "spent_layouts": 72
+        },
+        "Hg3": {
+          "states": 5153,
+          "transitions": 15339,
+          "spent_layouts": 72
+        },
+        "Hg4": {
+          "states": 5117,
+          "transitions": 14841,
+          "spent_layouts": 72
+        }
+      },
+      "shared_live_policy_rows": 301,
+      "win_by_half_turn": 83
+    }
+  },
+  {
+    "file": "vc8-one-wall-g4-complete-4.json",
+    "result": {
+      "verified_variants": {
+        "Hg5": {
+          "states": 3518,
+          "transitions": 11801,
+          "spent_layouts": 72
+        },
+        "Hg6": {
+          "states": 3530,
+          "transitions": 11973,
+          "spent_layouts": 72
+        },
+        "Hg7": {
+          "states": 3542,
+          "transitions": 12145,
+          "spent_layouts": 72
+        },
+        "Hh1": {
+          "states": 3597,
+          "transitions": 12490,
+          "spent_layouts": 73
+        },
+        "Hh3": {
+          "states": 3593,
+          "transitions": 12432,
+          "spent_layouts": 73
+        },
+        "Hh4": {
+          "states": 3591,
+          "transitions": 12422,
+          "spent_layouts": 73
+        },
+        "Hh5": {
+          "states": 3579,
+          "transitions": 12392,
+          "spent_layouts": 73
+        },
+        "Hh6": {
+          "states": 3591,
+          "transitions": 12442,
+          "spent_layouts": 73
+        },
+        "Hh7": {
+          "states": 3593,
+          "transitions": 12455,
+          "spent_layouts": 73
+        },
+        "Va1": {
+          "states": 3640,
+          "transitions": 12652,
+          "spent_layouts": 74
+        },
+        "Va7": {
+          "states": 3213,
+          "transitions": 11456,
+          "spent_layouts": 70
+        },
+        "Va8": {
+          "states": 3670,
+          "transitions": 12613,
+          "spent_layouts": 73
+        }
+      },
+      "shared_live_policy_rows": 254,
+      "win_by_half_turn": 83
+    }
+  },
+  {
+    "file": "vc8-one-wall-g4-complete-5.json",
+    "result": {
+      "verified_variants": {
+        "Vb1": {
+          "states": 759,
+          "transitions": 1646,
+          "spent_layouts": 69
+        },
+        "Vb8": {
+          "states": 734,
+          "transitions": 1598,
+          "spent_layouts": 70
+        },
+        "Vc1": {
+          "states": 765,
+          "transitions": 1660,
+          "spent_layouts": 70
+        },
+        "Vd1": {
+          "states": 765,
+          "transitions": 1660,
+          "spent_layouts": 70
+        },
+        "Vd6": {
+          "states": 751,
+          "transitions": 1629,
+          "spent_layouts": 69
+        },
+        "Vd7": {
+          "states": 759,
+          "transitions": 1642,
+          "spent_layouts": 69
+        },
+        "Ve1": {
+          "states": 759,
+          "transitions": 1646,
+          "spent_layouts": 69
+        },
+        "Ve2": {
+          "states": 741,
+          "transitions": 1594,
+          "spent_layouts": 66
+        },
+        "Ve3": {
+          "states": 704,
+          "transitions": 1521,
+          "spent_layouts": 65
+        },
+        "Ve4": {
+          "states": 735,
+          "transitions": 1579,
+          "spent_layouts": 67
+        },
+        "Ve5": {
+          "states": 745,
+          "transitions": 1603,
+          "spent_layouts": 68
+        },
+        "Ve6": {
+          "states": 734,
+          "transitions": 1590,
+          "spent_layouts": 68
+        }
+      },
+      "shared_live_policy_rows": 17,
+      "win_by_half_turn": 83
+    }
+  },
+  {
+    "file": "vc8-one-wall-g4-complete-6.json",
+    "result": {
+      "verified_variants": {
+        "Ve7": {
+          "states": 4081,
+          "transitions": 16120,
+          "spent_layouts": 72
+        },
+        "Ve8": {
+          "states": 4183,
+          "transitions": 16580,
+          "spent_layouts": 74
+        },
+        "Vf1": {
+          "states": 4191,
+          "transitions": 16623,
+          "spent_layouts": 74
+        },
+        "Vf3": {
+          "states": 3558,
+          "transitions": 14138,
+          "spent_layouts": 73
+        },
+        "Vf4": {
+          "states": 4069,
+          "transitions": 15763,
+          "spent_layouts": 72
+        },
+        "Vf5": {
+          "states": 4093,
+          "transitions": 16149,
+          "spent_layouts": 72
+        },
+        "Vf6": {
+          "states": 4093,
+          "transitions": 16154,
+          "spent_layouts": 72
+        },
+        "Vf7": {
+          "states": 4142,
+          "transitions": 16375,
+          "spent_layouts": 73
+        },
+        "Vg1": {
+          "states": 4142,
+          "transitions": 16408,
+          "spent_layouts": 73
+        },
+        "Vg2": {
+          "states": 4140,
+          "transitions": 16374,
+          "spent_layouts": 73
+        },
+        "Vg3": {
+          "states": 4063,
+          "transitions": 15738,
+          "spent_layouts": 72
+        },
+        "Vg4": {
+          "states": 4069,
+          "transitions": 15760,
+          "spent_layouts": 72
+        }
+      },
+      "shared_live_policy_rows": 351,
+      "win_by_half_turn": 83
+    }
+  },
+  {
+    "file": "vc8-one-wall-g4-complete-7.json",
+    "result": {
+      "verified_variants": {
+        "Vg5": {
+          "states": 4093,
+          "transitions": 16149,
+          "spent_layouts": 72
+        },
+        "Vg6": {
+          "states": 4093,
+          "transitions": 16154,
+          "spent_layouts": 72
+        },
+        "Vg7": {
+          "states": 4087,
+          "transitions": 16135,
+          "spent_layouts": 72
+        },
+        "Vg8": {
+          "states": 4189,
+          "transitions": 16600,
+          "spent_layouts": 74
+        },
+        "Vh1": {
+          "states": 4191,
+          "transitions": 16623,
+          "spent_layouts": 74
+        },
+        "Vh3": {
+          "states": 4128,
+          "transitions": 16201,
+          "spent_layouts": 73
+        },
+        "Vh4": {
+          "states": 4081,
+          "transitions": 15994,
+          "spent_layouts": 72
+        },
+        "Vh5": {
+          "states": 4093,
+          "transitions": 16154,
+          "spent_layouts": 72
+        },
+        "Vh6": {
+          "states": 4093,
+          "transitions": 16160,
+          "spent_layouts": 72
+        },
+        "Vh7": {
+          "states": 4140,
+          "transitions": 16373,
+          "spent_layouts": 73
+        }
+      },
+      "shared_live_policy_rows": 351,
+      "win_by_half_turn": 83
+    }
+  }
+]

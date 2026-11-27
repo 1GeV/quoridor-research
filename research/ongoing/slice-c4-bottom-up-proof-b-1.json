@@ -1,0 +1,96 @@
+{
+  "name": "b7/a5 before b8 / Va8 trap",
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vb7",
+    "c8",
+    "Hb8",
+    "Vc7",
+    "g4",
+    "c7",
+    "f4",
+    "c6",
+    "Vb5",
+    "Vc5",
+    "e4",
+    "c5",
+    "d4",
+    "c4",
+    "b4",
+    "b5",
+    "Ha1",
+    "b6",
+    "b5",
+    "b7",
+    "Va6",
+    "b6",
+    "Vc1",
+    "b7",
+    "a5"
+  ],
+  "root": [
+    "b7",
+    "a5",
+    "A"
+  ],
+  "actualStocks": [
+    3,
+    1
+  ],
+  "analyzedStocks": [
+    0,
+    1
+  ],
+  "outcome": "B",
+  "counts": {
+    "A": 4549,
+    "B": 3977,
+    "draw": 0
+  },
+  "elapsedMs": 60,
+  "evaluator": "implicit reverse pawn transitions",
+  "levelStats": [
+    {
+      "added": 1,
+      "layouts": 77,
+      "elapsedMs": 55
+    },
+    {
+      "added": 0,
+      "layouts": 1,
+      "elapsedMs": 4
+    }
+  ]
+}

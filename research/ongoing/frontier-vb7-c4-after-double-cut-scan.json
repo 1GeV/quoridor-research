@@ -1,0 +1,138 @@
+{
+  "history": [
+    "e2",
+    "e8",
+    "e3",
+    "e7",
+    "e4",
+    "e6",
+    "e5",
+    "e4",
+    "e6",
+    "e3",
+    "Hd2",
+    "d3",
+    "e7",
+    "Hd8",
+    "f7",
+    "Hf8",
+    "g7",
+    "Hh8",
+    "Hb2",
+    "d4",
+    "Hf2",
+    "d3",
+    "Va3",
+    "e3",
+    "Hh2",
+    "f3",
+    "g8",
+    "g3",
+    "f8",
+    "h3",
+    "e8",
+    "h4",
+    "d8",
+    "Vb7",
+    "c8",
+    "Hb8",
+    "Vc7",
+    "g4",
+    "c7",
+    "f4",
+    "c6",
+    "Vb5",
+    "Vc5"
+  ],
+  "first_replies": 83,
+  "reply_pairs": 6603,
+  "unique_c4_arrivals": 3306,
+  "by_B_stock_and_square": [
+    {
+      "stock": 2,
+      "square": "f4",
+      "count": 2982
+    },
+    {
+      "stock": 3,
+      "square": "e4",
+      "count": 79
+    },
+    {
+      "stock": 3,
+      "square": "f3",
+      "count": 79
+    },
+    {
+      "stock": 3,
+      "square": "f5",
+      "count": 79
+    },
+    {
+      "stock": 3,
+      "square": "g4",
+      "count": 79
+    },
+    {
+      "stock": 4,
+      "square": "d4",
+      "count": 1
+    },
+    {
+      "stock": 4,
+      "square": "e3",
+      "count": 1
+    },
+    {
+      "stock": 4,
+      "square": "e5",
+      "count": 1
+    },
+    {
+      "stock": 4,
+      "square": "f4",
+      "count": 1
+    },
+    {
+      "stock": 4,
+      "square": "f6",
+      "count": 1
+    },
+    {
+      "stock": 4,
+      "square": "g3",
+      "count": 1
+    },
+    {
+      "stock": 4,
+      "square": "g5",
+      "count": 1
+    },
+    {
+      "stock": 4,
+      "square": "h4",
+      "count": 1
+    }
+  ],
+  "possible_B_contacts": [
+    "d4"
+  ],
+  "wins_verified": {
+    "with contact": 4,
+    "ordinary cone": 312
+  },
+  "remaining_by_B_square": {
+    "d4": 1,
+    "f4": 2683,
+    "e3": 1,
+    "e5": 1,
+    "e4": 75,
+    "h4": 1,
+    "g3": 1,
+    "g5": 1,
+    "g4": 75,
+    "f3": 75,
+    "f6": 1,
+    "f5": 75
+  }
+}

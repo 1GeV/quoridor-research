@@ -1,0 +1,60 @@
+[
+  {
+    "witness": {
+      "dir": 1,
+      "pivots": [
+        2
+      ],
+      "guard": "Hd8",
+      "attackerFirst": true,
+      "labels": [
+        "Vc1",
+        "Vf1",
+        "Ve3",
+        "Vf3",
+        "Ve5",
+        "Vf5",
+        "Ve7",
+        "Vf7"
+      ],
+      "history": [
+        "e2",
+        "Hd2",
+        "Vf1",
+        "Hd8",
+        "Ve3",
+        "d9",
+        "Vf3",
+        "e9",
+        "Ve5",
+        "d9",
+        "Vf5",
+        "e9",
+        "Ve7",
+        "d9",
+        "Vf7",
+        "e9",
+        "Vc1",
+        "d9",
+        "f2",
+        "e9",
+        "f3",
+        "d9",
+        "f4",
+        "e9",
+        "f5",
+        "d9",
+        "f6",
+        "e9",
+        "f7",
+        "d9",
+        "f8",
+        "e9",
+        "A-wins"
+      ]
+    },
+    "canonical_policy_replayed": true,
+    "distance_exit": null,
+    "earliest_distance_exit": null
+  }
+]

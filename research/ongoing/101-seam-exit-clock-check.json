@@ -1,0 +1,42 @@
+[
+  {
+    "B_walls_spent": 0,
+    "B_walls_remaining": 4,
+    "B_ordinary_distance_at_c5_at_least": 13,
+    "B_turns_to_row1_if_A_avoids_file_a_at_least": 10,
+    "B_turns_with_first_three_no_contact_at_least": 11,
+    "earliest_relaxed_B_finish_with_A_in_bc5_to_bc8": 11
+  },
+  {
+    "B_walls_spent": 1,
+    "B_walls_remaining": 3,
+    "B_ordinary_distance_at_c5_at_least": 14,
+    "B_turns_to_row1_if_A_avoids_file_a_at_least": 11,
+    "B_turns_with_first_three_no_contact_at_least": 12,
+    "earliest_relaxed_B_finish_with_A_in_bc5_to_bc8": 12
+  },
+  {
+    "B_walls_spent": 2,
+    "B_walls_remaining": 2,
+    "B_ordinary_distance_at_c5_at_least": 15,
+    "B_turns_to_row1_if_A_avoids_file_a_at_least": 11,
+    "B_turns_with_first_three_no_contact_at_least": 12,
+    "earliest_relaxed_B_finish_with_A_in_bc5_to_bc8": 13
+  },
+  {
+    "B_walls_spent": 3,
+    "B_walls_remaining": 1,
+    "B_ordinary_distance_at_c5_at_least": 16,
+    "B_turns_to_row1_if_A_avoids_file_a_at_least": 12,
+    "B_turns_with_first_three_no_contact_at_least": 13,
+    "earliest_relaxed_B_finish_with_A_in_bc5_to_bc8": 14
+  },
+  {
+    "B_walls_spent": 4,
+    "B_walls_remaining": 0,
+    "B_ordinary_distance_at_c5_at_least": 17,
+    "B_turns_to_row1_if_A_avoids_file_a_at_least": 12,
+    "B_turns_with_first_three_no_contact_at_least": 13,
+    "earliest_relaxed_B_finish_with_A_in_bc5_to_bc8": 15
+  }
+]

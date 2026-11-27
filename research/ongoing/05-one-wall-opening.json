@@ -1,0 +1,105 @@
+{
+  "inventoriesAtRoot": [
+    1,
+    1
+  ],
+  "AForcedToOpenWithSpecifiedWall": [
+    {
+      "firstWall": "Hd8",
+      "winner": "B",
+      "rankToGoalOrSecondWall": 1,
+      "stateCountsDrawAB": [
+        0,
+        4074,
+        6168
+      ],
+      "oneRankDescent": [
+        {
+          "move": "Hd1",
+          "turn": "B"
+        }
+      ]
+    },
+    {
+      "firstWall": "He7",
+      "winner": "B",
+      "rankToGoalOrSecondWall": 1,
+      "stateCountsDrawAB": [
+        0,
+        4208,
+        6034
+      ],
+      "oneRankDescent": [
+        {
+          "move": "He1",
+          "turn": "B"
+        }
+      ]
+    },
+    {
+      "firstWall": "Hd6",
+      "winner": "B",
+      "rankToGoalOrSecondWall": 1,
+      "stateCountsDrawAB": [
+        0,
+        4344,
+        5898
+      ],
+      "oneRankDescent": [
+        {
+          "move": "Hd1",
+          "turn": "B"
+        }
+      ]
+    },
+    {
+      "firstWall": "Vd7",
+      "winner": "B",
+      "rankToGoalOrSecondWall": 1,
+      "stateCountsDrawAB": [
+        0,
+        4494,
+        5748
+      ],
+      "oneRankDescent": [
+        {
+          "move": "Ha1",
+          "turn": "B"
+        }
+      ]
+    },
+    {
+      "firstWall": "Hd4",
+      "winner": "B",
+      "rankToGoalOrSecondWall": 1,
+      "stateCountsDrawAB": [
+        0,
+        4592,
+        5650
+      ],
+      "oneRankDescent": [
+        {
+          "move": "Ha1",
+          "turn": "B"
+        }
+      ]
+    },
+    {
+      "firstWall": "Va1",
+      "winner": "B",
+      "rankToGoalOrSecondWall": 1,
+      "stateCountsDrawAB": [
+        0,
+        4688,
+        5554
+      ],
+      "oneRankDescent": [
+        {
+          "move": "Hb1",
+          "turn": "B"
+        }
+      ]
+    }
+  ],
+  "meaningOfRank": "An absorbing exit omits the time to play the final pawn race."
+}
