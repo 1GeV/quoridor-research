@@ -8,6 +8,7 @@ toward row 1. The perfect-play outcome of the standard opening is open.
 
 | Result | Scope |
 | --- | --- |
+| [Vc8, full reply frontier after half-turn 55](research/ongoing/vc8-p55/REPORT.md) | All 79 legal B replies verified. A wins by half-turn 83. [Reproduction bundle](research/ongoing/vc8-p55/vc8-p55-reproduction.zip). |
 | [Vc8, g4 response frontier](research/ongoing/vc8-g4-complete.md) | All 79 legal responses to the given 57-move prefix. A wins by half-turn 83. |
 | [Sixteen-turn opening defense](research/ongoing/research-root-delay-16.md) | From the standard opening either player can survive the opponent's first 16 turns. |
 | [Seventeen-turn defense, eight attacking walls](research/ongoing/research-root-delay-17-local-summary.md) | All 144 traces in this wall-count slice. The all-wall-count conclusion remains open. |
